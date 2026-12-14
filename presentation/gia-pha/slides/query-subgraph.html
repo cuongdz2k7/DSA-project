@@ -1,0 +1,29 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-subgraph" data-db-lesson data-title="Xử lý đồ thị con và tái sử dụng kết quả">
+  <h2 class="xw-title-md">Xử lý đồ thị con <span class="xw-grad">và tái sử dụng kết quả</span></h2>
+  <div class="fg-content">
+    <div class="fg-db-pipeline">
+      <b data-db-step="0">Nhận truy vấn</b><span>→</span><b data-db-step="0">Lấy đồ thị con</b><span>→</span><b data-db-step="0">Topo và quy hoạch động</b><span>→</span><b data-db-step="0">Trả kết quả</b>
+    </div>
+    <div class="fg-db-columns">
+      <article class="fg-db-panel">
+        <h3>Chỉ mục theo chiều truy xuất</h3>
+        <pre class="fg-db-sql"><code>CREATE INDEX idx_pc_child
+  ON parent_child (child_id, parent_id);
+
+CREATE INDEX idx_pc_parent
+  ON parent_child (parent_id, child_id);</code></pre>
+        <p>Dùng <code>child_id</code> để tìm tổ tiên và <code>parent_id</code> để tìm hậu duệ.</p>
+      </article>
+      <article class="fg-db-panel">
+        <h3>Cache đồ thị con · khóa (A, tổ tiên, 2)</h3>
+        <ol class="fg-db-stages">
+          <li data-db-step="1"><b>Lần đầu</b><span>Chạy CTE và lưu đồ thị con.</span></li>
+          <li data-db-step="2"><b>Lặp truy vấn</b><span>Đọc đồ thị con đã lưu.</span></li>
+          <li data-db-step="3"><b>Đổi dữ liệu</b><span>Làm mới mục cache bị ảnh hưởng.</span></li>
+        </ol>
+      </article>
+    </div>
+    <div class="fg-outlook-note"><p>Với truy vấn lặp nhiều, có thể lưu sẵn <code>(tổ tiên, hậu duệ, độ sâu)</code> để tra mức. Khi cần bằng chứng, vẫn lấy các cạnh trực tiếp để dựng lại đường đi.</p></div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>49 / 50</span></div>
+</section>

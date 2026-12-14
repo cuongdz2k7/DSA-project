@@ -1,0 +1,51 @@
+<section class="slide fg-slide  " id="fg-family-query" data-title="Chọn người trung tâm. Lấy đúng vùng cần xem.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar">
+<div class="xw-tag">
+<span class="dot">
+</span>04 · Bài toán 1 — Phạm vi gia phả</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md">Chọn người trung tâm. <span class="xw-grad">Lấy đúng vùng cần xem.</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="family">
+</div>
+<div class="fg-graph-legend">P06 là target · node nhạt nằm ngoài kết quả</div>
+</div>
+<div class="fg-side">
+<div class="fg-controls" role="group" aria-label="Hướng gia phả">
+<button data-family-dir="ANCESTORS">Tổ tiên</button>
+<button data-family-dir="DESCENDANTS">Hậu duệ</button>
+<button data-family-dir="BOTH">Cả hai</button>
+</div>
+<div class="fg-range">
+<label for="generations">Số đời <strong id="generation-value">2</strong>
+</label>
+<input id="generations" type="range" min="1" max="3" value="2" step="1">
+</div>
+<div class="xw-card soft-purple">
+<h3>Số đời tính cả target</h3>
+<p>
+<span data-math="k">
+</span> đời = target và tối đa <span data-math="k-1">
+</span> cạnh theo mỗi hướng.</p>
+<p id="family-output" aria-live="polite">
+</p>
+</div>
+<div class="fg-takeaway">BOTH là hợp của hai hướng; anh chị em, vợ/chồng không tự động được lấy.</div>
+<p class="fg-caption">Thiếu thế hệ vẫn hợp lệ: trả phần tìm được.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Giữ P06 làm người trung tâm rồi đổi hướng và số đời để người xem nhận ra phạm vi thay đổi. Khi k bằng một, chỉ còn target. Khi k bằng hai và BOTH, kết quả gồm P03, P05, P06 và P08; không kéo thêm P07 vì người đó không phải tổ tiên hay hậu duệ của P06. Tối đa k trừ một cạnh áp dụng cho từng hướng, nên BOTH có thể trải trên hai k trừ một hàng. Những node ngoài phạm vi chỉ được làm nhạt để đối chiếu với graph gốc. Chúng không thuộc kết quả thuật toán. Không tạo thêm người giả để lấp một thế hệ thiếu.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>04 / 13</span>
+</div>
+</section>

@@ -1,0 +1,176 @@
+{
+  "firstFiveArchetypes": {
+    "table": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "two_column": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "content_bullets": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "process_flow": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "executive_summary": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ]
+  },
+  "chosenLayout": {
+    "name": "TITLE_ONLY",
+    "index": 4,
+    "reason": "Allowed native/manual content layout; preferred TITLE_AND_BODY has a very short body placeholder. Reuse template title and its manual region rather than treating placeholder union as safe content area."
+  },
+  "primaryColor": "000000",
+  "profileUnchanged": true,
+  "splitPanelUsed": false,
+  "templateSizeInches": [
+    10,
+    5.625
+  ]
+}

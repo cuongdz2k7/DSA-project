@@ -1,0 +1,79 @@
+/* Editable chapter: templates two-column/process-steps, adapted to the deck tokens. */
+const graph=(name)=>`<div class="bf-graph" ${name==='io-empty'?'data-bf-case="empty" ':''}data-bf-graph="${name}"></div>`,tree=(name)=>`<div class="bf-tree" data-bf-tree="${name}"></div>`;
+const specs=[
+{id:'chapter-relationship-bfs',tag:'PHẦN 07 · BFS / TỔ TIÊN CHUNG',title:'Hai người, <span class="xw-grad">những đường dẫn về tổ tiên chung.</span>',cls:'bf-cover',html:`<div class="bf-cover-grid"><div class="bf-cover-copy"><div class="bf-section-no">07</div><div class="kx-kicker">ĐỘNG CƠ · QUAN SÁT BẰNG CHỨNG</div><p class="bf-cover-lead">Khi xem xét quan hệ huyết thống trước hôn nhân, người dùng cần thấy hai người liên hệ qua những tổ tiên nào.</p><div class="bf-card soft-purple"><h3>P05 và P06 có chung tổ tiên trong ba đời?</h3><ul><li>Tìm mọi tổ tiên chung trong phạm vi.</li><li>Hiện các đường dẫn tới kết quả để người dùng quan sát.</li></ul></div><p class="bf-muted">Ví dụ BFS mới: sáu người, bảy cạnh. Mỗi người chỉ có một node trong graph.</p></div><div class="bf-stage"><div class="bf-stage-title" data-bf-cover-title>Hai người được chọn: P05 / P06</div>${graph('cover')}<div class="bf-note" data-bf-cover-message></div></div></div>`},
+
+{id:'relationship-path-idea',tag:'DỮ LIỆU · ANCESTORPATHS',title:'<span class="xw-grad">ancestorPaths</span> lưu gì?',cls:'bf-ancestor-slide bf-dictionary-slide',html:`
+<p class="bf-concept-lead"><code>ancestorPaths</code> là dictionary được tạo khi chạy BFS từ một source. Nó lưu tất cả các path từ source đến từng vertex mà BFS tìm được trong phạm vi ba đời, kể cả path 0 cạnh chỉ chứa chính source.</p>
+<div class="bf-idea-grid">
+ <div class="bf-stage"><div class="bf-stage-title">Hai path từ <code>P05</code> đến <code>P02</code></div>${graph('idea')}
+  <div class="bf-line-key"><span><i></i> Nét liền · 1 cạnh</span><span><i></i> Nét đứt · 2 cạnh</span></div>
+ </div>
+ <article class="bf-card soft-purple bf-ancestor-map">
+  <h3>Một entry trong <code>ancestorPaths</code> của source <code>P05</code></h3>
+  <p class="bf-ancestor-key" data-bf-ancestor-key><b>Key</b> · ID của vertex ở cuối path. Trong ví dụ này, key là <code>P02</code>.</p>
+  <div class="bf-ancestor-value" data-bf-ancestor-value>
+   <p><b>Value</b> · Danh sách tất cả các path từ source <code>P05</code> đến vertex <code>P02</code> trong phạm vi ba đời.</p>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>1 cạnh</span><code>[P05, P02]</code></div>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>2 cạnh</span><code>[P05, P03, P02]</code></div>
+  </div>
+  <p class="bf-dictionary-note"><b>Một key có thể chứa nhiều path.</b> Dictionary của <code>P05</code> còn có các key <code>P05</code>, <code>P03</code> và <code>P01</code>.</p>
+ </article>
+</div>`},
+{id:'relationship-bfs-trace',tag:'MÔ PHỎNG · BFS TỪNG NGUỒN',title:'Chạy BFS từ <span class="xw-grad">từng nguồn.</span>',cls:'bf-source-trace',html:`<div class="bf-trace-tools"><div class="bf-picker" role="group" aria-label="Nguồn BFS"><button data-bf-source="P05">Nguồn 1 · P05</button><button data-bf-source="P06">Nguồn 2 · P06</button></div><span>Lấy đường → Ghi theo ID cuối → Nối cha mẹ nếu còn trong biên</span></div><div class="bf-trace-heading"><b data-bf-title></b><p data-bf-message></p></div><div class="bf-trace-grid"><div class="bf-stage"><div class="bf-stage-title">FamilyGraph · cạnh cha/mẹ → con</div>${graph('trace')}</div><div class="bf-stage bf-tree-stage"><div class="bf-stage-title">Cây tiền tố · các nhánh đã sinh</div>${tree('trace')}</div><aside class="bf-map-panel"><h3>ancestorPaths</h3><div class="bf-map" data-bf-map></div><p class="bf-map-caption">Khi lấy một đường ra, ghi vào nhóm của ID cuối.</p></aside></div><div class="bf-queue-band"><b>Queue · đầu → cuối</b><div data-bf-queue></div></div>`},
+{id:'relationship-common-evidence',tag:'KẾT QUẢ · GIAO TỔ TIÊN VÀ EVIDENCE',title:'Lấy giao ID, <span class="xw-grad">giữ mọi đường thuộc phần giao.</span>',html:`<div class="bf-evidence-header"><div class="bf-picker" role="group" aria-label="Chọn bằng chứng"><button data-bf-common="P01">Tổ tiên P01</button><button data-bf-common="P02">Tổ tiên P02</button><button data-bf-common="all">Toàn bộ evidence</button></div><b data-bf-evidence-count></b></div><div class="bf-evidence-grid"><div class="bf-stage source-a"><div class="bf-stage-title">Nguồn 1 · P05</div>${tree('first')}</div><div class="bf-stage source-b"><div class="bf-stage-title">Nguồn 2 · P06</div>${tree('second')}</div><div class="bf-stage"><div class="bf-stage-title">Graph bằng chứng</div>${graph('evidence')}</div></div><div class="bf-evidence-paths" data-bf-result-paths></div><div class="bf-note" data-bf-evidence-message></div>`},
+
+{id:'relationship-project-flow',tag:'ÁP DỤNG · RELATIONSHIPCHECKER',title:'Từ ID chung đến <span class="xw-grad">đồ thị bằng chứng.</span>',cls:'bf-proof-flow-slide',html:`
+<div class="bf-proof-flow-grid">
+ <ol class="bf-call-flow">
+   <li data-bf-flow-step class="bf-call-node"><b>Lập danh sách kề ngược</b><code>buildParentsByChild()</code><p><strong>Vào</strong> · FamilyGraph<br><strong>Ra</strong> · ID con → các ID cha mẹ</p></li>
+   <li data-bf-flow-step class="bf-call-node"><b>Tìm đường từ từng nguồn</b><code>findAncestorPaths()</code><p><strong>Vào</strong> · ID nguồn + danh sách kề ngược<br><strong>Ra</strong> · Các đường theo ID cuối</p></li>
+   <li data-bf-flow-step class="bf-call-node"><b>Lấy giao và sắp theo ID</b><code>commonAncestorIds</code><p><strong>Vào</strong> · Khóa của hai lượt BFS<br><strong>Ra</strong> · Các ID có mặt ở cả hai nguồn</p></li>
+   <li data-bf-flow-step class="bf-call-node"><b>Gom đường và dựng bằng chứng</b><code>RelationshipResult</code><p><strong>Vào</strong> · ID chung và các đường tương ứng<br><strong>Ra</strong> · Truy vấn, ID chung, đường, người và cạnh</p></li>
+ </ol>
+ <div class="bf-stage bf-flow-visual">
+   <div class="bf-stage-title" data-bf-flow-title></div>
+   ${graph('project')}
+   <div class="bf-flow-sets" data-bf-flow-sets><span class="source-a"><b>P05</b> · P05, P03, P02, P01</span><span class="source-b"><b>P06</b> · P06, P04, P01, P02</span></div>
+ </div>
+</div>
+<div class="bf-note bf-flow-output" data-bf-flow-output role="status"></div>`},
+{id:'relationship-intersection',tag:'KẾT QUẢ · PHÉP GIAO ID',title:'Tổ tiên chung là những ID <span class="xw-grad">có mặt trong cả hai tập.</span>',html:`
+<p class="bf-concept-lead"><span data-math="A(s)"></span> là tập ID BFS tìm được từ nguồn <span data-math="s"></span> trong ba đời, tính cả <span data-math="s"></span>. Mỗi ID tương ứng với một khóa của <code>ancestorPaths</code>.</p>
+<p class="bf-intersection-math"><span data-math="C=A(\\mathrm{P05})\\cap A(\\mathrm{P06})"></span><span data-bf-intersection-formula></span></p>
+<div class="bf-intersection" data-bf-intersection></div>
+<p class="bf-note bf-intersection-status" data-bf-intersection-status role="status" aria-live="polite"></p>
+<div class="bf-card soft-purple bf-intersection-rules" data-bf-intersection-rules>
+  <p><span data-math="|C|\\ge 1"></span> · Tìm thấy tổ tiên chung trong phạm vi ba đời.</p>
+  <p><span data-math="C=\\varnothing"></span> · Chưa tìm thấy trong phạm vi truy vấn, trên dữ liệu hiện có.</p>
+</div>`},
+{id:'relationship-path-count',tag:'CHỨNG MINH · ĐẾM ĐƯỜNG TRONG HAI CẠNH',title:'Ba lớp đường đi, <span class="xw-grad">mỗi nhóm cạnh được mở rộng một lần.</span>',html:String.raw`<p class="kx-lead"><span data-math="P_s"></span> đếm đường từ nguồn <span data-math="s"></span>; <span data-math="\mathrm{Parents}(s)"></span> là tập cha/mẹ của s; <span data-math="E"></span> là tập cạnh. <span data-math="\deg^-(p)"></span> là số cạnh đi vào <span data-math="p"></span>.</p><div class="bf-count-grid"><div class="bf-stage"><div class="bf-stage-title">Ví dụ P05: <span data-math="1+2+2=5"></span> đường</div>${tree('count')}</div><aside><div class="bf-count-rows"><article data-bf-count="0"><b>0 cạnh</b><span>Một đường chỉ có nguồn.</span><strong>1</strong></article><article data-bf-count="1"><b>1 cạnh</b><span>Một đường tới mỗi cha/mẹ khác nhau.</span><strong>2</strong></article><article data-bf-count="2"><b>2 cạnh</b><span>Nối từng cạnh đi vào các cha/mẹ ở lớp trước.</span><strong>2</strong></article></div><div class="bf-equation" data-math="P_s=1+|\mathrm{Parents}(s)|+\sum_{p\in\mathrm{Parents}(s)}\deg^-(p)"></div><div class="bf-card soft-purple"><ul><li>Các nhóm cạnh có người con khác nhau; không có cạnh bị đếm lặp trong tổng này.</li><li>Đường hai cạnh được ghi rồi dừng, không mở rộng thêm.</li></ul><div class="bf-bound" data-math="P_s\le 1+|E|"></div></div></aside></div>`},
+{id:'relationship-complexity',tag:'CHỨNG MINH · THỜI GIAN TOÀN CHECKER',title:'BFS bị chặn độ sâu; <span class="xw-grad">còn phải giao, sort và gom evidence.</span>',html:String.raw`<p class="kx-lead"><span data-math="|V|,|E|"></span> là số người và cạnh; <span data-math="C"></span> là số tổ tiên chung. Giả định thao tác hash có chi phí kỳ vọng <span data-math="\mathcal{O}(1)"></span>.</p><div class="bf-cost-grid"><table class="bf-cost-table"><thead><tr><th>Phần việc</th><th>Số lượt cần tính</th><th>Chi phí</th></tr></thead><tbody><tr data-bf-cost="0"><td>Tìm người, lập chỉ mục</td><td>Quét danh sách người và cạnh</td><td data-math="\mathcal{O}(|V|+|E|)"></td></tr><tr data-bf-cost="1"><td>Hai BFS trên đường</td><td>Số đường tuyến tính; mỗi đường có tối đa ba ID</td><td data-math="\mathcal{O}(1+|E|)"></td></tr><tr data-bf-cost="2"><td>Giao và sort tổ tiên chung</td><td>Tra key rồi sắp C ID theo thứ tự chuỗi</td><td data-math="\mathcal{O}(|V|+C\log(C+1))"></td></tr><tr data-bf-cost="3"><td>Gom paths và evidence</td><td>Hợp phần tử trên đường, lọc lại graph gốc</td><td data-math="\mathcal{O}(|V|+|E|)"></td></tr></tbody></table><aside class="bf-card soft-purple"><h3>Tổng thời gian</h3><div class="bf-total-formula" data-math="T=\mathcal{O}\!\left(|V|+|E|+C\log(C+1)\right)"></div><p data-bf-cost-message></p></aside></div><div class="bf-note">Độ dài ID được coi là bị chặn. Nếu tăng số đời tùy ý, phải tính theo số và tổng độ dài các tiền tố đường được tạo.</div>`},
+{id:'relationship-memory',tag:'CHỨNG MINH · BỘ NHỚ VÀ GIỚI HẠN BA ĐỜI',title:'Ba đời chặn độ dài đường, <span class="xw-grad">bộ nhớ vẫn phụ thuộc graph.</span>',html:String.raw`<div class="bf-memory-grid"><div class="bf-stage"><div class="bf-stage-title">Fixture: hai lượt BFS sinh <span data-math="5+4=9"></span> đường</div><div class="bf-memory-numbers"><div><strong>3</strong><span>đường chờ nhiều nhất trong queue</span></div><div><strong>3</strong><span>ID nhiều nhất trên mỗi đường</span></div></div><div class="bf-memory-slots" data-bf-memory-slots></div><p class="bf-memory-caption">Mỗi ô là một tiền tố đường, không phải một người mới.</p><div class="bf-equation" data-math="P_{\mathrm{P05}}+P_{\mathrm{P06}}\le 2(1+|E|)"></div></div><aside><div class="bf-card soft-purple" data-bf-memory="0"><h3>Chỉ mục, queue, map và evidence</h3><p>Chỉ mục giữ cạnh; các container giữ đường hoặc tham chiếu tới đường. Evidence là phần người/cạnh có trong input.</p><div class="bf-bound" data-math="S=\mathcal{O}(|V|+|E|)"></div></div><div class="bf-card soft-blue" data-bf-memory="1"><h3>Nếu mỗi người tối đa hai cha/mẹ</h3><div data-math="1+2+4=7"></div><p>Đây là cận khi thêm giả định về số phụ huynh.</p></div><div class="bf-card soft-orange" data-bf-memory="2"><h3>Contract không cho dùng 7 làm cận chung</h3><p>Nhiều phụ huynh UNKNOWN vẫn có thể được chấp nhận. Số lớp cố định không làm bộ nhớ toàn checker thành hằng số.</p></div></aside></div>`}
+];
+// Keep the chapter opener in the shared divider language and make the result
+// evidence trace a distinct, navigable unit after the intersection summary.
+Object.assign(specs[0],{divider:true,title:'<span class="xw-grad">Tổ tiên chung và bằng chứng</span>',lead:'Khi xem xét quan hệ huyết thống trước hôn nhân, người dùng cần thấy hai người liên hệ qua những tổ tiên nào.',detail:'BFS lần ngược quan hệ cha mẹ trong phạm vi ba đời; kết quả giữ mọi đường để người dùng kiểm tra bằng mắt.',number:'07'});
+const ioExamplePanel=(key,first,second,positive)=>`
+<section id="bf-example-${key}" class="bf-io-panel" role="tabpanel" aria-labelledby="bf-example-tab-${key}" ${positive?'':'hidden'}>
+ <div class="bf-stage">
+  <div class="bf-stage-title">FamilyGraph · ${first} và ${second}</div>${graph(positive?'io':'io-empty')}
+  <div class="bf-query"><b>Input · FamilyGraph + CheckRelationshipQuery</b><code>${first}, ${second}</code><span><code>MAX_GENERATIONS = 3</code> · Bản thân, cha mẹ, ông bà.</span></div>
+ </div>
+ <aside class="bf-io-output">
+  <div class="bf-card soft-purple"><h3><code>commonAncestorIds = ${positive?'[P01, P02]':'[]'}</code></h3><p>${positive?'Kết quả giữ 5 path, 6 người và 7 cạnh làm bằng chứng.':'Q09 và Q10 có chung cụ ở đời thứ tư.'}</p></div>
+  <div class="bf-card ${positive?'soft-blue':'soft-pink'}"><p><b><code>related() = ${positive?'true':'false'}</code></b> · ${positive?'Có tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.':'Chưa tìm thấy tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.'}</p></div>
+  <p class="bf-note bf-example-note" data-bf-example-message role="status"></p>
+  <div class="bf-source-legend"><span class="source-a">● Nguồn 1 · ${first}</span><span class="source-b">● Nguồn 2 · ${second}</span></div>
+ </aside>
+</section>`;
+const ioExample={id:'relationship-input-output',tag:'BÀI TOÁN CON · INPUT / OUTPUT',title:'Nhận FamilyGraph và hai ID, <span class="xw-grad">trả tổ tiên chung cùng các path.</span>',cls:'bf-example-slide',html:`
+<div class="bf-picker bf-case-tabs" role="tablist" aria-label="Ví dụ Input/Output">
+ <button id="bf-example-tab-related" role="tab" aria-controls="bf-example-related" aria-selected="true" data-bf-example-tab="related">Có tổ tiên chung trong 3 đời</button>
+ <button id="bf-example-tab-unrelated" role="tab" aria-controls="bf-example-unrelated" aria-selected="false" tabindex="-1" data-bf-example-tab="unrelated">Chưa tìm thấy tổ tiên chung trong 3 đời</button>
+</div>
+<div class="bf-io-cases">${ioExamplePanel('related','P05','P06',true)}${ioExamplePanel('unrelated','Q09','Q10',false)}</div>`};
+const pathTrace={id:'relationship-evidence-trace',tag:'TRACE · GHÉP ĐƯỜNG THEO TỔ TIÊN CHUNG',title:'Cùng một tổ tiên, <span class="xw-grad">đối chiếu một đường từ mỗi nguồn.</span>',html:`<div class="bf-proof-summary"><b>commonAncestorIds = [P01, P02]</b><span data-bf-proof-count>3 cặp đường · 5 RelationshipPath</span></div><div class="bf-proof-layout"><div class="bf-stage bf-proof-graph"><div class="bf-stage-title">FamilyGraph · hai đường cùng kết thúc ở tổ tiên đang xét</div>${graph('evidence-trace')}<div class="bf-proof-direction"><i class="bf-proof-key source-a"></i> P05 <span>·</span> <i class="bf-proof-key source-b"></i> P06 <span>·</span> mũi tên gốc vẫn cha/mẹ → con</div></div><aside class="bf-proof-aside"><div class="bf-proof-current"><span data-bf-proof-step>Chuẩn bị</span><b data-bf-proof-title>Chọn một tổ tiên chung</b><code data-bf-proof-path>—</code><p data-bf-proof-message>Mỗi nhịp ghép một đường từ P05 và một đường từ P06 tới cùng một tổ tiên.</p></div><div class="bf-proof-ledger" data-bf-proof-ledger></div><p class="bf-proof-contract">Đây là cách đối chiếu bằng chứng; <code>RelationshipResult.paths</code> vẫn lưu từng đường riêng.</p></aside></div>`};
+const order=['chapter-relationship-bfs','relationship-input-output','relationship-path-idea','relationship-bfs-trace','relationship-intersection','relationship-project-flow','relationship-common-evidence','relationship-evidence-trace','relationship-complexity','relationship-memory'];
+const byId=new Map(specs.map(s=>[s.id,s]));byId.set(pathTrace.id,pathTrace);byId.set(ioExample.id,ioExample);specs.splice(0,specs.length,...order.map(id=>byId.get(id)));
+module.exports=specs;

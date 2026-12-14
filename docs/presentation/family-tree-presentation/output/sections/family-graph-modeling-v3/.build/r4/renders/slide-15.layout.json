@@ -1,0 +1,1309 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/vaxsvy10",
+    "index": 14,
+    "layout": {
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "masterLayoutName": "simple-light-2",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 540
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY",
+      "type": "titleOnly",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/lc36twzu",
+          "editable": false,
+          "name": "Google Shape;35;p6",
+          "position": {
+            "left": 788.38,
+            "top": 0,
+            "width": 171.62,
+            "height": 181.68
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0,
+            "top": 0.38677,
+            "right": 0.41877,
+            "bottom": 0
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 2,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/yps7ih03",
+          "editable": false,
+          "name": "Google Shape;36;p6",
+          "position": {
+            "left": 1.18,
+            "top": 447.43,
+            "width": 147.4,
+            "height": 92.57
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0.14001,
+            "top": 0,
+            "right": 0,
+            "bottom": 0.46173
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "layout",
+          "id": "sh/ixknepcf",
+          "editable": false,
+          "name": "Google Shape;37;p6",
+          "position": {
+            "left": 75.59,
+            "top": 46.72,
+            "width": 808.82,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "name": "simple-light-2",
+      "type": "master",
+      "backgroundColor": "lt1",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Google Shape;6;p1",
+          "position": {
+            "left": 74.88,
+            "top": 46.72,
+            "width": 810.24,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/d03a143i",
+          "editable": false,
+          "name": "Google Shape;7;p1",
+          "position": {
+            "left": 74.88,
+            "top": 120.99,
+            "width": 810.24,
+            "height": 358.68
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/547mhg3m",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.13
+      },
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 9.6,
+          "right": 9.6,
+          "bottom": 9.6,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "runs": [
+            {
+              "index": 1,
+              "text": " "
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/k3y5ov21",
+      "editable": true,
+      "name": "s15_title",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.12
+      },
+      "geometry": "rect",
+      "text": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 9.6,
+          "bottom": 0,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Bộ nhớ tăng theo số đỉnh và cạnh",
+          "style": {
+            "fontSize": 40,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Bộ nhớ tăng theo số đỉnh và cạnh",
+              "anchor": 1,
+              "fontSize": 40,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "verticalAlignment": "top",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 9.6,
+                "bottom": 0,
+                "left": 9.6
+              },
+              "useParagraphSpacing": true
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/76p4jqls",
+      "editable": true,
+      "name": "s15_body_prompt",
+      "position": {
+        "left": 85.44,
+        "top": 125.76,
+        "width": 792,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/65gnqlk7",
+      "editable": true,
+      "name": "s15_body_source",
+      "position": {
+        "left": 85.44,
+        "top": 489.6,
+        "width": 508.8,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Source: Phép đếm fixture / Princeton",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Source: Phép đếm fixture / Princeton",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source: Phép đếm fixture / Princeton",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/t87ml0ji",
+      "editable": true,
+      "name": "s15_body_page",
+      "position": {
+        "left": 835.2,
+        "top": 489.6,
+        "width": 41.28,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "15",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "15",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "15",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "right",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/upkrilwj",
+      "editable": true,
+      "name": "s15_body_sum",
+      "position": {
+        "left": 85.44,
+        "top": 379.2,
+        "width": 787.2,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "O(n) + O(m) = O(n + m)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "O(n) + O(m) = O(n + m)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/5wvax0f6",
+      "editable": true,
+      "name": "s15_body_definitions",
+      "position": {
+        "left": 85.44,
+        "top": 177.6,
+        "width": 446.4,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "n = | V | ,m = | E |",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "n = | V | ,m = | E |",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/judsvqxg",
+      "editable": true,
+      "name": "s15_body_assumptions",
+      "position": {
+        "left": 576,
+        "top": 169.92,
+        "width": 297.6,
+        "height": 58.56
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Ví dụ: 6 đỉnh, 5 cạnh.\nID/tham chiếu có kích thước\nhằng số.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ví dụ: 6 đỉnh, 5 cạnh.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ví dụ: 6 đỉnh, 5 cạnh.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "ID/tham chiếu có kích thước",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ID/tham chiếu có kích thước",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 3,
+          "text": "hằng số.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "hằng số.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/0z29cbyh",
+      "editable": true,
+      "name": "s15_body_rows_heading",
+      "position": {
+        "left": 85.44,
+        "top": 249.6,
+        "width": 288,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Quản lý danh sách",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Quản lý danh sách",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Quản lý danh sách",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/l0bqlgf2",
+      "editable": true,
+      "name": "s15_body_rows_explanation",
+      "position": {
+        "left": 393.6,
+        "top": 246.72,
+        "width": 302.4,
+        "height": 51.84
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Mỗi đỉnh có một phần\nquản lý danh sách.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mỗi đỉnh có một phần",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mỗi đỉnh có một phần",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "quản lý danh sách.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "quản lý danh sách.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/1kjyt83e",
+      "editable": true,
+      "name": "s15_body_rows_cost",
+      "position": {
+        "left": 734.4,
+        "top": 246.72,
+        "width": 139.2,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "O(n)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "O(n)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/fi1grylo",
+      "editable": true,
+      "name": "s15_body_entries_heading",
+      "position": {
+        "left": 85.44,
+        "top": 318.72,
+        "width": 288,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Lưu các mục kề",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Lưu các mục kề",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Lưu các mục kề",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ehsfyt43",
+      "editable": true,
+      "name": "s15_body_entries_explanation",
+      "position": {
+        "left": 393.6,
+        "top": 315.84,
+        "width": 302.4,
+        "height": 51.84
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Mỗi cạnh góp đúng một mục;\ntổng mục kề bằng số cạnh.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mỗi cạnh góp đúng một mục;",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mỗi cạnh góp đúng một mục;",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "tổng mục kề bằng số cạnh.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "tổng mục kề bằng số cạnh.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/p8jyx83q",
+      "editable": true,
+      "name": "s15_body_entries_cost",
+      "position": {
+        "left": 734.4,
+        "top": 315.84,
+        "width": 139.2,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "O(m)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "O(m)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/25sf2d4z",
+      "editable": true,
+      "name": "s15_body_constant_explanation",
+      "position": {
+        "left": 85.44,
+        "top": 454.08,
+        "width": 374.4,
+        "height": 26.88
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Hai chỉ mục chỉ làm tăng hằng số:",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Hai chỉ mục chỉ làm tăng hằng số:",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Hai chỉ mục chỉ làm tăng hằng số:",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/dc3y1s3m",
+      "editable": true,
+      "name": "s15_body_constant_equation",
+      "position": {
+        "left": 489.6,
+        "top": 442.56,
+        "width": 384,
+        "height": 40.32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "O(2n + 2m) = O(n + m)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "O(2n + 2m) = O(n + m)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    }
+  ]
+}

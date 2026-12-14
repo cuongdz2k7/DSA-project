@@ -1,0 +1,3432 @@
+{
+  "date": "2026-10-22",
+  "ok": true,
+  "scope": "Phase 1 handoff only; no source contracts, rules, content or deck modified. Runtime inventoried but not source-reviewed as design material.",
+  "inventory_groups": {
+    "runtime": 2892,
+    "active": 51,
+    "raw_extraction": 688,
+    "history": 39,
+    "icons": 675,
+    "screenshots": 52
+  },
+  "files_inventoried": 4397,
+  "parsed": {
+    "json": 64,
+    "pptx_crc": 2,
+    "utf8_text": 32,
+    "python_ast": 14,
+    "png": 57,
+    "xml": 1350
+  },
+  "errors": [],
+  "package": {
+    "template_sha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9",
+    "template_hash_matches_phase1": true,
+    "base_sha256": "57fdf5c36b5a45ebc1073485283c696fb9d0e9f8c7660824108dda12d1a55102",
+    "source_slides": 52,
+    "base_slides": 0,
+    "masters": 2,
+    "layouts_all_masters": 33,
+    "theme_count": 3,
+    "design_xml_semantically_preserved": true,
+    "missing_relationship_targets": [],
+    "slide_dimensions_in": [
+      10.0,
+      5.625
+    ]
+  },
+  "masters": [
+    {
+      "index": 0,
+      "part": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "simple-light-2",
+      "themes": [
+        "/ppt/theme/theme3.xml"
+      ],
+      "layout_count": 31,
+      "layouts": [
+        {
+          "index": 0,
+          "name": "TITLE",
+          "part": "/ppt/slideLayouts/slideLayout1.xml",
+          "sample_slides": [
+            1
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "CENTER_TITLE (3)",
+              "geometry_in": [
+                0.864,
+                1.3145,
+                4.9528,
+                3.5538
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"7000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                6.3588,
+                3.95,
+                2.7772,
+                0.8911
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 1,
+          "name": "SECTION_HEADER",
+          "part": "/ppt/slideLayouts/slideLayout2.xml",
+          "sample_slides": [
+            5
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.8633,
+                3.0763,
+                5.542,
+                1.9587
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"5000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.9467,
+                0.8471,
+                1.8068,
+                1.5
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"8000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 5,
+          "non_placeholder_shapes": 5
+        },
+        {
+          "index": 2,
+          "name": "TITLE_AND_BODY",
+          "part": "/ppt/slideLayouts/slideLayout3.xml",
+          "sample_slides": [],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "BODY (2)",
+              "geometry_in": [
+                0.7874,
+                1.3296,
+                8.4252,
+                0.44
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 3,
+          "name": "TITLE_AND_TWO_COLUMNS",
+          "part": "/ppt/slideLayouts/slideLayout4.xml",
+          "sample_slides": [],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.5285,
+                4.0411,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7315,
+                4.0411,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.5285,
+                3.4148,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7313,
+                3.4148,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        },
+        {
+          "index": 4,
+          "name": "TITLE_ONLY",
+          "part": "/ppt/slideLayouts/slideLayout5.xml",
+          "sample_slides": [
+            18,
+            21,
+            26,
+            28
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 5,
+          "name": "ONE_COLUMN_TEXT",
+          "part": "/ppt/slideLayouts/slideLayout6.xml",
+          "sample_slides": [],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4327,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                1.9276,
+                4.6969,
+                2.0876
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 4,
+          "non_placeholder_shapes": 4
+        },
+        {
+          "index": 6,
+          "name": "MAIN_POINT",
+          "part": "/ppt/slideLayouts/slideLayout7.xml",
+          "sample_slides": [
+            12
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.78,
+                1.4295,
+                6.1319,
+                2.7661
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"6000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 7,
+          "name": "SECTION_TITLE_AND_DESCRIPTION",
+          "part": "/ppt/slideLayouts/slideLayout8.xml",
+          "sample_slides": [
+            4
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                1.0577,
+                0.8501,
+                5.3291,
+                1.2986
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"6000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.0577,
+                2.3188,
+                5.3291,
+                0.7339
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 7,
+          "non_placeholder_shapes": 7
+        },
+        {
+          "index": 8,
+          "name": "CAPTION_ONLY",
+          "part": "/ppt/slideLayouts/slideLayout9.xml",
+          "sample_slides": [
+            14
+          ],
+          "placeholders": [
+            {
+              "idx": 2,
+              "type": "PICTURE (18)",
+              "geometry_in": [
+                0.0,
+                0.0,
+                10.0,
+                5.625
+              ],
+              "level1_defRPr": [],
+              "body_insets_emu": {}
+            },
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                4.3903,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2500\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        },
+        {
+          "index": 9,
+          "name": "BIG_NUMBER",
+          "part": "/ppt/slideLayouts/slideLayout10.xml",
+          "sample_slides": [
+            16
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                2.0284,
+                3.3483,
+                7.1916,
+                1.143
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"6000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                2.0284,
+                4.4914,
+                7.1916,
+                0.5436
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 1,
+          "non_placeholder_shapes": 1
+        },
+        {
+          "index": 10,
+          "name": "BLANK",
+          "part": "/ppt/slideLayouts/slideLayout11.xml",
+          "sample_slides": [],
+          "placeholders": [],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        },
+        {
+          "index": 11,
+          "name": "TITLE_ONLY_1",
+          "part": "/ppt/slideLayouts/slideLayout12.xml",
+          "sample_slides": [
+            19,
+            22,
+            29,
+            33
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 12,
+          "name": "TITLE_ONLY_2",
+          "part": "/ppt/slideLayouts/slideLayout13.xml",
+          "sample_slides": [
+            20,
+            23,
+            30,
+            34
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 13,
+          "name": "BLANK_1_1_1_1_1_1",
+          "part": "/ppt/slideLayouts/slideLayout14.xml",
+          "sample_slides": [
+            3
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.8707,
+                1.7154,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.8707,
+                3.009,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.4894,
+                1.7154,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.8707,
+                4.3025,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 6,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.4894,
+                3.009,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 7,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.4894,
+                4.3025,
+                0.8035,
+                0.6401
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7874,
+                1.6231,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 8,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.406,
+                1.6231,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 9,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.406,
+                2.9166,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 13,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7874,
+                2.9166,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 14,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7874,
+                4.2102,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 15,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.406,
+                4.2102,
+                2.5213,
+                0.8248
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 4,
+          "non_placeholder_shapes": 4
+        },
+        {
+          "index": 14,
+          "name": "BLANK_1_1",
+          "part": "/ppt/slideLayouts/slideLayout15.xml",
+          "sample_slides": [
+            13
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                3.3381,
+                2.7487,
+                5.8819,
+                0.7238
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7262,
+                0.59,
+                7.4938,
+                2.0377
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"3000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 15,
+          "name": "ONE_COLUMN_TEXT_1",
+          "part": "/ppt/slideLayouts/slideLayout16.xml",
+          "sample_slides": [
+            7
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4327,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                1.9276,
+                4.6969,
+                2.0876
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 4,
+          "non_placeholder_shapes": 4
+        },
+        {
+          "index": 16,
+          "name": "CUSTOM",
+          "part": "/ppt/slideLayouts/slideLayout17.xml",
+          "sample_slides": [
+            15
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.5677,
+                1.196,
+                3.8491,
+                1.813
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.5677,
+                3.3328,
+                3.8491,
+                1.2208
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "PICTURE (18)",
+              "geometry_in": [
+                0.78,
+                0.5838,
+                3.1824,
+                4.4573
+              ],
+              "level1_defRPr": [],
+              "body_insets_emu": {}
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 17,
+          "name": "TITLE_AND_TWO_COLUMNS_1",
+          "part": "/ppt/slideLayouts/slideLayout18.xml",
+          "sample_slides": [
+            8
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.4425,
+                2.5644,
+                2.77,
+                1.81
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7875,
+                2.5644,
+                2.77,
+                1.81
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7875,
+                1.9532,
+                2.77,
+                0.6112
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.4425,
+                1.9532,
+                2.77,
+                0.6112
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 18,
+          "name": "TITLE_AND_TWO_COLUMNS_1_1",
+          "part": "/ppt/slideLayouts/slideLayout19.xml",
+          "sample_slides": [
+            6
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.4633,
+                1.9071,
+                3.7493,
+                2.3465
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                1.9071,
+                3.7493,
+                2.3465
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 19,
+          "name": "TITLE_AND_TWO_COLUMNS_1_1_1",
+          "part": "/ppt/slideLayouts/slideLayout20.xml",
+          "sample_slides": [
+            31
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                1.3932,
+                6.0991,
+                1.5299
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                2.9788,
+                6.0991,
+                1.5299
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 20,
+          "name": "CUSTOM_6",
+          "part": "/ppt/slideLayouts/slideLayout21.xml",
+          "sample_slides": [
+            9
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7875,
+                2.5811,
+                2.5213,
+                1.4301
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.7394,
+                2.5811,
+                2.5213,
+                1.4301
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                6.6913,
+                2.5811,
+                2.5213,
+                1.4301
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7875,
+                1.8593,
+                2.5213,
+                0.7218
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.7394,
+                1.8593,
+                2.5213,
+                0.7218
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 6,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                6.6913,
+                1.8593,
+                2.5213,
+                0.7218
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 21,
+          "name": "CUSTOM_5",
+          "part": "/ppt/slideLayouts/slideLayout22.xml",
+          "sample_slides": [
+            10
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                1.996,
+                3.0741,
+                1.0443
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.9648,
+                1.996,
+                3.0741,
+                1.0443
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                3.812,
+                3.0741,
+                1.0443
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.9648,
+                3.812,
+                3.0741,
+                1.0443
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                1.5918,
+                3.0741,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 6,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                3.4079,
+                3.0741,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 7,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.9647,
+                1.5918,
+                3.0741,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 8,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.9647,
+                3.4079,
+                3.0741,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 22,
+          "name": "CUSTOM_7",
+          "part": "/ppt/slideLayouts/slideLayout23.xml",
+          "sample_slides": [
+            11
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                1.8703,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.914,
+                1.8703,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                3.7625,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.914,
+                3.7625,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                7.0407,
+                1.8703,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 6,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                7.0407,
+                3.7625,
+                2.1719,
+                1.2087
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 7,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                1.4614,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 8,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.914,
+                1.4614,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 9,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                7.0407,
+                1.4614,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 13,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.7874,
+                3.3501,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 14,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                3.914,
+                3.3501,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 15,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                7.0407,
+                3.3501,
+                2.1719,
+                0.4124
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 23,
+          "name": "TITLE_AND_TWO_COLUMNS_2",
+          "part": "/ppt/slideLayouts/slideLayout24.xml",
+          "sample_slides": [
+            27
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.0551,
+                2.3354,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                2.307,
+                2.3354,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.0551,
+                1.7091,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                2.3068,
+                1.7091,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.0551,
+                4.4087,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 6,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                2.307,
+                4.4087,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 7,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.0551,
+                3.7824,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 8,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                2.3068,
+                3.7824,
+                2.6302,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 24,
+          "name": "CUSTOM_8",
+          "part": "/ppt/slideLayouts/slideLayout25.xml",
+          "sample_slides": [
+            17
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.0835,
+                0.59,
+                5.1365,
+                0.8409
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"4500\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.0835,
+                1.3949,
+                5.1365,
+                0.5098
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.0835,
+                2.1551,
+                5.1365,
+                0.8409
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"4500\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.0835,
+                2.96,
+                5.1365,
+                0.5098
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                4.0835,
+                3.7203,
+                5.1365,
+                0.8409
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"4500\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 5,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                4.0835,
+                4.5252,
+                5.1365,
+                0.5098
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 1,
+          "non_placeholder_shapes": 1
+        },
+        {
+          "index": 25,
+          "name": "SECTION_HEADER_1",
+          "part": "/ppt/slideLayouts/slideLayout26.xml",
+          "sample_slides": [
+            25
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                3.5586,
+                3.0763,
+                5.542,
+                1.9587
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"5000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                3.642,
+                1.489,
+                1.8068,
+                1.5
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"8000\"><a:solidFill><a:schemeClr val=\"dk2\"/></a:solidFill></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 4,
+          "non_placeholder_shapes": 4
+        },
+        {
+          "index": 26,
+          "name": "CUSTOM_3_1",
+          "part": "/ppt/slideLayouts/slideLayout27.xml",
+          "sample_slides": [
+            32
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.78,
+                0.59,
+                4.8645,
+                1.1578
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"6000\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                0.78,
+                1.7701,
+                4.8645,
+                1.1578
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"1600\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 4
+        },
+        {
+          "index": 27,
+          "name": "CUSTOM_9",
+          "part": "/ppt/slideLayouts/slideLayout28.xml",
+          "sample_slides": [],
+          "placeholders": [],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 28,
+          "name": "CUSTOM_9_1",
+          "part": "/ppt/slideLayouts/slideLayout29.xml",
+          "sample_slides": [],
+          "placeholders": [],
+          "inherited_pictures": 2,
+          "non_placeholder_shapes": 2
+        },
+        {
+          "index": 29,
+          "name": "TITLE_AND_BODY_1",
+          "part": "/ppt/slideLayouts/slideLayout30.xml",
+          "sample_slides": [
+            2
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "BODY (2)",
+              "geometry_in": [
+                0.7874,
+                1.3296,
+                8.4252,
+                0.44
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 3,
+          "non_placeholder_shapes": 3
+        },
+        {
+          "index": 30,
+          "name": "TITLE_AND_TWO_COLUMNS_3",
+          "part": "/ppt/slideLayouts/slideLayout31.xml",
+          "sample_slides": [
+            24
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7874,
+                0.4867,
+                8.4252,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.5285,
+                4.0411,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 2,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7315,
+                4.0411,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" b=\"0\"/>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 3,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                5.5285,
+                3.4148,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            },
+            {
+              "idx": 4,
+              "type": "SUBTITLE (4)",
+              "geometry_in": [
+                1.7313,
+                3.4148,
+                2.7402,
+                0.6263
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\" sz=\"2000\"><a:solidFill><a:schemeClr val=\"dk1\"/></a:solidFill><a:latin typeface=\"Prata\"/><a:ea typeface=\"Prata\"/><a:cs typeface=\"Prata\"/><a:sym typeface=\"Prata\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "part": "/ppt/slideMasters/slideMaster2.xml",
+      "name": "simple-light-2",
+      "themes": [
+        "/ppt/theme/theme1.xml"
+      ],
+      "layout_count": 2,
+      "layouts": [
+        {
+          "index": 0,
+          "name": "BLANK",
+          "part": "/ppt/slideLayouts/slideLayout32.xml",
+          "sample_slides": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            52
+          ],
+          "placeholders": [],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        },
+        {
+          "index": 1,
+          "name": "CUSTOM",
+          "part": "/ppt/slideLayouts/slideLayout33.xml",
+          "sample_slides": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            45,
+            50,
+            51
+          ],
+          "placeholders": [
+            {
+              "idx": 0,
+              "type": "TITLE (1)",
+              "geometry_in": [
+                0.7912,
+                0.5589,
+                8.4177,
+                0.5276
+              ],
+              "level1_defRPr": [
+                "<a:defRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:pvml=\"urn:schemas-microsoft-com:office:powerpoint\" xmlns:com=\"http://schemas.openxmlformats.org/drawingml/2006/compatibility\" xmlns:p14=\"http://schemas.microsoft.com/office/powerpoint/2010/main\" xmlns:p15=\"http://schemas.microsoft.com/office/powerpoint/2012/main\" xmlns:ahyp=\"http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor\"><a:solidFill><a:schemeClr val=\"lt1\"/></a:solidFill><a:latin typeface=\"Arial\"/><a:ea typeface=\"Arial\"/><a:cs typeface=\"Arial\"/><a:sym typeface=\"Arial\"/></a:defRPr>"
+              ],
+              "body_insets_emu": {
+                "bIns": "91425",
+                "lIns": "91425",
+                "rIns": "91425",
+                "tIns": "91425"
+              }
+            }
+          ],
+          "inherited_pictures": 0,
+          "non_placeholder_shapes": 0
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "ppt/theme/theme1.xml": {
+      "palette": {
+        "dk1": "0E2A47",
+        "lt1": "FFFFFF",
+        "dk2": "869FB2",
+        "lt2": "FFFFFF",
+        "accent1": "FFFFFF",
+        "accent2": "FFFFFF",
+        "accent3": "FFFFFF",
+        "accent4": "FFFFFF",
+        "accent5": "FFFFFF",
+        "accent6": "FFFFFF",
+        "hlink": "869FB2",
+        "folHlink": "0097A7"
+      },
+      "fonts": [
+        [
+          "majorFont",
+          "Arial"
+        ],
+        [
+          "minorFont",
+          "Arial"
+        ]
+      ]
+    },
+    "ppt/theme/theme2.xml": {
+      "palette": {
+        "dk1": "000000",
+        "lt1": "FFFFFF",
+        "dk2": "158158",
+        "lt2": "F3F3F3",
+        "accent1": "058DC7",
+        "accent2": "50B432",
+        "accent3": "ED561B",
+        "accent4": "EDEF00",
+        "accent5": "24CBE5",
+        "accent6": "64E572",
+        "hlink": "2200CC",
+        "folHlink": "551A8B"
+      },
+      "fonts": [
+        [
+          "majorFont",
+          "Arial"
+        ],
+        [
+          "minorFont",
+          "Arial"
+        ]
+      ]
+    },
+    "ppt/theme/theme3.xml": {
+      "palette": {
+        "dk1": "000000",
+        "lt1": "FFFFFF",
+        "dk2": "A1A8C0",
+        "lt2": "E1E5EE",
+        "accent1": "FFFFFF",
+        "accent2": "FFFFFF",
+        "accent3": "FFFFFF",
+        "accent4": "FFFFFF",
+        "accent5": "FFFFFF",
+        "accent6": "FFFFFF",
+        "hlink": "191919",
+        "folHlink": "0097A7"
+      },
+      "fonts": [
+        [
+          "majorFont",
+          "Arial"
+        ],
+        [
+          "minorFont",
+          "Arial"
+        ]
+      ]
+    }
+  },
+  "master1_placeholder_styles": [
+    {
+      "placeholder": {
+        "type": "title"
+      },
+      "level1": [
+        [
+          "defRPr",
+          {
+            "sz": "3000"
+          }
+        ],
+        [
+          "solidFill",
+          {}
+        ],
+        [
+          "latin",
+          {
+            "typeface": "Prata"
+          }
+        ],
+        [
+          "ea",
+          {
+            "typeface": "Prata"
+          }
+        ],
+        [
+          "cs",
+          {
+            "typeface": "Prata"
+          }
+        ],
+        [
+          "sym",
+          {
+            "typeface": "Prata"
+          }
+        ]
+      ]
+    },
+    {
+      "placeholder": {
+        "idx": "1",
+        "type": "body"
+      },
+      "level1": [
+        [
+          "defRPr",
+          {
+            "sz": "1200"
+          }
+        ],
+        [
+          "solidFill",
+          {}
+        ],
+        [
+          "latin",
+          {
+            "typeface": "Roboto"
+          }
+        ],
+        [
+          "ea",
+          {
+            "typeface": "Roboto"
+          }
+        ],
+        [
+          "cs",
+          {
+            "typeface": "Roboto"
+          }
+        ],
+        [
+          "sym",
+          {
+            "typeface": "Roboto"
+          }
+        ]
+      ]
+    }
+  ],
+  "source_slides": [
+    {
+      "slide": 1,
+      "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+      "layout_name": "TITLE",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 2,
+      "layout_part": "/ppt/slideLayouts/slideLayout30.xml",
+      "layout_name": "TITLE_AND_BODY_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 4,
+      "tables": 1,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 3,
+      "layout_part": "/ppt/slideLayouts/slideLayout14.xml",
+      "layout_name": "BLANK_1_1_1_1_1_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 4,
+      "layout_part": "/ppt/slideLayouts/slideLayout8.xml",
+      "layout_name": "SECTION_TITLE_AND_DESCRIPTION",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 5,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "SECTION_HEADER",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 6,
+      "layout_part": "/ppt/slideLayouts/slideLayout19.xml",
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 3,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 7,
+      "layout_part": "/ppt/slideLayouts/slideLayout16.xml",
+      "layout_name": "ONE_COLUMN_TEXT_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 8,
+      "layout_part": "/ppt/slideLayouts/slideLayout18.xml",
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 5,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 9,
+      "layout_part": "/ppt/slideLayouts/slideLayout21.xml",
+      "layout_name": "CUSTOM_6",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 7,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 10,
+      "layout_part": "/ppt/slideLayouts/slideLayout22.xml",
+      "layout_name": "CUSTOM_5",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 11,
+      "layout_part": "/ppt/slideLayouts/slideLayout23.xml",
+      "layout_name": "CUSTOM_7",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 12,
+      "layout_part": "/ppt/slideLayouts/slideLayout7.xml",
+      "layout_name": "MAIN_POINT",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 1,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 13,
+      "layout_part": "/ppt/slideLayouts/slideLayout15.xml",
+      "layout_name": "BLANK_1_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 14,
+      "layout_part": "/ppt/slideLayouts/slideLayout9.xml",
+      "layout_name": "CAPTION_ONLY",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 1,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 3,
+      "native_connectors": 0
+    },
+    {
+      "slide": 15,
+      "layout_part": "/ppt/slideLayouts/slideLayout17.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 16,
+      "layout_part": "/ppt/slideLayouts/slideLayout10.xml",
+      "layout_name": "BIG_NUMBER",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 2,
+      "native_connectors": 0
+    },
+    {
+      "slide": 17,
+      "layout_part": "/ppt/slideLayouts/slideLayout25.xml",
+      "layout_name": "CUSTOM_8",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 6,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 2,
+      "native_connectors": 0
+    },
+    {
+      "slide": 18,
+      "layout_part": "/ppt/slideLayouts/slideLayout5.xml",
+      "layout_name": "TITLE_ONLY",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 3,
+      "native_connectors": 0
+    },
+    {
+      "slide": 19,
+      "layout_part": "/ppt/slideLayouts/slideLayout12.xml",
+      "layout_name": "TITLE_ONLY_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 14,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 20,
+      "layout_part": "/ppt/slideLayouts/slideLayout13.xml",
+      "layout_name": "TITLE_ONLY_2",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 16,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 9
+    },
+    {
+      "slide": 21,
+      "layout_part": "/ppt/slideLayouts/slideLayout5.xml",
+      "layout_name": "TITLE_ONLY",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 18,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 12
+    },
+    {
+      "slide": 22,
+      "layout_part": "/ppt/slideLayouts/slideLayout12.xml",
+      "layout_name": "TITLE_ONLY_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 1,
+      "tables": 1,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 23,
+      "layout_part": "/ppt/slideLayouts/slideLayout13.xml",
+      "layout_name": "TITLE_ONLY_2",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 8,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 24,
+      "layout_part": "/ppt/slideLayouts/slideLayout31.xml",
+      "layout_name": "TITLE_AND_TWO_COLUMNS_3",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 5,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 4,
+      "native_connectors": 0
+    },
+    {
+      "slide": 25,
+      "layout_part": "/ppt/slideLayouts/slideLayout26.xml",
+      "layout_name": "SECTION_HEADER_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 26,
+      "layout_part": "/ppt/slideLayouts/slideLayout5.xml",
+      "layout_name": "TITLE_ONLY",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 7
+    },
+    {
+      "slide": 27,
+      "layout_part": "/ppt/slideLayouts/slideLayout24.xml",
+      "layout_name": "TITLE_AND_TWO_COLUMNS_2",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 4,
+      "native_connectors": 0
+    },
+    {
+      "slide": 28,
+      "layout_part": "/ppt/slideLayouts/slideLayout5.xml",
+      "layout_name": "TITLE_ONLY",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 1,
+      "tables": 1,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 29,
+      "layout_part": "/ppt/slideLayouts/slideLayout12.xml",
+      "layout_name": "TITLE_ONLY_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 4
+    },
+    {
+      "slide": 30,
+      "layout_part": "/ppt/slideLayouts/slideLayout13.xml",
+      "layout_name": "TITLE_ONLY_2",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 17,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 4,
+      "native_connectors": 0
+    },
+    {
+      "slide": 31,
+      "layout_part": "/ppt/slideLayouts/slideLayout20.xml",
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 3,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    },
+    {
+      "slide": 32,
+      "layout_part": "/ppt/slideLayouts/slideLayout27.xml",
+      "layout_name": "CUSTOM_3_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 33,
+      "layout_part": "/ppt/slideLayouts/slideLayout12.xml",
+      "layout_name": "TITLE_ONLY_1",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 4,
+      "native_connectors": 0
+    },
+    {
+      "slide": 34,
+      "layout_part": "/ppt/slideLayouts/slideLayout13.xml",
+      "layout_name": "TITLE_ONLY_2",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 35,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 36,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 2,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 37,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 10,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 38,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 7,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 5,
+      "native_connectors": 0
+    },
+    {
+      "slide": 39,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 288,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 40,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 2152,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 41,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 271,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 44
+    },
+    {
+      "slide": 42,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 133,
+      "tables": 4,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 3
+    },
+    {
+      "slide": 43,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 287,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 16
+    },
+    {
+      "slide": 44,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 276,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 24
+    },
+    {
+      "slide": 45,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 336,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 46,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 280,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 47,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 421,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 48,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 521,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 49,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 502,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 50,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 271,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 51,
+      "layout_part": "/ppt/slideLayouts/slideLayout33.xml",
+      "layout_name": "CUSTOM",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 240,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 0,
+      "native_connectors": 0
+    },
+    {
+      "slide": 52,
+      "layout_part": "/ppt/slideLayouts/slideLayout32.xml",
+      "layout_name": "BLANK",
+      "master_part": "/ppt/slideMasters/slideMaster2.xml",
+      "text_shapes": 0,
+      "tables": 0,
+      "charts": 0,
+      "picture_elements": 1,
+      "native_connectors": 0
+    }
+  ],
+  "source_slides_with_timing_or_transition": [],
+  "aliases": {
+    "template_alias_equal": true,
+    "content_alias_equal": true
+  },
+  "profile_unknown_fields": [],
+  "profile_paths": [
+    {
+      "key": "template_path",
+      "path": "base_template.pptx",
+      "exists": true
+    },
+    {
+      "key": "content_layout_catalog_path",
+      "path": "content_layout.json",
+      "exists": true
+    },
+    {
+      "key": "archetypes_catalog_path",
+      "path": "archetypes.json",
+      "exists": true
+    },
+    {
+      "key": "icon_pack_dir",
+      "path": "icons",
+      "exists": true
+    }
+  ],
+  "source_paths": [
+    {
+      "file": "resolved_manifest.json",
+      "key": "source_template",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "template_catalog.json",
+      "key": "template_path",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "template_layout.json",
+      "key": "template_path",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "archetypes.json",
+      "key": "source_template",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "slides_manifest.json",
+      "key": "source_path",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "slide_analysis.json",
+      "key": "source_path",
+      "value": "../templates/template.pptx",
+      "exists": true
+    },
+    {
+      "file": "pptx-evidence.json",
+      "key": "source",
+      "value": "../templates/template.pptx",
+      "exists": true
+    }
+  ],
+  "resolved_archetypes": {
+    "bar_chart": 31,
+    "big_number": 31,
+    "content_bullets": 31,
+    "content_text": 31,
+    "executive_summary": 31,
+    "four_column": 31,
+    "green_panel_text": 31,
+    "icon_grid": 31,
+    "line_chart": 31,
+    "matrix_2x2": 31,
+    "pie_chart": 31,
+    "process_flow": 31,
+    "table": 31,
+    "three_column": 31,
+    "two_column": 31
+  },
+  "split_panel_flags": [],
+  "color_zones_present": false,
+  "fallback_333333_occurrences_in_bindings": 45,
+  "screenshot_references_ok": true,
+  "migration_originals_missing": [],
+  "preserved_original_file_count": 4343,
+  "protected_files_sha256": {
+    "rules\\CONTENT_RULES.md": "bd90e50f61591c16d7d8f1effac4492cfd82de36a4d09d22dd56a1c65bcca069",
+    "rules\\DESIGN_RULES.md": "7e8d9aebd5ae4a7aaa3bb336119f7893fd81c7123c3350a7e90cf043fc19f0c2",
+    "rules\\EDITING_RULES.md": "5a45d4cc0186e9be7184d8ccaaf05a553f0137af9f35889983b1eb7f8e835a8a",
+    "rules\\VISUAL_RULES.md": "9d00327a8e586185772389e7c7dbea059efb7eba205f890ec4664a3b866ef370",
+    "content\\CONTENT_PLAN.md": "50ef918e620f49c223d21d053f6919cabdbeb9f862d92da77ad1b31a4fc52067",
+    "content\\SLIDE_SPECS.md": "68d7ad16578d4f73896ae131a10bb49e24370da4bec2c2085eef4c47514a7284",
+    "deck\\README.md": "769bf5b8d04f2ef2dc988f0669af5b7373d1d467667bad1a75780e0c54a2ab17",
+    "output\\README.md": "61bcf706558927796d5c6b3660af0a6caf48870e8a234c6f8957ede9630bcdb9"
+  },
+  "existing_profile": {
+    "name": "family-tree",
+    "template_path": "base_template.pptx",
+    "content_layout_catalog_path": "content_layout.json",
+    "archetypes_catalog_path": "archetypes.json",
+    "primary_color_hex": "FFFFFF",
+    "text_color_light": "FFFFFF",
+    "text_color_dark": "000000",
+    "default_font_size_pt": 12,
+    "allowed_fonts": [
+      "Prata",
+      "Roboto"
+    ],
+    "allowed_colors_hex": [
+      "000000",
+      "FFFFFF",
+      "A1A8C0",
+      "E1E5EE"
+    ],
+    "min_font_size_pt": 10,
+    "max_font_size_pt": 80,
+    "default_layout_index": 4,
+    "icon_pack_dir": "icons"
+  },
+  "fresh_preflight": {
+    "file": "handoff-preflight.json",
+    "ok": true,
+    "summary": {
+      "by_severity": {
+        "warning": 1
+      },
+      "by_code": {
+        "OPTIONAL_DEPENDENCY_MISSING": 1
+      }
+    },
+    "issues": [
+      {
+        "code": "OPTIONAL_DEPENDENCY_MISSING",
+        "severity": "warning",
+        "message": "soffice is unavailable. Required for PDF conversion during layout preview and screenshot extraction",
+        "path": "dependencies.soffice"
+      }
+    ]
+  }
+}

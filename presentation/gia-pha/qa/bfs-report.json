@@ -1,0 +1,723 @@
+{
+  "checks": [
+    "Fixture: two common IDs, five paths, six evidence people, seven real edges",
+    "Ten-person fixture has no common ancestor at three generations and exactly Q01/Q02 with four paths at four generations",
+    "FIFO path snapshots; map changes only on RECORD; two-edge boundary retained; later path to P02 remains queued",
+    "Equal-length routes, zero-edge direct ancestry, missing data, out-of-window ancestor, unrelated pair and >7 UNKNOWN-parent paths",
+    "Forty prior slide IDs and contents preserved; BFS adds one evidence-trace slide",
+    "Both tabs own their steps; four outside edges never enter three-generation evidence; tab changes reset the selected mode",
+    "Every browser snapshot matches map/queue; person positions fixed for both source traces",
+    "All seven graph edges avoid unrelated person nodes and labels",
+    "BFS divider, project flow and method precede trace; evidence paths have a dedicated slide",
+    "Two accessible case tabs switch one full-size graph and output, with distinct source colors and keyboard navigation",
+    "Evidence selections show 2, 3 and 5 paths without synthesizing extra edges",
+    "Three source-pair combinations are highlighted by common ancestor; result paths remain five separate paths and final graph keeps seven real edges",
+    "Graph, both selected path trees and source nodes preserve the same two source colors in all-evidence mode",
+    "A shared edge uses two colored stroke layers on the same geometry and a single arrow with a legend",
+    "BFS particle runs from child up to parent while stored arrow direction stays parent→child",
+    "Pause freezes edge particle and playback",
+    "Changing source resets snapshots and cancels old motion",
+    "Map and table do not replay effects after each step",
+    "Next/Previous restore identical snapshots; dock Reset clears map and restores initial queue",
+    "Actual autoplay reaches final map with both P02 paths and an empty queue",
+    "Leaving slide cancels particles and has no result confetti",
+    "Both routes to the shared ancestor draw in source colors, one real edge at a time in reverse traversal order",
+    "Case-mode Pause, rapid tab switches, autoplay and Reset cancel stale motion and preserve the three-generation output"
+  ],
+  "layouts": [
+    {
+      "id": "chapter-relationship-bfs",
+      "width": 1920,
+      "bad": [],
+      "state": "divider"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1920,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1920,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "15"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "30"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "width": 1440,
+      "bad": [],
+      "state": "divider"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1440,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1440,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "15"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "30"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "width": 1366,
+      "bad": [],
+      "state": "divider"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-idea",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-project-flow",
+      "width": 1366,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-bfs-method",
+      "width": 1366,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "15"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "30"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-common-evidence",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-path-count",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "relationship-memory",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1920,
+      "bad": [],
+      "state": "outside-0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1920,
+      "bad": [],
+      "state": "outside-1"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1920,
+      "bad": [],
+      "state": "outside-2"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1440,
+      "bad": [],
+      "state": "outside-0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1440,
+      "bad": [],
+      "state": "outside-1"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1440,
+      "bad": [],
+      "state": "outside-2"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1366,
+      "bad": [],
+      "state": "outside-0"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1366,
+      "bad": [],
+      "state": "outside-1"
+    },
+    {
+      "id": "relationship-problem-io",
+      "width": 1366,
+      "bad": [],
+      "state": "outside-2"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "P05-done"
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "P06-done"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "screenshots": [
+    "qa\\bfs-renders\\chapter-relationship-bfs-1920-divider.png",
+    "qa\\bfs-renders\\relationship-problem-io-1920-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1920-1.png",
+    "qa\\bfs-renders\\relationship-path-idea-1920-0.png",
+    "qa\\bfs-renders\\relationship-path-idea-1920-1.png",
+    "qa\\bfs-renders\\relationship-project-flow-1920-0.png",
+    "qa\\bfs-renders\\relationship-project-flow-1920-3.png",
+    "qa\\bfs-renders\\relationship-project-flow-1920-6.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1920-0.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1920-2.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1920-4.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1920-0.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1920-15.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1920-30.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1920-0.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1920-1.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1920-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1920-0.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1920-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1920-4.png",
+    "qa\\bfs-renders\\relationship-path-count-1920-0.png",
+    "qa\\bfs-renders\\relationship-path-count-1920-2.png",
+    "qa\\bfs-renders\\relationship-path-count-1920-3.png",
+    "qa\\bfs-renders\\relationship-complexity-1920-0.png",
+    "qa\\bfs-renders\\relationship-complexity-1920-2.png",
+    "qa\\bfs-renders\\relationship-complexity-1920-4.png",
+    "qa\\bfs-renders\\relationship-memory-1920-0.png",
+    "qa\\bfs-renders\\relationship-memory-1920-1.png",
+    "qa\\bfs-renders\\relationship-memory-1920-2.png",
+    "qa\\bfs-renders\\chapter-relationship-bfs-1440-divider.png",
+    "qa\\bfs-renders\\relationship-problem-io-1440-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1440-1.png",
+    "qa\\bfs-renders\\relationship-path-idea-1440-0.png",
+    "qa\\bfs-renders\\relationship-path-idea-1440-1.png",
+    "qa\\bfs-renders\\relationship-project-flow-1440-0.png",
+    "qa\\bfs-renders\\relationship-project-flow-1440-3.png",
+    "qa\\bfs-renders\\relationship-project-flow-1440-6.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1440-0.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1440-2.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1440-4.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1440-0.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1440-15.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1440-30.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1440-0.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1440-1.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1440-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1440-0.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1440-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1440-4.png",
+    "qa\\bfs-renders\\relationship-path-count-1440-0.png",
+    "qa\\bfs-renders\\relationship-path-count-1440-2.png",
+    "qa\\bfs-renders\\relationship-path-count-1440-3.png",
+    "qa\\bfs-renders\\relationship-complexity-1440-0.png",
+    "qa\\bfs-renders\\relationship-complexity-1440-2.png",
+    "qa\\bfs-renders\\relationship-complexity-1440-4.png",
+    "qa\\bfs-renders\\relationship-memory-1440-0.png",
+    "qa\\bfs-renders\\relationship-memory-1440-1.png",
+    "qa\\bfs-renders\\relationship-memory-1440-2.png",
+    "qa\\bfs-renders\\chapter-relationship-bfs-1366-divider.png",
+    "qa\\bfs-renders\\relationship-problem-io-1366-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1366-1.png",
+    "qa\\bfs-renders\\relationship-path-idea-1366-0.png",
+    "qa\\bfs-renders\\relationship-path-idea-1366-1.png",
+    "qa\\bfs-renders\\relationship-project-flow-1366-0.png",
+    "qa\\bfs-renders\\relationship-project-flow-1366-3.png",
+    "qa\\bfs-renders\\relationship-project-flow-1366-6.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1366-0.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1366-2.png",
+    "qa\\bfs-renders\\relationship-bfs-method-1366-4.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1366-0.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1366-15.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1366-30.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1366-0.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1366-1.png",
+    "qa\\bfs-renders\\relationship-common-evidence-1366-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1366-0.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1366-2.png",
+    "qa\\bfs-renders\\relationship-evidence-trace-1366-4.png",
+    "qa\\bfs-renders\\relationship-path-count-1366-0.png",
+    "qa\\bfs-renders\\relationship-path-count-1366-2.png",
+    "qa\\bfs-renders\\relationship-path-count-1366-3.png",
+    "qa\\bfs-renders\\relationship-complexity-1366-0.png",
+    "qa\\bfs-renders\\relationship-complexity-1366-2.png",
+    "qa\\bfs-renders\\relationship-complexity-1366-4.png",
+    "qa\\bfs-renders\\relationship-memory-1366-0.png",
+    "qa\\bfs-renders\\relationship-memory-1366-1.png",
+    "qa\\bfs-renders\\relationship-memory-1366-2.png",
+    "qa\\bfs-renders\\relationship-problem-io-1920-outside-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1920-outside-1.png",
+    "qa\\bfs-renders\\relationship-problem-io-1920-outside-2.png",
+    "qa\\bfs-renders\\relationship-problem-io-1440-outside-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1440-outside-1.png",
+    "qa\\bfs-renders\\relationship-problem-io-1440-outside-2.png",
+    "qa\\bfs-renders\\relationship-problem-io-1366-outside-0.png",
+    "qa\\bfs-renders\\relationship-problem-io-1366-outside-1.png",
+    "qa\\bfs-renders\\relationship-problem-io-1366-outside-2.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1366-P05-done.png",
+    "qa\\bfs-renders\\relationship-bfs-trace-1366-P06-done.png"
+  ],
+  "motions": [],
+  "layoutIssues": [],
+  "passed": true
+}

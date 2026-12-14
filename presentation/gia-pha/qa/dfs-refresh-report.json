@@ -1,0 +1,318 @@
+{
+  "checks": [
+    "51 slide: BFS thêm trace từng đường, DFS giữ nội dung cũ",
+    "Các nguồn cũ giữ nội dung sau khi chuẩn hóa markup LaTeX và số thứ tự/footer",
+    "Trace thực sự bỏ qua VISITED: C>B",
+    "Trace thực sự bỏ qua VISITED: F>E",
+    "Pop G/F/D trên bản sao; activePath thật không bị thay đổi và A nằm ngoài witness",
+    "Mô phỏng DFS: chín node pop và mười một cạnh draw khi mở slide",
+    "Hiệu ứng visit cũ giữ translate của node A",
+    "Pop bản sao có chip rời stack",
+    "Pause dừng được hiệu ứng pop mới",
+    "Reset dọn chip pop và phục hồi stack",
+    "Rời slide hủy lượt phát, không có callback/particle cũ"
+  ],
+  "layouts": [
+    {
+      "id": "dfs-three-states",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1920,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1920,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1920,
+      "bad": [],
+      "state": "cycle"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1920,
+      "bad": [],
+      "state": "dag"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1440,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1440,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1440,
+      "bad": [],
+      "state": "cycle"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1440,
+      "bad": [],
+      "state": "dag"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-three-states",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "dfs-visited-proof",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "width": 1366,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "dfs-complexity",
+      "width": 1366,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1366,
+      "bad": [],
+      "state": "cycle"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "width": 1366,
+      "bad": [],
+      "state": "dag"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "screenshots": [
+    "qa\\dfs-refresh-renders\\dfs-three-states-1920-0.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1920-2.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1920-3.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1920-0.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1920-1.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1920-2.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1920-0.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1920-3.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1920-6.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1920-0.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1920-2.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1920-4.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1920-cycle.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1920-dag.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1440-0.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1440-2.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1440-3.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1440-0.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1440-1.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1440-2.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1440-0.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1440-3.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1440-6.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1440-0.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1440-2.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1440-4.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1440-cycle.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1440-dag.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1366-0.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1366-2.png",
+    "qa\\dfs-refresh-renders\\dfs-three-states-1366-3.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1366-0.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1366-1.png",
+    "qa\\dfs-refresh-renders\\dfs-visited-proof-1366-2.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1366-0.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1366-3.png",
+    "qa\\dfs-refresh-renders\\dfs-cycle-witness-1366-6.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1366-0.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1366-2.png",
+    "qa\\dfs-refresh-renders\\dfs-complexity-1366-4.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1366-cycle.png",
+    "qa\\dfs-refresh-renders\\dfs-trace-cycle-1366-dag.png"
+  ],
+  "layoutIssues": [],
+  "passed": true
+}

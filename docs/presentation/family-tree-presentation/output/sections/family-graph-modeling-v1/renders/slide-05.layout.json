@@ -1,0 +1,2418 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "layout": {
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "masterLayoutName": "simple-light-2",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 540
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY",
+      "type": "titleOnly",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/lc36twzu",
+          "editable": false,
+          "name": "Google Shape;35;p6",
+          "position": {
+            "left": 788.38,
+            "top": 0,
+            "width": 171.62,
+            "height": 181.68
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0,
+            "top": 0.38677,
+            "right": 0.41877,
+            "bottom": 0
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 2,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/yps7ih03",
+          "editable": false,
+          "name": "Google Shape;36;p6",
+          "position": {
+            "left": 1.18,
+            "top": 447.43,
+            "width": 147.4,
+            "height": 92.57
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0.14001,
+            "top": 0,
+            "right": 0,
+            "bottom": 0.46173
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "layout",
+          "id": "sh/ixknepcf",
+          "editable": false,
+          "name": "Google Shape;37;p6",
+          "position": {
+            "left": 75.59,
+            "top": 46.72,
+            "width": 808.82,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "name": "simple-light-2",
+      "type": "master",
+      "backgroundColor": "lt1",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Google Shape;6;p1",
+          "position": {
+            "left": 74.88,
+            "top": 46.72,
+            "width": 810.24,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/d03a143i",
+          "editable": false,
+          "name": "Google Shape;7;p1",
+          "position": {
+            "left": 74.88,
+            "top": 120.99,
+            "width": 810.24,
+            "height": 358.68
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/dgbulwnm",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.13
+      },
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 9.6,
+          "right": 9.6,
+          "bottom": 9.6,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "runs": [
+            {
+              "index": 1,
+              "text": " "
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/cf2tcr61",
+      "editable": true,
+      "name": "s05_title",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.12
+      },
+      "geometry": "rect",
+      "text": "Câu trả lời cần nối các bản ghi",
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 9.6,
+          "bottom": 0,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Câu trả lời cần nối các bản ghi",
+          "style": {
+            "fontSize": 40,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Câu trả lời cần nối các bản ghi",
+              "anchor": 1,
+              "fontSize": 40,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "verticalAlignment": "top",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 9.6,
+                "bottom": 0,
+                "left": 9.6
+              },
+              "useParagraphSpacing": true
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/z2tcnm5s",
+      "editable": true,
+      "name": "s05_body_prompt",
+      "position": {
+        "left": 85.44,
+        "top": 125.76,
+        "width": 792,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Phạm vi đang xét: E, cha/mẹ và ông/bà của E.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Phạm vi đang xét: E, cha/mẹ và ông/bà của E.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Phạm vi đang xét: E, cha/mẹ và ông/bà của E.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/yhkbe1o7",
+      "editable": true,
+      "name": "s05_body_fixture",
+      "position": {
+        "left": 85.44,
+        "top": 483.84,
+        "width": 307.2,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Source: Ví dụ giả định · A–F",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Source: Ví dụ giả định · A–F",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source: Ví dụ giả định · A–F",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/l4bupwny",
+      "editable": true,
+      "name": "s05_body_page",
+      "position": {
+        "left": 835.2,
+        "top": 483.84,
+        "width": 41.28,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "05",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "right",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/032tgr6d",
+      "editable": true,
+      "name": "s05_body_people_head",
+      "position": {
+        "left": 85.44,
+        "top": 167.04,
+        "width": 225.6,
+        "height": 31.68
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Người",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Người",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Người",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/n6dcr65o",
+      "editable": true,
+      "name": "s05_body_edge_head",
+      "position": {
+        "left": 342.72,
+        "top": 167.04,
+        "width": 187.2,
+        "height": 31.68
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Quan hệ",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Quan hệ",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Quan hệ",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "table",
+      "scope": "slide",
+      "id": "tb/vex4n2t4",
+      "editable": true,
+      "name": "table_persons",
+      "position": {
+        "left": 85.44,
+        "top": 207.36,
+        "width": 220.8,
+        "height": 235.2
+      },
+      "text": "ID | Gender\nA | MALE\nB | FEMALE\nC | MALE\nD | FEMALE\nE | UNK\nF | UNK",
+      "rows": 7,
+      "cols": 2,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 207.36,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "ID",
+          "fillColor": "#E1E5EE",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": true,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "ID",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "ID",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": true,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 207.36,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "Gender",
+          "fillColor": "#E1E5EE",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": true,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Gender",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Gender",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": true,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 2,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 240.96,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "A",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "A",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "A",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 240.96,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "MALE",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "MALE",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "MALE",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 3,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 274.56,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "B",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "B",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "B",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 3,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 274.56,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "FEMALE",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "FEMALE",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "FEMALE",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 4,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 308.16,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "C",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "C",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "C",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 4,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 308.16,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "MALE",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "MALE",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "MALE",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 5,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 341.76,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "D",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "D",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "D",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 5,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 341.76,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "FEMALE",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "FEMALE",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "FEMALE",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 6,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 375.36,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "E",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "E",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "E",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 6,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 375.36,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "UNK",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "UNK",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "UNK",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 7,
+          "column": 1,
+          "position": {
+            "left": 85.44,
+            "top": 408.96,
+            "width": 67.2,
+            "height": 33.6
+          },
+          "text": "F",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "F",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "F",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 7,
+          "column": 2,
+          "position": {
+            "left": 152.64,
+            "top": 408.96,
+            "width": 153.6,
+            "height": 33.6
+          },
+          "text": "UNK",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "UNK",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "UNK",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/w32dkbuh",
+      "editable": true,
+      "name": "s5_rule_persons_0",
+      "position": {
+        "left": 85.44,
+        "top": 240.96,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#A1A8C0",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/x4vedgvm",
+      "editable": true,
+      "name": "s5_rule_persons_1",
+      "position": {
+        "left": 85.44,
+        "top": 274.56,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/ahkvi1cb",
+      "editable": true,
+      "name": "s5_rule_persons_2",
+      "position": {
+        "left": 85.44,
+        "top": 308.16,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/v2twb6dw",
+      "editable": true,
+      "name": "s5_rule_persons_3",
+      "position": {
+        "left": 85.44,
+        "top": 341.76,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/k7mxovud",
+      "editable": true,
+      "name": "s5_rule_persons_4",
+      "position": {
+        "left": 85.44,
+        "top": 375.36,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/58vehgvy",
+      "editable": true,
+      "name": "s5_rule_persons_5",
+      "position": {
+        "left": 85.44,
+        "top": 408.96,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/i54fmlc7",
+      "editable": true,
+      "name": "s5_rule_persons_6",
+      "position": {
+        "left": 85.44,
+        "top": 442.56,
+        "width": 220.8,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 16,
+      "kind": "table",
+      "scope": "slide",
+      "id": "tb/sn6po36d",
+      "editable": true,
+      "name": "table_relations",
+      "position": {
+        "left": 342.72,
+        "top": 207.36,
+        "width": 187.2,
+        "height": 201.6
+      },
+      "text": "Cha/mẹ | Con\nA | C\nB | C\nA | D\nB | D\nC | E",
+      "rows": 6,
+      "cols": 2,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 207.36,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "Cha/mẹ",
+          "fillColor": "#E1E5EE",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": true,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Cha/mẹ",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Cha/mẹ",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": true,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 207.36,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "Con",
+          "fillColor": "#E1E5EE",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": true,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Con",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Con",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": true,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 2,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 240.96,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "A",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "A",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "A",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 240.96,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "C",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "C",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "C",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 3,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 274.56,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "B",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "B",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "B",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 3,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 274.56,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "C",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "C",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "C",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 4,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 308.16,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "A",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "A",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "A",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 4,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 308.16,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "D",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "D",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "D",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 5,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 341.76,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "B",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "B",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "B",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 5,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 341.76,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "D",
+          "fillColor": "#FFFFFF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "D",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "D",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 6,
+          "column": 1,
+          "position": {
+            "left": 342.72,
+            "top": 375.36,
+            "width": 110.4,
+            "height": 33.6
+          },
+          "text": "C",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "C",
+              "style": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "C",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "left",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 6,
+          "column": 2,
+          "position": {
+            "left": 453.12,
+            "top": 375.36,
+            "width": 76.8,
+            "height": 33.6
+          },
+          "text": "E",
+          "fillColor": "#BFD3FF",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "center",
+            "wrap": "none",
+            "autoFit": "none"
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "E",
+              "style": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "E",
+                  "fontSize": 16,
+                  "typeface": "Roboto",
+                  "color": "#000000",
+                  "bold": false,
+                  "alignment": "center",
+                  "wrap": "none",
+                  "autoFit": "none"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/sb6xsvu9",
+      "editable": true,
+      "name": "s5_rule_relations_0",
+      "position": {
+        "left": 342.72,
+        "top": 240.96,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#A1A8C0",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/tcfel0vu",
+      "editable": true,
+      "name": "s5_rule_relations_1",
+      "position": {
+        "left": 342.72,
+        "top": 274.56,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/hgrmpwj2",
+      "editable": true,
+      "name": "s5_rule_relations_2",
+      "position": {
+        "left": 342.72,
+        "top": 308.16,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/gfi5grih",
+      "editable": true,
+      "name": "s5_rule_relations_3",
+      "position": {
+        "left": 342.72,
+        "top": 341.76,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/fe94nm1w",
+      "editable": true,
+      "name": "s5_rule_relations_4",
+      "position": {
+        "left": 342.72,
+        "top": 375.36,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/ud0ne10b",
+      "editable": true,
+      "name": "s5_rule_relations_5",
+      "position": {
+        "left": 342.72,
+        "top": 408.96,
+        "width": 187.2,
+        "height": 0
+      },
+      "geometry": "straightConnector1",
+      "lineColor": "#E1E5EE",
+      "lineWidth": 0.67
+    },
+    {
+      "order": 23,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/pkr6tgjy",
+      "editable": true,
+      "name": "s05_body_aside_head",
+      "position": {
+        "left": 579.84,
+        "top": 182.4,
+        "width": 288,
+        "height": 34.56
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Cần giữ nhất quán",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cần giữ nhất quán",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cần giữ nhất quán",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/4ji5kbid",
+      "editable": true,
+      "name": "s05_body_aside_0",
+      "position": {
+        "left": 579.84,
+        "top": 238.08,
+        "width": 295.68,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Đúng người theo ID.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Đúng người theo ID.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Đúng người theo ID.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/3i94r61s",
+      "editable": true,
+      "name": "s05_body_aside_1",
+      "position": {
+        "left": 579.84,
+        "top": 275.52,
+        "width": 295.68,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Đúng chiều quan hệ.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Đúng chiều quan hệ.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Đúng chiều quan hệ.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/2h0ni107",
+      "editable": true,
+      "name": "s05_body_aside_2",
+      "position": {
+        "left": 579.84,
+        "top": 312.96,
+        "width": 295.68,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Đúng phạm vi thế hệ.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Đúng phạm vi thế hệ.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Đúng phạm vi thế hệ.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/5o7mhcju",
+      "editable": true,
+      "name": "s05_body_aside_3",
+      "position": {
+        "left": 579.84,
+        "top": 350.4,
+        "width": 295.68,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Có bản ghi làm căn cứ.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Có bản ghi làm căn cứ.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Có bản ghi làm căn cứ.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    }
+  ]
+}

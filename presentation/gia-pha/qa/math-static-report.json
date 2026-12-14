@@ -1,0 +1,363 @@
+{
+  "errors": [],
+  "external": [],
+  "checks": [
+    "All 103 initial formulas render through local KaTeX",
+    "Dynamic prose in the opening section is also rendered without replaying motion",
+    "Original dual-mode DFS trace remains slide 22",
+    "Every controller snapshot renders formulas; five table-based traces have no repeated table effects"
+  ],
+  "formulas": [
+    {
+      "id": "fg-motivation",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-multihop",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-input",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-family-query",
+      "states": 1,
+      "count": 6,
+      "problems": []
+    },
+    {
+      "id": "fg-common-query",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "chapter-graph-model",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-model",
+      "states": 1,
+      "count": 2,
+      "problems": []
+    },
+    {
+      "id": "fg-direction",
+      "states": 1,
+      "count": 1,
+      "problems": []
+    },
+    {
+      "id": "fg-dag",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-not-tree",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-adjacency",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "fg-memory",
+      "states": 1,
+      "count": 4,
+      "problems": []
+    },
+    {
+      "id": "fg-ready",
+      "states": 1,
+      "count": 1,
+      "problems": []
+    },
+    {
+      "id": "chapter-input-validation",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "input-pipeline-overview",
+      "states": 7,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "input-parse-structure",
+      "states": 22,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "states": 3,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "input-normalize-model",
+      "states": 5,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "dfs-three-states",
+      "states": 4,
+      "count": 2,
+      "problems": []
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "states": 35,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "dfs-visited-proof",
+      "states": 3,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "states": 7,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "dfs-complexity",
+      "states": 5,
+      "count": 22,
+      "problems": []
+    },
+    {
+      "id": "chapter-kahn",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "kahn-motivation",
+      "states": 3,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "topo-definition",
+      "states": 3,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "kahn-preparation",
+      "states": 3,
+      "count": 2,
+      "problems": []
+    },
+    {
+      "id": "kahn-explainer",
+      "states": 4,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "kahn-trace",
+      "states": 40,
+      "count": 1,
+      "problems": []
+    },
+    {
+      "id": "kahn-complexity",
+      "states": 5,
+      "count": 20,
+      "problems": []
+    },
+    {
+      "id": "chapter-family-tree",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "family-pipeline-overview",
+      "states": 4,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "family-builder-method",
+      "states": 4,
+      "count": 8,
+      "problems": []
+    },
+    {
+      "id": "family-dp-order",
+      "states": 2,
+      "count": 6,
+      "problems": []
+    },
+    {
+      "id": "family-builder-trace",
+      "states": 35,
+      "count": 1,
+      "problems": []
+    },
+    {
+      "id": "family-label-rules",
+      "states": 7,
+      "count": 6,
+      "problems": []
+    },
+    {
+      "id": "family-label-trace",
+      "states": 8,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "states": 4,
+      "count": 1,
+      "problems": []
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "states": 1,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-problem-io",
+      "states": 2,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-path-idea",
+      "states": 2,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-project-flow",
+      "states": 7,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-bfs-method",
+      "states": 5,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "states": 31,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-common-evidence",
+      "states": 3,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "states": 7,
+      "count": 0,
+      "problems": []
+    },
+    {
+      "id": "relationship-path-count",
+      "states": 4,
+      "count": 9,
+      "problems": []
+    },
+    {
+      "id": "relationship-complexity",
+      "states": 5,
+      "count": 8,
+      "problems": []
+    },
+    {
+      "id": "relationship-memory",
+      "states": 3,
+      "count": 4,
+      "problems": []
+    }
+  ],
+  "tableMotion": [
+    {
+      "id": "kahn-trace",
+      "events": 40,
+      "tableFx": []
+    },
+    {
+      "id": "family-builder-trace",
+      "events": 35,
+      "tableFx": []
+    },
+    {
+      "id": "family-label-rules",
+      "events": 7,
+      "tableFx": []
+    },
+    {
+      "id": "family-label-trace",
+      "events": 8,
+      "tableFx": []
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "events": 35,
+      "tableFx": []
+    }
+  ],
+  "screenshots": [
+    "qa\\math-static-renders\\dfs-three-states-1920.png",
+    "qa\\math-static-renders\\dfs-complexity-1920.png",
+    "qa\\math-static-renders\\kahn-complexity-1920.png",
+    "qa\\math-static-renders\\family-builder-method-1920.png",
+    "qa\\math-static-renders\\family-label-rules-1920.png",
+    "qa\\math-static-renders\\dfs-three-states-1440.png",
+    "qa\\math-static-renders\\dfs-complexity-1440.png",
+    "qa\\math-static-renders\\kahn-complexity-1440.png",
+    "qa\\math-static-renders\\family-builder-method-1440.png",
+    "qa\\math-static-renders\\family-label-rules-1440.png",
+    "qa\\math-static-renders\\dfs-three-states-1366.png",
+    "qa\\math-static-renders\\dfs-complexity-1366.png",
+    "qa\\math-static-renders\\kahn-complexity-1366.png",
+    "qa\\math-static-renders\\family-builder-method-1366.png",
+    "qa\\math-static-renders\\family-label-rules-1366.png"
+  ],
+  "passed": true
+}

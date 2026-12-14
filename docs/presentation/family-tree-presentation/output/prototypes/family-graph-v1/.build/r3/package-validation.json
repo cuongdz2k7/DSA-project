@@ -1,0 +1,2633 @@
+{
+  "ok": true,
+  "claimBoundary": "OOXML/static checks only; Microsoft PowerPoint edit/save/reopen not performed. Final renderer inspected separately.",
+  "checks": 518,
+  "failures": [],
+  "counts": {
+    "slides": 8,
+    "nativeTables": 13,
+    "nativeNodes": 18,
+    "nativeGraphConnectors": 6
+  },
+  "pptxSha256": "1c93132b57d3211af53c12ce6488f75801b90e05a743d9994f1d798bd13b654b",
+  "details": [
+    {
+      "rule": "package-crc",
+      "passed": true,
+      "detail": "ZIP CRCs valid"
+    },
+    {
+      "rule": "template-dimensions",
+      "passed": true,
+      "detail": {
+        "cy": "5143500",
+        "cx": "9144000"
+      }
+    },
+    {
+      "rule": "slide-count",
+      "passed": true,
+      "detail": "8 prototype frames, N1–N3 only"
+    },
+    {
+      "rule": "scope",
+      "passed": true,
+      "detail": "No N4–N9 frames"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide1: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide1: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide1: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide1: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_0"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_0"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_0"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_1"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_1"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_1"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_2"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_2"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_2"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_3"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_3"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_3"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "1:s01_body_aside_4"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "1:s01_body_aside_4"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "1:s01_body_aside_4"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide1: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide1: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide1: table Roboto12"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide1: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide1: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide2: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide2: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide2: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide2: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_aside_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_aside_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_aside_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_aside_0"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_aside_0"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_aside_0"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_aside_1"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_aside_1"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_aside_1"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_aside_2"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_aside_2"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_aside_2"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "2:s02_body_aside_3"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "2:s02_body_aside_3"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "2:s02_body_aside_3"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide2: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide2: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide2: table Roboto12"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide2: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide2: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide3: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide3: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide3: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide3: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_aside_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_aside_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_aside_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_aside_0"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_aside_0"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_aside_0"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_aside_1"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_aside_1"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_aside_1"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "3:s03_body_aside_2"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "3:s03_body_aside_2"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "3:s03_body_aside_2"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide3: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide3: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide3: table Roboto12"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide3: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide3: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide4: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide4: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide4: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide4: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_0"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_0"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_0"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_1"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_1"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_1"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_2"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_2"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_2"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_3"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_3"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_3"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "4:s04_body_aside_4"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "4:s04_body_aside_4"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "4:s04_body_aside_4"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide4: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide4: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide4: table Roboto12"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide4: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide4: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide5: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide5: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide5: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide5: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_aside_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_aside_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_aside_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_aside_0"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_aside_0"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_aside_0"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_aside_1"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_aside_1"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_aside_1"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_aside_2"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_aside_2"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_aside_2"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "5:s05_body_aside_3"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "5:s05_body_aside_3"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "5:s05_body_aside_3"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide5: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide5: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide5: table Roboto12"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide5: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide5: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide6: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide6: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide6: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide6: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_body_people_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_body_people_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_body_people_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:A 'A\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:A"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:A: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:A: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:A neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:A: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:B 'B\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:B"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:B: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:B: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:B neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:B: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:C 'C\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:C"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:C: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:C: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:C neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:C: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:D 'D\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:D"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:D: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:D: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:D neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:D: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:E 'E\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:E"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:E: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:E: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:E neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:E: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "6:F 'F\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "6:F"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "6:F: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "6:F: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "6:F neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "6:F: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "6:s06_body_gender_key"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "6:s06_body_gender_key"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "6:s06_body_gender_key"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide6: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide6: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide6: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide6: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide7: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide7: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide7: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide7: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:A 'A\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:A"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:A: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:A: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:A neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:A: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:A: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:B 'B\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:B"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:B: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:B: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:B neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:B: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:B: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_C_state_active"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_C_state_active"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_C_state_active"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:C 'C\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:C"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:C: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:C: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:C active"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:C: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:C: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:D 'D\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:D"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:D: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:D: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:D neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:D: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:D: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_E_state_active"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_E_state_active"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_E_state_active"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:E 'E\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:E"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:E: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:E: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:E active"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:E: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:E: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "7:F 'F\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "7:F"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "7:F: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "7:F: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "7:F neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "7:F: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "7:F: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_gender_key"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_gender_key"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_gender_key"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "7:s07_body_direction"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "7:s07_body_direction"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "7:s07_body_direction"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "7:C→E"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "7:C→E: ('4', '0')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "7:C→E: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "7:C→E"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide7: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide7: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide7: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide7: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "native-no-raster",
+      "passed": true,
+      "detail": "slide8: no slide-owned picture; inherited source decorations remain"
+    },
+    {
+      "rule": "no-shrink",
+      "passed": true,
+      "detail": "slide8: no shrink-to-fit"
+    },
+    {
+      "rule": "flat-owned-visuals",
+      "passed": true,
+      "detail": "slide8: no owned gradient/effects"
+    },
+    {
+      "rule": "palette",
+      "passed": true,
+      "detail": "slide8: approved colors only"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_title"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_title"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_title"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_prompt"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_prompt"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_prompt"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_fixture"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_fixture"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_fixture"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_page"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_page"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_page"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_edge_head"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_edge_head"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_edge_head"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_A_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:A 'A\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:A"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:A: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:A: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:A neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:A: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:A: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_B_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:B 'B\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:B"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:B: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:B: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:B neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:B: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:B: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_C_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:C 'C\\nMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:C"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:C: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:C: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:C neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:C: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:C: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_D_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:D 'D\\nFEMALE'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:D"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:D: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:D: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:D neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:D: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:D: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_E_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:E 'E\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:E"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:E: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:E: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:E neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:E: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:E: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:graph_model_node_F_state_neutral"
+    },
+    {
+      "rule": "node-two-lines",
+      "passed": true,
+      "detail": "8:F 'F\\nUNK'"
+    },
+    {
+      "rule": "circle",
+      "passed": true,
+      "detail": "8:F"
+    },
+    {
+      "rule": "node-typography",
+      "passed": true,
+      "detail": "8:F: ID14 bold / Gender12 regular"
+    },
+    {
+      "rule": "node-align",
+      "passed": true,
+      "detail": "8:F: centered"
+    },
+    {
+      "rule": "semantic-not-gender",
+      "passed": true,
+      "detail": "8:F neutral"
+    },
+    {
+      "rule": "circle-padding",
+      "passed": true,
+      "detail": "8:F: measured two-line padded block fits circle"
+    },
+    {
+      "rule": "node-stability",
+      "passed": true,
+      "detail": "8:F: exact EMU stable"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_gender_key"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_gender_key"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_gender_key"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_definition"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_definition"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_definition"
+    },
+    {
+      "rule": "shape-font-family",
+      "passed": true,
+      "detail": "8:s08_body_sets"
+    },
+    {
+      "rule": "font-floor",
+      "passed": true,
+      "detail": "8:s08_body_sets"
+    },
+    {
+      "rule": "bounds",
+      "passed": true,
+      "detail": "8:s08_body_sets"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "8:C→E"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "8:C→E: ('4', '0')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "8:C→E: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "8:C→E"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "8:B→D"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "8:B→D: ('4', '0')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "8:B→D: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "8:B→D"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "8:A→D"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "8:A→D: ('5', '1')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "8:A→D: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "8:A→D"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "8:B→C"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "8:B→C: ('3', '7')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "8:B→C: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "8:B→C"
+    },
+    {
+      "rule": "attached-endpoints",
+      "passed": true,
+      "detail": "8:A→C"
+    },
+    {
+      "rule": "connection-sites",
+      "passed": true,
+      "detail": "8:A→C: ('4', '0')"
+    },
+    {
+      "rule": "arrow-direction",
+      "passed": true,
+      "detail": "8:A→C: arrow at child"
+    },
+    {
+      "rule": "renderable-standard-connector",
+      "passed": true,
+      "detail": "8:A→C"
+    },
+    {
+      "rule": "exact-edge-set",
+      "passed": true,
+      "detail": "slide8: partial mapping or full fixture exactly preserved"
+    },
+    {
+      "rule": "exact-node-set",
+      "passed": true,
+      "detail": "slide8: six people only in graph mapping frames"
+    },
+    {
+      "rule": "native-table-font",
+      "passed": true,
+      "detail": "slide8: table Roboto12"
+    },
+    {
+      "rule": "table-data",
+      "passed": true,
+      "detail": "slide8: all rows and values equal approved fixture"
+    },
+    {
+      "rule": "table-count",
+      "passed": true,
+      "detail": "13 native tables"
+    },
+    {
+      "rule": "node-count",
+      "passed": true,
+      "detail": "6 native circles across 3 mapping frames"
+    },
+    {
+      "rule": "connector-count",
+      "passed": true,
+      "detail": "one mapping connector + five complete graph connectors"
+    },
+    {
+      "rule": "no-animation",
+      "passed": true,
+      "detail": "Static frames only"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "templates/template.pptx"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "contracts/base_template.pptx"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "contracts/design-profile.json"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "rules/DESIGN_RULES.md"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "rules/EDITING_RULES.md"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "rules/CONTENT_RULES.md"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "content/GLOBAL_NARRATIVE_STRATEGY.md"
+    },
+    {
+      "rule": "protected-file",
+      "passed": true,
+      "detail": "content/SLIDE_SPECS.md"
+    },
+    {
+      "rule": "slides-document-schema",
+      "passed": true,
+      "detail": "No extra fields in SlidesDocument"
+    },
+    {
+      "rule": "agent-slides-qa",
+      "passed": true,
+      "detail": {
+        "ok": true,
+        "checks": {
+          "validate": {
+            "ok": true,
+            "issue_count": 0
+          },
+          "lint": {
+            "ok": true,
+            "issue_count": 9
+          },
+          "assets": {
+            "ok": true,
+            "issue_count": 0
+          }
+        },
+        "summary": {
+          "slide_count": 8,
+          "shape_count": 206,
+          "text_shape_count": 103,
+          "chart_count": 0,
+          "table_count": 13,
+          "image_count": 0,
+          "unresolved_token_count": 0
+        }
+      }
+    },
+    {
+      "rule": "fixture-genders",
+      "passed": true,
+      "detail": "Explicit user-selected genders preserved"
+    },
+    {
+      "rule": "final-deck-not-created",
+      "passed": true,
+      "detail": "No final presentation overwritten or created"
+    }
+  ]
+}

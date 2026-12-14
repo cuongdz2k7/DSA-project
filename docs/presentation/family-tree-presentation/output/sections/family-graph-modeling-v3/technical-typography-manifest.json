@@ -1,0 +1,4922 @@
+{
+  "version": "technical-typography.v1",
+  "sourcePptx": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v2\\presentation.pptx",
+  "sourceSha256": "0e58a3d53f7462720af0a8bab7f7f2049d43ada30bf5fd5ff349fe103d3b4199",
+  "scope": "all 15 slides, every slide-owned text shape and table cell; inherited template artwork excluded",
+  "classes": [
+    "MATH",
+    "CODE",
+    "PROSE",
+    "DATA_LABEL"
+  ],
+  "objects": [
+    {
+      "slide": 1,
+      "name": "s01_title",
+      "kind": "shape",
+      "text": "Quan hệ gián tiếp cần được kiểm tra",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Quan hệ gián tiếp cần được kiểm tra"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_prompt",
+      "kind": "shape",
+      "text": "Tình huống giả định: dùng ghi chép gia đình để trả lời những câu hỏi qua nhiều thế hệ.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Tình huống giả định: dùng ghi chép gia đình để trả lời những câu hỏi qua nhiều thế hệ."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_source",
+      "kind": "shape",
+      "text": "Source: Brief project đã thống nhất",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Brief project đã thống nhất"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_page",
+      "kind": "shape",
+      "text": "01",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "01"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_situation_head",
+      "kind": "shape",
+      "text": "Hai nhu cầu từ cùng dữ liệu gia phả",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Hai nhu cầu từ cùng dữ liệu gia phả"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_situation",
+      "kind": "shape",
+      "text": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_need_head",
+      "kind": "shape",
+      "text": "Khó khăn nằm ở quan hệ gián tiếp",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Khó khăn nằm ở quan hệ gián tiếp"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_reason",
+      "kind": "shape",
+      "text": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 1,
+      "name": "s01_body_conclusion",
+      "kind": "shape",
+      "text": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_title",
+      "kind": "shape",
+      "text": "Một mô hình phục vụ hai yêu cầu",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Một mô hình phục vụ hai yêu cầu"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_prompt",
+      "kind": "shape",
+      "text": "Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_source",
+      "kind": "shape",
+      "text": "Source: Brief project đã thống nhất",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Brief project đã thống nhất"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_page",
+      "kind": "shape",
+      "text": "02",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "02"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_family_head",
+      "kind": "shape",
+      "text": "Xây dựng gia phả",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Xây dựng gia phả"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_family",
+      "kind": "shape",
+      "text": "Xác định những người và quan hệ\nthuộc nhánh, hướng và số đời yêu cầu.\nKết quả dùng để trình bày gia phả.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Xác định những người và quan hệ\nthuộc nhánh, hướng và số đời yêu cầu.\nKết quả dùng để trình bày gia phả."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_marriage_head",
+      "kind": "shape",
+      "text": "Kiểm tra hôn nhân\ncận huyết",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Kiểm tra hôn nhân\ncận huyết"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_marriage",
+      "kind": "shape",
+      "text": "Xét cặp người theo tiêu chí tổ tiên chung\ntrong ba đời của project. Kết luận cần\ncác đường quan hệ làm bằng chứng.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Xét cặp người theo tiêu chí tổ tiên chung\ntrong ba đời của project. Kết luận cần\ncác đường quan hệ làm bằng chứng."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_reason",
+      "kind": "shape",
+      "text": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 2,
+      "name": "s02_body_conclusion",
+      "kind": "shape",
+      "text": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_title",
+      "kind": "shape",
+      "text": "Input ghi người và quan hệ trực tiếp",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Input ghi người và quan hệ trực tiếp"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_prompt",
+      "kind": "shape",
+      "text": "Dữ liệu giả định A–F được giữ nguyên xuyên suốt phần này.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Dữ liệu giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        },
+        {
+          "type": "PROSE",
+          "text": " được giữ nguyên xuyên suốt phần này."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture giả định A–F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_page",
+      "kind": "shape",
+      "text": "03",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "03"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_persons_head",
+      "kind": "shape",
+      "text": "Người",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Người"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_relations_head",
+      "kind": "shape",
+      "text": "Quan hệ",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Quan hệ"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_identity_head",
+      "kind": "shape",
+      "text": "ID nối dữ liệu",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "ID nối dữ liệu"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_identity",
+      "kind": "shape",
+      "text": "ID duy nhất nhận diện một người.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "ID duy nhất nhận diện một người."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_reason",
+      "kind": "shape",
+      "text": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_conclusion",
+      "kind": "shape",
+      "text": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": " là cha/mẹ của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "; chưa phải\ndanh sách toàn bộ tổ tiên "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "s03_body_isolated",
+      "kind": "shape",
+      "text": "F có mặt, chưa có quan hệ ghi nhận.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        },
+        {
+          "type": "PROSE",
+          "text": " có mặt, chưa có quan hệ ghi nhận."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "ID",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "ID"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "Gender",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Gender"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "MALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "MALE"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "FEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "FEMALE"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "MALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "MALE"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "FEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "FEMALE"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "UNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 0,
+      "text": "F",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_persons",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 1,
+      "text": "UNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "Cha/mẹ",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Cha/mẹ"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "Con",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Con"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 3,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_title",
+      "kind": "shape",
+      "text": "Output cần kết luận cùng bằng chứng",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Output cần kết luận cùng bằng chứng"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_prompt",
+      "kind": "shape",
+      "text": "Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_source",
+      "kind": "shape",
+      "text": "Source: Model contract và tiêu chí project",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Model contract và tiêu chí project"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_page",
+      "kind": "shape",
+      "text": "04",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "04"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_view_head",
+      "kind": "shape",
+      "text": "Gia phả theo yêu cầu",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Gia phả theo yêu cầu"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_view_in",
+      "kind": "shape",
+      "text": "Nhận: đối tượng, hướng truy xuất và số đời.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Nhận: đối tượng, hướng truy xuất và số đời."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_view_out",
+      "kind": "shape",
+      "text": "Trả: người, cạnh và nhãn thuộc phạm vi. Số đời tính cả đối tượng xuất phát.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Trả: người, cạnh và nhãn thuộc phạm vi. Số đời tính cả đối tượng xuất phát."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_check_head",
+      "kind": "shape",
+      "text": "Kiểm tra cặp người",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Kiểm tra cặp người"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_criterion",
+      "kind": "shape",
+      "text": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Có tổ tiên chung trong ba đời "
+        },
+        {
+          "type": "MATH",
+          "text": "⇒",
+          "latex": "\\Rightarrow"
+        },
+        {
+          "type": "PROSE",
+          "text": " thỏa tiêu chí cận huyết của project."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_reason",
+      "kind": "shape",
+      "text": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_negative",
+      "kind": "shape",
+      "text": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_title",
+      "kind": "shape",
+      "text": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Nối bản ghi để suy ra quan hệ gián tiếp"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_prompt",
+      "kind": "shape",
+      "text": "Muốn tìm đến ông/bà của E phải dùng những quan hệ nào?",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Muốn tìm đến ông/bà của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": " phải dùng những quan hệ nào?"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture giả định A–F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_page",
+      "kind": "shape",
+      "text": "05",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "05"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_records_head",
+      "kind": "shape",
+      "text": "Các quan hệ đã có",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Các quan hệ đã có"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_reason_head",
+      "kind": "shape",
+      "text": "Qua một người trung gian",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Qua một người trung gian"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_premise1",
+      "kind": "shape",
+      "text": "C là cha/mẹ của E.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": " là cha/mẹ của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_premise2",
+      "kind": "shape",
+      "text": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": " và "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": " là cha/mẹ của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": ".\nKết hợp qua cùng ID "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": " để nối hai thế hệ."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion",
+      "kind": "shape",
+      "text": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Suy ra: "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": " và "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": " là ông/bà của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": ".\nKhông cần tạo quan hệ trực tiếp mới "
+        },
+        {
+          "type": "MATH",
+          "text": "A→E",
+          "latex": "\\mathrm{A}\\to \\mathrm{E}"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_bridge",
+      "kind": "shape",
+      "text": "Cần một mô hình diễn đạt người và chuỗi quan hệ.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cần một mô hình diễn đạt người và chuỗi quan hệ."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "Cha/mẹ",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Cha/mẹ"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "Con",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Con"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 5,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_title",
+      "kind": "shape",
+      "text": "Cùng dữ liệu được ánh xạ thành graph",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cùng dữ liệu được ánh xạ thành graph"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_prompt",
+      "kind": "shape",
+      "text": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture giả định A–F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_page",
+      "kind": "shape",
+      "text": "06",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "06"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_records_head",
+      "kind": "shape",
+      "text": "Nguồn quan hệ",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Nguồn quan hệ"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_ids",
+      "kind": "shape",
+      "text": "ID người: A, B, C, D, E, F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "ID người: "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_A_state_neutral",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_B_state_neutral",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_C_state_neutral",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_E_state_neutral",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "s06_body_mapping",
+      "kind": "shape",
+      "text": "Graph giữ nguyên dữ liệu ban đầu.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Graph giữ nguyên dữ liệu ban đầu."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "Cha/mẹ",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Cha/mẹ"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "Con",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "Con"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 6,
+      "name": "table_relations",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 7,
+      "name": "s07_title",
+      "kind": "shape",
+      "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_source",
+      "kind": "shape",
+      "text": "Source: Model contract / Princeton",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Model contract / Princeton"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_page",
+      "kind": "shape",
+      "text": "07",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "07"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_title",
+      "kind": "shape",
+      "text": "Gia phả chọn đúng người trong phạm vi",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Gia phả chọn đúng người trong phạm vi"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_prompt",
+      "kind": "shape",
+      "text": "Query minh họa: tổ tiên E, hướng ANCESTORS, ba đời tính cả E.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Query minh họa: tổ tiên "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": ", hướng "
+        },
+        {
+          "type": "CODE",
+          "text": "ANCESTORS"
+        },
+        {
+          "type": "PROSE",
+          "text": ", ba đời tính cả "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture và model contract",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture và model contract"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_page",
+      "kind": "shape",
+      "text": "08",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "08"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_result_head",
+      "kind": "shape",
+      "text": "Gia phả của E",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Gia phả của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_result",
+      "kind": "shape",
+      "text": "Kết quả: E, C, A, B.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Kết quả: "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges",
+      "kind": "shape",
+      "text": "Cạnh: C→E, A→C, B→C.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cạnh: "
+        },
+        {
+          "type": "MATH",
+          "text": "C→E",
+          "latex": "\\mathrm{C}\\to \\mathrm{E}"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "MATH",
+          "text": "A→C",
+          "latex": "\\mathrm{A}\\to \\mathrm{C}"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "MATH",
+          "text": "B→C",
+          "latex": "\\mathrm{B}\\to \\mathrm{C}"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_reason",
+      "kind": "shape",
+      "text": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đi lên tối đa 2 cạnh nên tới "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": ".\n"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        },
+        {
+          "type": "PROSE",
+          "text": " là con của "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "/"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": ", không là tổ tiên "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_outside",
+      "kind": "shape",
+      "text": "F chưa có quan hệ liên quan.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        },
+        {
+          "type": "PROSE",
+          "text": " chưa có quan hệ liên quan."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_conclusion",
+      "kind": "shape",
+      "text": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_A_state_result",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_B_state_result",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_C_state_result",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_E_state_result",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_title",
+      "kind": "shape",
+      "text": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Bằng chứng dẫn tới kết luận kiểm tra"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_prompt",
+      "kind": "shape",
+      "text": "Cặp E/D: kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cặp "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        },
+        {
+          "type": "PROSE",
+          "text": "/"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        },
+        {
+          "type": "PROSE",
+          "text": ": kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture và tiêu chí project",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture và tiêu chí project"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_page",
+      "kind": "shape",
+      "text": "09",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "09"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_evidence_head",
+      "kind": "shape",
+      "text": "Đọc đường đi lên",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đọc đường đi lên"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths",
+      "kind": "shape",
+      "text": "E → C → A       D → A\nE → C → B       D → B",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "E → C → A",
+          "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{A}"
+        },
+        {
+          "type": "PROSE",
+          "text": "       "
+        },
+        {
+          "type": "MATH",
+          "text": "D → A",
+          "latex": "\\mathrm{D}\\to \\mathrm{A}"
+        },
+        {
+          "type": "PROSE",
+          "text": "\n"
+        },
+        {
+          "type": "MATH",
+          "text": "E → C → B",
+          "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{B}"
+        },
+        {
+          "type": "PROSE",
+          "text": "       "
+        },
+        {
+          "type": "MATH",
+          "text": "D → B",
+          "latex": "\\mathrm{D}\\to \\mathrm{B}"
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_direction",
+      "kind": "shape",
+      "text": "Đọc ngược chiều cạnh lưu.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đọc ngược chiều cạnh lưu."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_common",
+      "kind": "shape",
+      "text": "Tổ tiên chung: A và B.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Tổ tiên chung: "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": " và "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_reason",
+      "kind": "shape",
+      "text": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cả hai cùng tới "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "/"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        },
+        {
+          "type": "PROSE",
+          "text": " trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_conclusion",
+      "kind": "shape",
+      "text": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_A_state_result",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_B_state_result",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_C_state_active",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_D_state_active",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_E_state_active",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_title",
+      "kind": "shape",
+      "text": "Chu trình có hướng gây tự mâu thuẫn",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Chu trình có hướng gây tự mâu thuẫn"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt",
+      "kind": "shape",
+      "text": "Phản ví dụ giả định: thêm E→A. Cạnh này không thuộc dữ liệu gốc.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Phản ví dụ giả định: thêm "
+        },
+        {
+          "type": "MATH",
+          "text": "E→A",
+          "latex": "\\mathrm{E}\\to \\mathrm{A}"
+        },
+        {
+          "type": "PROSE",
+          "text": ". Cạnh này không thuộc dữ liệu gốc."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_source",
+      "kind": "shape",
+      "text": "Source: Model contract / Princeton",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Model contract / Princeton"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_page",
+      "kind": "shape",
+      "text": "10",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "10"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head",
+      "kind": "shape",
+      "text": "A → C → E → A",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "A → C → E → A",
+          "latex": "\\mathrm{A}\\to \\mathrm{C}\\to \\mathrm{E}\\to \\mathrm{A}"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_reason",
+      "kind": "shape",
+      "text": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_general",
+      "kind": "shape",
+      "text": "Lập luận đúng với mọi chu trình\ncó hướng, không chỉ ví dụ này.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Lập luận đúng với mọi chu trình\ncó hướng, không chỉ ví dụ này."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_definition",
+      "kind": "shape",
+      "text": "DAG: graph có hướng không có\nchu trình có hướng.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "DAG: graph có hướng không có\nchu trình có hướng."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_conclusion",
+      "kind": "shape",
+      "text": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_A_state_active",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_B_state_neutral",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_C_state_active",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_E_state_active",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_title",
+      "kind": "shape",
+      "text": "DAG không nhất thiết là cây có gốc",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "DAG không nhất thiết là cây có gốc"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt",
+      "kind": "shape",
+      "text": "Đã bỏ E→A, trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đã bỏ "
+        },
+        {
+          "type": "MATH",
+          "text": "E→A",
+          "latex": "\\mathrm{E}\\to \\mathrm{A}"
+        },
+        {
+          "type": "PROSE",
+          "text": ", trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture và lý thuyết graph",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture và lý thuyết graph"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_page",
+      "kind": "shape",
+      "text": "11",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "11"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_compare_head",
+      "kind": "shape",
+      "text": "Đối chiếu cấu trúc",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đối chiếu cấu trúc"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_tree",
+      "kind": "shape",
+      "text": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_reason",
+      "kind": "shape",
+      "text": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        },
+        {
+          "type": "PROSE",
+          "text": "/"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        },
+        {
+          "type": "PROSE",
+          "text": " có hai cạnh vào; "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        },
+        {
+          "type": "PROSE",
+          "text": " tách biệt.\nGraph này không thỏa cấu trúc tree."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected",
+      "kind": "shape",
+      "text": "A–C–B–D–A chỉ là vòng\nkhi bỏ hướng, không là directed cycle.",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "A–C–B–D–A",
+          "latex": "\\mathrm{A}-\\mathrm{C}-\\mathrm{B}-\\mathrm{D}-\\mathrm{A}"
+        },
+        {
+          "type": "PROSE",
+          "text": " chỉ là vòng\nkhi bỏ hướng, không là directed cycle."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_branches",
+      "kind": "shape",
+      "text": "Nhiều nhánh riêng nó vẫn có thể là tree.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Nhiều nhánh riêng nó vẫn có thể là tree."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_A_state_neutral",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_B_state_neutral",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_C_state_active",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_E_state_neutral",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "graph_model_node_F_state_active",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_title",
+      "kind": "shape",
+      "text": "Mô hình và chỉ mục có vai trò riêng",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mô hình và chỉ mục có vai trò riêng"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_prompt",
+      "kind": "shape",
+      "text": "Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau."
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_source",
+      "kind": "shape",
+      "text": "Source: FamilyGraph / FamilyTreeBuilder",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: "
+        },
+        {
+          "type": "CODE",
+          "text": "FamilyGraph"
+        },
+        {
+          "type": "PROSE",
+          "text": " / "
+        },
+        {
+          "type": "CODE",
+          "text": "FamilyTreeBuilder"
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_page",
+      "kind": "shape",
+      "text": "12",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "12"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_records",
+      "kind": "shape",
+      "text": "Records",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Records"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_records_body",
+      "kind": "shape",
+      "text": "Ghi người và từng\nquan hệ trực tiếp.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Ghi người và từng\nquan hệ trực tiếp."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_graph",
+      "kind": "shape",
+      "text": "Graph",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Graph"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_graph_body",
+      "kind": "shape",
+      "text": "Graph mô tả người,\nquan hệ và đường đi.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Graph mô tả người,\nquan hệ và đường đi."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_index",
+      "kind": "shape",
+      "text": "Chỉ mục",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Chỉ mục"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_index_body",
+      "kind": "shape",
+      "text": "Nhóm cùng tập cạnh để\nphục vụ hướng truy cập.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Nhóm cùng tập cạnh để\nphục vụ hướng truy cập."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_reason",
+      "kind": "shape",
+      "text": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_implementation",
+      "kind": "shape",
+      "text": "FamilyGraph lưu persons/edges; builder dựng map chứa edge objects.",
+      "segments": [
+        {
+          "type": "CODE",
+          "text": "FamilyGraph"
+        },
+        {
+          "type": "PROSE",
+          "text": " lưu "
+        },
+        {
+          "type": "CODE",
+          "text": "persons"
+        },
+        {
+          "type": "PROSE",
+          "text": "/"
+        },
+        {
+          "type": "CODE",
+          "text": "edges"
+        },
+        {
+          "type": "PROSE",
+          "text": "; builder dựng map chứa edge objects."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_conclusion",
+      "kind": "shape",
+      "text": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_pseudocode_caption",
+      "kind": "shape",
+      "text": "Giả mã minh họa trên ID; code thật lưu edge objects.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Giả mã minh họa trên ID; code thật lưu edge objects."
+        }
+      ],
+      "role": "CAPTION",
+      "change": true,
+      "new": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_pseudocode",
+      "kind": "shape",
+      "text": "for id in personIds:\n    children[id] = []; parents[id] = []\nfor (p, c) in edges:\n    children[p].add(c); parents[c].add(p)",
+      "segments": [
+        {
+          "type": "CODE",
+          "text": "for id in personIds:\n    children[id] = []; parents[id] = []\nfor (p, c) in edges:\n    children[p].add(c); parents[c].add(p)"
+        }
+      ],
+      "role": "PSEUDOCODE",
+      "change": true,
+      "new": true
+    },
+    {
+      "slide": 13,
+      "name": "s13_title",
+      "kind": "shape",
+      "text": "Danh sách con nhóm theo cha/mẹ",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Danh sách con nhóm theo cha/mẹ"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt",
+      "kind": "shape",
+      "text": "p→c: đưa c vào children[p].",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "p→c",
+          "latex": "p\\to c"
+        },
+        {
+          "type": "PROSE",
+          "text": ": đưa c vào "
+        },
+        {
+          "type": "CODE",
+          "text": "children[p]"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture giả định A–F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_page",
+      "kind": "shape",
+      "text": "13",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "13"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_children_head",
+      "kind": "shape",
+      "text": "Danh sách con",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Danh sách con"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason",
+      "kind": "shape",
+      "text": "A→C và A→D cùng vào hàng A.",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "A→C",
+          "latex": "\\mathrm{A}\\to \\mathrm{C}"
+        },
+        {
+          "type": "PROSE",
+          "text": " và "
+        },
+        {
+          "type": "MATH",
+          "text": "A→D",
+          "latex": "\\mathrm{A}\\to \\mathrm{D}"
+        },
+        {
+          "type": "PROSE",
+          "text": " cùng vào hàng "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_A_state_neutral",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_B_state_neutral",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_C_state_neutral",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_E_state_neutral",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "ID",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "ID"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "children",
+      "segments": [
+        {
+          "type": "CODE",
+          "text": "children"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "C, D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C, D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "C, D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C, D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 0,
+      "text": "F",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "s14_title",
+      "kind": "shape",
+      "text": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Chỉ mục ngược hỗ trợ tra cha/mẹ"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt",
+      "kind": "shape",
+      "text": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Với "
+        },
+        {
+          "type": "MATH",
+          "text": "C→E",
+          "latex": "\\mathrm{C}\\to \\mathrm{E}"
+        },
+        {
+          "type": "PROSE",
+          "text": ": "
+        },
+        {
+          "type": "CODE",
+          "text": "children[C]=[E]"
+        },
+        {
+          "type": "PROSE",
+          "text": ", "
+        },
+        {
+          "type": "CODE",
+          "text": "parents[E]=[C]"
+        },
+        {
+          "type": "PROSE",
+          "text": ". Cạnh dữ liệu giữ nguyên hướng."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_source",
+      "kind": "shape",
+      "text": "Source: Fixture giả định A–F",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Fixture giả định "
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        },
+        {
+          "type": "PROSE",
+          "text": "–"
+        },
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_page",
+      "kind": "shape",
+      "text": "14",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "14"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_parents_head",
+      "kind": "shape",
+      "text": "Danh sách cha/mẹ",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Danh sách cha/mẹ"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule",
+      "kind": "shape",
+      "text": "p→c: đưa p vào parents[c].\nTra nhiều thế hệ vẫn phải nối tiếp.",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "p→c",
+          "latex": "p\\to c"
+        },
+        {
+          "type": "PROSE",
+          "text": ": đưa p vào "
+        },
+        {
+          "type": "CODE",
+          "text": "parents[c]"
+        },
+        {
+          "type": "PROSE",
+          "text": ".\nTra nhiều thế hệ vẫn phải nối tiếp."
+        }
+      ],
+      "role": "BODY",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_A_state_neutral",
+      "kind": "shape",
+      "text": "A\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_B_state_neutral",
+      "kind": "shape",
+      "text": "B\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_C_state_neutral",
+      "kind": "shape",
+      "text": "C\nMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C\nMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_D_state_neutral",
+      "kind": "shape",
+      "text": "D\nFEMALE",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D\nFEMALE"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_E_state_neutral",
+      "kind": "shape",
+      "text": "E\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "graph_model_node_F_state_neutral",
+      "kind": "shape",
+      "text": "F\nUNK",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F\nUNK"
+        }
+      ],
+      "role": "DATA_LABEL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_gender_key",
+      "kind": "shape",
+      "text": "UNK = UNKNOWN",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "UNK = UNKNOWN"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 0,
+      "text": "ID",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "ID"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 0,
+      "column": 1,
+      "text": "parents",
+      "segments": [
+        {
+          "type": "CODE",
+          "text": "parents"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 0,
+      "text": "A",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 1,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 0,
+      "text": "B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 2,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 0,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 3,
+      "column": 1,
+      "text": "A, B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A, B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 0,
+      "text": "D",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "D"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 4,
+      "column": 1,
+      "text": "A, B",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "A, B"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 0,
+      "text": "E",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "E"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 5,
+      "column": 1,
+      "text": "C",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "C"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 0,
+      "text": "F",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "F"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": false
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table_cell",
+      "row": 6,
+      "column": 1,
+      "text": "∅",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "∅",
+          "latex": "\\varnothing"
+        }
+      ],
+      "role": "TABLE_CELL",
+      "change": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_title",
+      "kind": "shape",
+      "text": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Bộ nhớ tăng theo số đỉnh và cạnh"
+        }
+      ],
+      "role": "TEMPLATE_TITLE",
+      "change": false
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_source",
+      "kind": "shape",
+      "text": "Source: Phép đếm fixture / Princeton",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Source: Phép đếm fixture / Princeton"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_page",
+      "kind": "shape",
+      "text": "15",
+      "segments": [
+        {
+          "type": "DATA_LABEL",
+          "text": "15"
+        }
+      ],
+      "role": "BODY",
+      "change": false
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_prompt",
+      "kind": "shape",
+      "text": "Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_model_head",
+      "kind": "shape",
+      "text": "Mô hình đồ thị",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mô hình đồ thị"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_model_equation",
+      "kind": "shape",
+      "text": "G = (V, E)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "G = (V, E)",
+          "latex": "G=(V,E)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_vertex_symbol",
+      "kind": "shape",
+      "text": "V",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "V",
+          "latex": "V"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_vertex_definition",
+      "kind": "shape",
+      "text": "Tập đỉnh: mỗi người là một đỉnh,\nnhận diện bằng ID duy nhất.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Tập đỉnh: mỗi người là một đỉnh,\nnhận diện bằng ID duy nhất."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_symbol",
+      "kind": "shape",
+      "text": "E",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "E",
+          "latex": "E"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_definition",
+      "kind": "shape",
+      "text": "Tập cạnh ghi những cặp có thứ tự.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Tập cạnh ghi những cặp có thứ tự."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_pair",
+      "kind": "shape",
+      "text": "(p, c)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "(p, c)",
+          "latex": "(p,c)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_pair_meaning",
+      "kind": "shape",
+      "text": "cha/mẹ trước, con sau",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "cha/mẹ trước, con sau"
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_gender_attribute",
+      "kind": "shape",
+      "text": "Gender là thuộc tính của người.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Gender là thuộc tính của người."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_head",
+      "kind": "shape",
+      "text": "Ý nghĩa hướng cạnh",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Ý nghĩa hướng cạnh"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_equation",
+      "kind": "shape",
+      "text": "p → c",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "p → c",
+          "latex": "p\\to c"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_reason",
+      "kind": "shape",
+      "text": "Cha/mẹ ở đầu cạnh; con ở cuối.\nĐảo chiều sẽ đổi nghĩa quan hệ.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Cha/mẹ ở đầu cạnh; con ở cuối.\nĐảo chiều sẽ đổi nghĩa quan hệ."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path_equation",
+      "kind": "shape",
+      "text": "A → C → E",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "A → C → E",
+          "latex": "\\mathrm{A}\\to\\mathrm{C}\\to\\mathrm{E}"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path_conclusion",
+      "kind": "shape",
+      "text": "A là tổ tiên của E qua C.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "A là tổ tiên của E qua C."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_upward_conclusion",
+      "kind": "shape",
+      "text": "Đi lên đọc ngược chiều cạnh lưu;\nkhông đảo dữ liệu.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Đi lên đọc ngược chiều cạnh lưu;\nkhông đảo dữ liệu."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_prompt",
+      "kind": "shape",
+      "text": "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_definitions",
+      "kind": "shape",
+      "text": "n = |V|, m = |E|",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "n = |V|, m = |E|",
+          "latex": "n=\\lvert V\\rvert,\\quad m=\\lvert E\\rvert"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_assumptions",
+      "kind": "shape",
+      "text": "Ví dụ: 6 đỉnh, 5 cạnh.\nID/tham chiếu có kích thước\nhằng số.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Ví dụ: 6 đỉnh, 5 cạnh.\nID/tham chiếu có kích thước\nhằng số."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_heading",
+      "kind": "shape",
+      "text": "Quản lý danh sách",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Quản lý danh sách"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_explanation",
+      "kind": "shape",
+      "text": "Mỗi đỉnh có một phần\nquản lý danh sách.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mỗi đỉnh có một phần\nquản lý danh sách."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_cost",
+      "kind": "shape",
+      "text": "O(n)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "O(n)",
+          "latex": "\\mathcal{O}(n)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_heading",
+      "kind": "shape",
+      "text": "Lưu các mục kề",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Lưu các mục kề"
+        }
+      ],
+      "role": "TEMPLATE_SUBHEADING",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_explanation",
+      "kind": "shape",
+      "text": "Mỗi cạnh góp đúng một mục;\ntổng mục kề bằng số cạnh.",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Mỗi cạnh góp đúng một mục;\ntổng mục kề bằng số cạnh."
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_cost",
+      "kind": "shape",
+      "text": "O(m)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "O(m)",
+          "latex": "\\mathcal{O}(m)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum",
+      "kind": "shape",
+      "text": "O(n) + O(m) = O(n + m)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "O(n) + O(m) = O(n + m)",
+          "latex": "\\mathcal{O}(n)+\\mathcal{O}(m)=\\mathcal{O}(n+m)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant_explanation",
+      "kind": "shape",
+      "text": "Hai chỉ mục chỉ làm tăng hằng số:",
+      "segments": [
+        {
+          "type": "PROSE",
+          "text": "Hai chỉ mục chỉ làm tăng hằng số:"
+        }
+      ],
+      "role": "BODY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant_equation",
+      "kind": "shape",
+      "text": "O(2n + 2m) = O(n + m)",
+      "segments": [
+        {
+          "type": "MATH",
+          "text": "O(2n + 2m) = O(n + m)",
+          "latex": "\\mathcal{O}(2n+2m)=\\mathcal{O}(n+m)"
+        }
+      ],
+      "role": "MATH_DISPLAY",
+      "change": true,
+      "new": true,
+      "layoutReplacement": true
+    }
+  ],
+  "pseudocode": {
+    "slide": 12,
+    "kind": "ID-based illustrative pseudocode, not exact Java",
+    "source": "src/main/java/com/familygraph/familytree/FamilyTreeBuilder.java:35–47",
+    "behavior": "initialize empty lists for every person, group each original edge by parent and child; actual source stores edge objects",
+    "code": "for id in personIds:\n    children[id] = []; parents[id] = []\nfor (p, c) in edges:\n    children[p].add(c); parents[c].add(p)"
+  },
+  "nativeMathImplementation": "ArtifactTool LaTeX input exports a14:m/OMML; compatibility wrapper/fallback added at package level; no raster formula.",
+  "releaseStatus": "WORK_IN_PROGRESS_PENDING_NATIVE_PROOF",
+  "nativeProofGate": {
+    "status": "BLOCKED",
+    "reason": "POWERPOINT_UNAVAILABLE",
+    "rule": "TT06",
+    "fullDeckContinuationAllowed": true
+  },
+  "revisionExecution": {
+    "authorization": "Latest user explicitly requested continuing edits and delivering the file; interim delivery with native PowerPoint proof still pending",
+    "nativeProofStatus": "NOT_VERIFIED",
+    "renderer": "ArtifactTool preliminary only; not acceptance against TT06"
+  },
+  "layoutReplacementRemovals": [
+    {
+      "slide": 7,
+      "name": "s07_body_prompt"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_definition"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_sets"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_attributes"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_reason"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_upward"
+    },
+    {
+      "slide": 7,
+      "name": "s7_rule_definition"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_prompt"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_variables"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_head"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_reason"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_head"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_reason"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_fixture"
+    }
+  ],
+  "presentationRevision": "Slides7/15 reflowed into aligned definition/reasoning rows, full prose sentences and independent equations; no inline math splitting on these slides. Same knowledge, no new query logic."
+}

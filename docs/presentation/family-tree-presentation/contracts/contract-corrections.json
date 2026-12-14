@@ -1,0 +1,30 @@
+{
+  "raw_directory": "extraction-raw",
+  "corrections": [
+    {
+      "files": [
+        "template_catalog.json",
+        "resolved_manifest.json"
+      ],
+      "reason": "Extractor chose theme1.xml from resource master. Content master1 relates to theme3.xml. Replaced theme palette only with measured primary-master palette."
+    },
+    {
+      "files": [
+        "slides_manifest.json"
+      ],
+      "reason": "Added paths for 52 separately rendered source screenshots."
+    },
+    {
+      "files": [
+        "template_layout.json",
+        "content_layout.json"
+      ],
+      "reason": "Byte copies under skill-documented names; current CLI uses template_catalog.json/content_layout_catalog.json."
+    }
+  ],
+  "deliberately_not_changed": [
+    "Native layouts, masters and original PPTX",
+    "Automatic compatibility scores and inferred content boxes; limitations documented in catalog."
+  ],
+  "profile_primary_caution": "accent1 is white. Explicitly set dark text / dk2 for new content. Do not use primary_color_hex for text on white."
+}

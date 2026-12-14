@@ -1,0 +1,2067 @@
+{
+  "version": "2.0",
+  "approval": {
+    "G1_G4": "approved by user in latest message",
+    "G5": "Specs creation and implementation explicitly delegated without intermediate stop",
+    "scope": "Family Graph Modeling only",
+    "businessCriterion": "Common ancestors within project three-generation window",
+    "audience": "Graph basics known",
+    "duration": "not fixed",
+    "noExtraStructuralSlides": true,
+    "C10": "User explicitly requested writing/applying if missing",
+    "technicalDefaultsOverridden": "User template fonts/colors, C09/C10, no extra cover/disclaimer/end, no arbitrary cards, no fixed role quotas"
+  },
+  "slideCount": 15,
+  "slides": [
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "slide_type": "CONTENT",
+      "step": "M",
+      "state": "FGM-MOT",
+      "title": "Quan hệ gián tiếp cần được kiểm tra",
+      "subtitle": "Tình huống giả định: dùng ghi chép gia đình để trả lời những câu hỏi qua nhiều thế hệ.",
+      "goal": "Quan hệ gián tiếp cần được kiểm tra",
+      "logic": {
+        "message": "Quan hệ gián tiếp cần được kiểm tra",
+        "knowledge": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+        "reasoning": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+        "conclusion": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "situation_head",
+          "text": "Hai nhu cầu từ cùng dữ liệu gia phả",
+          "x": 0.89,
+          "y": 1.85,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "situation",
+          "text": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+          "x": 0.89,
+          "y": 2.35,
+          "w": 8.2,
+          "h": 0.35,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "situation",
+          "x": 0.89,
+          "y": 2.96,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "need_head",
+          "text": "Khó khăn nằm ở quan hệ gián tiếp",
+          "x": 0.89,
+          "y": 3.23,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+          "x": 0.89,
+          "y": 3.8,
+          "w": 8.2,
+          "h": 0.35,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận.",
+          "x": 0.89,
+          "y": 4.48,
+          "w": 8.2,
+          "h": 0.35,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        }
+      ],
+      "knowledge_ids": [
+        "K01"
+      ],
+      "method": "giải thích nhu cầu",
+      "speech": "Mở bằng nhu cầu trước ID hoặc graph. Records vẫn có thể truy xuất bằng quét/nối; nhu cầu là tổ chức việc kết hợp quan hệ và phạm vi.",
+      "source_line": "Source: Brief project đã thống nhất",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "slide_type": "CONTENT",
+      "step": "P",
+      "state": "FGM-PROB",
+      "title": "Một mô hình phục vụ hai yêu cầu",
+      "subtitle": "Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project.",
+      "goal": "Một mô hình phục vụ hai yêu cầu",
+      "logic": {
+        "message": "Một mô hình phục vụ hai yêu cầu",
+        "knowledge": "Kiểm tra hôn nhân cận huyết",
+        "reasoning": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+        "conclusion": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "family_head",
+          "text": "Xây dựng gia phả",
+          "x": 0.89,
+          "y": 1.9,
+          "w": 3.75,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "family",
+          "text": "Xác định những người và quan hệ\nthuộc nhánh, hướng và số đời yêu cầu.\nKết quả dùng để trình bày gia phả.",
+          "x": 0.89,
+          "y": 2.55,
+          "w": 3.75,
+          "h": 0.8,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "marriage_head",
+          "text": "Kiểm tra hôn nhân\ncận huyết",
+          "x": 5.02,
+          "y": 1.78,
+          "w": 4.1,
+          "h": 0.68,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "marriage",
+          "text": "Xét cặp người theo tiêu chí tổ tiên chung\ntrong ba đời của project. Kết luận cần\ncác đường quan hệ làm bằng chứng.",
+          "x": 5.02,
+          "y": 2.55,
+          "w": 4.1,
+          "h": 0.8,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "two_goals",
+          "x": 0.89,
+          "y": 3.65,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+          "x": 0.89,
+          "y": 3.96,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả.",
+          "x": 0.89,
+          "y": 4.52,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        }
+      ],
+      "knowledge_ids": [
+        "K02"
+      ],
+      "method": "phát biểu bài toán",
+      "speech": "Tổ tiên chung là căn cứ kỹ thuật, mục tiêu thứ hai là kiểm tra hôn nhân cận huyết theo tiêu chí người dùng đã chốt.",
+      "source_line": "Source: Brief project đã thống nhất",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "slide_type": "HYBRID",
+      "step": "N1",
+      "state": "FGM-INPUT",
+      "title": "Input ghi người và quan hệ trực tiếp",
+      "subtitle": "Dữ liệu giả định A–F được giữ nguyên xuyên suốt phần này.",
+      "goal": "Input ghi người và quan hệ trực tiếp",
+      "logic": {
+        "message": "Input ghi người và quan hệ trực tiếp",
+        "knowledge": "ID duy nhất nhận diện một người.",
+        "reasoning": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+        "conclusion": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "persons_head",
+          "text": "Người",
+          "x": 0.89,
+          "y": 1.74,
+          "w": 2.3,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "relations_head",
+          "text": "Quan hệ",
+          "x": 3.57,
+          "y": 1.74,
+          "w": 1.95,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "table",
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": []
+        },
+        {
+          "kind": "table",
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            5
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "identity_head",
+          "text": "ID nối dữ liệu",
+          "x": 6.04,
+          "y": 1.9,
+          "w": 3.0,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "identity",
+          "text": "ID duy nhất nhận diện một người.",
+          "x": 6.04,
+          "y": 2.55,
+          "w": 3.1,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+          "x": 6.04,
+          "y": 3.02,
+          "w": 3.1,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E.",
+          "x": 6.04,
+          "y": 3.85,
+          "w": 3.1,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "isolated",
+          "text": "F có mặt, chưa có quan hệ ghi nhận.",
+          "x": 6.04,
+          "y": 4.6,
+          "w": 3.1,
+          "h": 0.28,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        }
+      ],
+      "knowledge_ids": [
+        "K03"
+      ],
+      "method": "giải thích dữ liệu",
+      "speech": "Gender là thuộc tính, không mã hóa bằng màu. UNKNOWN chỉ hiển thị UNK. Không thêm tên hoặc quan hệ.",
+      "source_line": "Source: Fixture giả định A–F",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "slide_type": "CONTENT",
+      "step": "N1",
+      "state": "FGM-OUTPUT",
+      "title": "Output cần kết luận cùng bằng chứng",
+      "subtitle": "Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận.",
+      "goal": "Output cần kết luận cùng bằng chứng",
+      "logic": {
+        "message": "Output cần kết luận cùng bằng chứng",
+        "knowledge": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+        "reasoning": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+        "conclusion": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "view_head",
+          "text": "Gia phả theo yêu cầu",
+          "x": 0.89,
+          "y": 1.75,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "view_in",
+          "text": "Nhận: đối tượng, hướng truy xuất và số đời.",
+          "x": 0.89,
+          "y": 2.3,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "view_out",
+          "text": "Trả: người, cạnh và nhãn thuộc phạm vi. Số đời tính cả đối tượng xuất phát.",
+          "x": 0.89,
+          "y": 2.66,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "outputs",
+          "x": 0.89,
+          "y": 3.1,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "check_head",
+          "text": "Kiểm tra cặp người",
+          "x": 0.89,
+          "y": 3.28,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "criterion",
+          "text": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+          "x": 0.89,
+          "y": 3.83,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+          "x": 0.89,
+          "y": 4.18,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "negative",
+          "text": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét.",
+          "x": 0.89,
+          "y": 4.53,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        }
+      ],
+      "knowledge_ids": [
+        "K04",
+        "K05"
+      ],
+      "method": "giải thích contract",
+      "speech": "Ba đời tính cả mỗi source, tối đa hai cạnh đi lên. Kết luận nghiệp vụ là diễn giải theo tiêu chí project do người dùng xác nhận, không tự thêm field vào RelationshipResult. Không đồng nhất với pháp luật/y khoa.",
+      "source_line": "Source: Model contract và tiêu chí project",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "slide_type": "HYBRID",
+      "step": "N2",
+      "state": "FGM-LINK",
+      "title": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "subtitle": "Muốn tìm đến ông/bà của E phải dùng những quan hệ nào?",
+      "goal": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "logic": {
+        "message": "Nối bản ghi để suy ra quan hệ gián tiếp",
+        "knowledge": "C là cha/mẹ của E.",
+        "reasoning": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+        "conclusion": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "records_head",
+          "text": "Các quan hệ đã có",
+          "x": 0.89,
+          "y": 1.8,
+          "w": 2.8,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "table",
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.3,
+          "w": 2.55,
+          "rowH": 0.35,
+          "colW": [
+            1.5,
+            1.05
+          ],
+          "activeRows": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "reason_head",
+          "text": "Qua một người trung gian",
+          "x": 4.02,
+          "y": 1.8,
+          "w": 5.0,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "premise1",
+          "text": "C là cha/mẹ của E.",
+          "x": 4.02,
+          "y": 2.47,
+          "w": 5.08,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "premise2",
+          "text": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+          "x": 4.02,
+          "y": 3.02,
+          "w": 5.08,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E.",
+          "x": 4.02,
+          "y": 3.95,
+          "w": 5.08,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "bridge",
+          "text": "Cần một mô hình diễn đạt người và chuỗi quan hệ.",
+          "x": 4.02,
+          "y": 4.65,
+          "w": 5.08,
+          "h": 0.28,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        }
+      ],
+      "knowledge_ids": [
+        "K06"
+      ],
+      "method": "giải thích cơ chế suy luận",
+      "speech": "Đây là minh họa lập luận trên dữ liệu, không phải execution trace. Records vẫn có thể được quét hoặc nối.",
+      "source_line": "Source: Fixture giả định A–F",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "slide_type": "VISUALIZATION",
+      "step": "N3",
+      "state": "FGM-MAP",
+      "title": "Cùng dữ liệu được ánh xạ thành graph",
+      "subtitle": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+      "goal": "Cùng dữ liệu được ánh xạ thành graph",
+      "logic": {
+        "message": "Cùng dữ liệu được ánh xạ thành graph",
+        "knowledge": "ID người: A, B, C, D, E, F",
+        "reasoning": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+        "conclusion": "Graph giữ nguyên dữ liệu ban đầu."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "records_head",
+          "text": "Nguồn quan hệ",
+          "x": 0.89,
+          "y": 1.74,
+          "w": 3.0,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "ids",
+          "text": "ID người: A, B, C, D, E, F",
+          "x": 0.89,
+          "y": 2.2,
+          "w": 3.0,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "table",
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.52,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            1.7,
+            1.2
+          ],
+          "activeRows": []
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {},
+          "edgeStates": {}
+        },
+        {
+          "kind": "text",
+          "key": "mapping",
+          "text": "Graph giữ nguyên dữ liệu ban đầu.",
+          "x": 0.89,
+          "y": 4.76,
+          "w": 3.0,
+          "h": 0.25,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        }
+      ],
+      "knowledge_ids": [
+        "K07"
+      ],
+      "method": "kiểm tra ánh xạ",
+      "speech": "Đối chiếu đủ người, đủ quan hệ. F vẫn là một đỉnh dù không có cạnh. Định nghĩa tổng quát tiếp theo.",
+      "source_line": "Source: Fixture giả định A–F",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "slide_type": "CONTENT",
+      "step": "N3",
+      "state": "FGM-MODEL",
+      "title": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "subtitle": "Graph là mô hình quan hệ; thuộc tính người không thay thế cấu trúc cạnh.",
+      "goal": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "logic": {
+        "message": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+        "knowledge": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+        "reasoning": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+        "conclusion": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "definition",
+          "text": "G = (V, E)",
+          "x": 0.89,
+          "y": 1.8,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "sets",
+          "text": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+          "x": 0.89,
+          "y": 2.34,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "attributes",
+          "text": "Gender là thuộc tính; mỗi ID vẫn tương ứng một người.",
+          "x": 0.89,
+          "y": 2.77,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "definition",
+          "x": 0.89,
+          "y": 3.2,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "direction",
+          "text": "Vì sao cạnh có hướng?",
+          "x": 0.89,
+          "y": 3.4,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+          "x": 0.89,
+          "y": 3.94,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "path",
+          "text": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C.",
+          "x": 0.89,
+          "y": 4.38,
+          "w": 8.2,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "upward",
+          "text": "Truy xuất đi lên đọc ngược chiều cạnh lưu, không đảo dữ liệu.",
+          "x": 0.89,
+          "y": 4.78,
+          "w": 8.2,
+          "h": 0.25,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        }
+      ],
+      "knowledge_ids": [
+        "K07",
+        "K08"
+      ],
+      "method": "định nghĩa và giải nghĩa",
+      "speech": "Phân biệt tập cạnh E với Person ID E qua ngữ cảnh. Định nghĩa giúp diễn đạt những chuỗi quan hệ vừa kết hợp từ records.",
+      "source_line": "Source: Model contract / Princeton",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "slide_type": "HYBRID",
+      "step": "N4",
+      "state": "FGM-VIEW",
+      "title": "Gia phả chọn đúng người trong phạm vi",
+      "subtitle": "Query minh họa: tổ tiên E, hướng ANCESTORS, ba đời tính cả E.",
+      "goal": "Gia phả chọn đúng người trong phạm vi",
+      "logic": {
+        "message": "Gia phả chọn đúng người trong phạm vi",
+        "knowledge": "Kết quả: E, C, A, B.",
+        "reasoning": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+        "conclusion": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "result_head",
+          "text": "Gia phả của E",
+          "x": 0.89,
+          "y": 1.82,
+          "w": 3.0,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "result",
+          "text": "Kết quả: E, C, A, B.",
+          "x": 0.89,
+          "y": 2.43,
+          "w": 3.1,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        },
+        {
+          "kind": "text",
+          "key": "edges",
+          "text": "Cạnh: C→E, A→C, B→C.",
+          "x": 0.89,
+          "y": 2.86,
+          "w": 3.1,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+          "x": 0.89,
+          "y": 3.31,
+          "w": 3.1,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "outside",
+          "text": "F chưa có quan hệ liên quan.",
+          "x": 0.89,
+          "y": 4.08,
+          "w": 3.1,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu.",
+          "x": 0.89,
+          "y": 4.52,
+          "w": 3.1,
+          "h": 0.48,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {
+            "A": "result",
+            "B": "result",
+            "C": "result",
+            "E": "result"
+          },
+          "edgeStates": {
+            "A_C": "result",
+            "B_C": "result",
+            "C_E": "result"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K04",
+        "K09"
+      ],
+      "method": "áp dụng quy tắc",
+      "speech": "Các vai trò theo ví dụ: E bản thân, C cha/mẹ, A/B ông/bà. Tập kết quả là suy luận minh họa theo contract, không Java execution.",
+      "source_line": "Source: Fixture và model contract",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "slide_type": "HYBRID",
+      "step": "N4",
+      "state": "FGM-CHECK",
+      "title": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "subtitle": "Cặp E/D: kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project.",
+      "goal": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "logic": {
+        "message": "Bằng chứng dẫn tới kết luận kiểm tra",
+        "knowledge": "Tổ tiên chung: A và B.",
+        "reasoning": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+        "conclusion": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "evidence_head",
+          "text": "Đọc đường đi lên",
+          "x": 0.89,
+          "y": 1.8,
+          "w": 3.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "paths",
+          "text": "E → C → A       D → A\nE → C → B       D → B",
+          "x": 0.89,
+          "y": 2.4,
+          "w": 3.1,
+          "h": 0.6,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "direction",
+          "text": "Đọc ngược chiều cạnh lưu.",
+          "x": 0.89,
+          "y": 3.1,
+          "w": 3.1,
+          "h": 0.28,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "common",
+          "text": "Tổ tiên chung: A và B.",
+          "x": 0.89,
+          "y": 3.51,
+          "w": 3.1,
+          "h": 0.28,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+          "x": 0.89,
+          "y": 3.91,
+          "w": 3.1,
+          "h": 0.5,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project.",
+          "x": 0.89,
+          "y": 4.55,
+          "w": 3.1,
+          "h": 0.48,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {
+            "A": "result",
+            "B": "result",
+            "C": "active",
+            "D": "active",
+            "E": "active"
+          },
+          "edgeStates": {
+            "A_C": "active",
+            "B_C": "active",
+            "A_D": "active",
+            "B_D": "active",
+            "C_E": "active"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K05",
+        "K10"
+      ],
+      "method": "lập luận từ bằng chứng",
+      "speech": "Không thêm cạnh hôn nhân cho E/D. Đây là cặp được kiểm tra, không phải quan hệ mới trong graph. Không đồng nhất kết luận project với pháp luật hoặc y khoa.",
+      "source_line": "Source: Fixture và tiêu chí project",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "slide_type": "HYBRID",
+      "step": "N5",
+      "state": "FGM-DAG",
+      "title": "Chu trình có hướng gây tự mâu thuẫn",
+      "subtitle": "Phản ví dụ giả định: thêm E→A. Cạnh này không thuộc dữ liệu gốc.",
+      "goal": "Chu trình có hướng gây tự mâu thuẫn",
+      "logic": {
+        "message": "Chu trình có hướng gây tự mâu thuẫn",
+        "knowledge": "DAG: graph có hướng không có\nchu trình có hướng.",
+        "reasoning": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+        "conclusion": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "cycle_head",
+          "text": "A → C → E → A",
+          "x": 0.89,
+          "y": 1.82,
+          "w": 3.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+          "x": 0.89,
+          "y": 2.45,
+          "w": 3.1,
+          "h": 0.83,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "general",
+          "text": "Lập luận đúng với mọi chu trình\ncó hướng, không chỉ ví dụ này.",
+          "x": 0.89,
+          "y": 3.48,
+          "w": 3.1,
+          "h": 0.52,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "definition",
+          "text": "DAG: graph có hướng không có\nchu trình có hướng.",
+          "x": 0.89,
+          "y": 4.11,
+          "w": 3.1,
+          "h": 0.48,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác.",
+          "x": 0.89,
+          "y": 4.64,
+          "w": 3.1,
+          "h": 0.43,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "E",
+              "A"
+            ]
+          ],
+          "states": {
+            "A": "active",
+            "C": "active",
+            "E": "active"
+          },
+          "edgeStates": {
+            "A_C": "active",
+            "C_E": "active",
+            "E_A": "error"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K11"
+      ],
+      "method": "lập luận tổng quát và phản ví dụ",
+      "speech": "Đường có độ dài dương; không nhầm path source dài0 với quan hệ tổ tiên tự mâu thuẫn. Tổng quát mọi directed cycle làm một người tự là tổ tiên qua chuỗi cạnh.",
+      "source_line": "Source: Model contract / Princeton",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "slide_type": "HYBRID",
+      "step": "N6",
+      "state": "FGM-TREE",
+      "title": "DAG không nhất thiết là cây có gốc",
+      "subtitle": "Đã bỏ E→A, trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.",
+      "goal": "DAG không nhất thiết là cây có gốc",
+      "logic": {
+        "message": "DAG không nhất thiết là cây có gốc",
+        "knowledge": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+        "reasoning": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+        "conclusion": "Nhiều nhánh riêng nó vẫn có thể là tree."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "compare_head",
+          "text": "Đối chiếu cấu trúc",
+          "x": 0.89,
+          "y": 1.82,
+          "w": 3.1,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "tree",
+          "text": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+          "x": 0.89,
+          "y": 2.42,
+          "w": 3.1,
+          "h": 0.52,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+          "x": 0.89,
+          "y": 3.08,
+          "w": 3.1,
+          "h": 0.52,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "undirected",
+          "text": "A–C–B–D–A chỉ là vòng\nkhi bỏ hướng, không là directed cycle.",
+          "x": 0.89,
+          "y": 3.77,
+          "w": 3.1,
+          "h": 0.52,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "branches",
+          "text": "Nhiều nhánh riêng nó vẫn có thể là tree.",
+          "x": 0.89,
+          "y": 4.52,
+          "w": 3.1,
+          "h": 0.48,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {
+            "C": "active",
+            "F": "active"
+          },
+          "edgeStates": {
+            "A_C": "active",
+            "B_C": "active"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K12"
+      ],
+      "method": "so sánh theo tiêu chí",
+      "speech": "Không kết luận từ giao cắt cạnh. F chỉ chưa có quan hệ được ghi nhận, không chứng minh không có họ hàng ngoài dữ liệu. Không nhân đôi node để ép tree.",
+      "source_line": "Source: Fixture và lý thuyết graph",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "slide_type": "CONTENT",
+      "step": "N7-N8",
+      "state": "FGM-STORAGE",
+      "title": "Mô hình và chỉ mục có vai trò riêng",
+      "subtitle": "Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau.",
+      "goal": "Mô hình và chỉ mục có vai trò riêng",
+      "logic": {
+        "message": "Mô hình và chỉ mục có vai trò riêng",
+        "knowledge": "Graph mô tả người, quan hệ và đường đi.",
+        "reasoning": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+        "conclusion": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "records",
+          "text": "Records",
+          "x": 0.89,
+          "y": 1.83,
+          "w": 2.1,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "records_body",
+          "text": "Ghi người và từng quan hệ trực tiếp.",
+          "x": 3.45,
+          "y": 1.86,
+          "w": 5.65,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "records",
+          "x": 0.89,
+          "y": 2.39,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "graph",
+          "text": "Graph",
+          "x": 0.89,
+          "y": 2.59,
+          "w": 2.1,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "graph_body",
+          "text": "Graph mô tả người, quan hệ và đường đi.",
+          "x": 3.45,
+          "y": 2.62,
+          "w": 5.65,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "rule",
+          "key": "graph",
+          "x": 0.89,
+          "y": 3.15,
+          "w": 8.2
+        },
+        {
+          "kind": "text",
+          "key": "index",
+          "text": "Chỉ mục",
+          "x": 0.89,
+          "y": 3.35,
+          "w": 2.1,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "index_body",
+          "text": "Nhóm cùng tập cạnh để phục vụ hướng truy cập.",
+          "x": 3.45,
+          "y": 3.38,
+          "w": 5.65,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+          "x": 0.89,
+          "y": 4.02,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "implementation",
+          "text": "FamilyGraph lưu persons/edges; builder dựng map chứa edge objects.",
+          "x": 0.89,
+          "y": 4.39,
+          "w": 8.2,
+          "h": 0.29,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "conclusion",
+          "text": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp.",
+          "x": 0.89,
+          "y": 4.76,
+          "w": 8.2,
+          "h": 0.25,
+          "font": "Roboto",
+          "size": 12,
+          "bold": true
+        }
+      ],
+      "knowledge_ids": [
+        "K13"
+      ],
+      "method": "phân biệt khái niệm",
+      "speech": "Đối chiếu tĩnh FamilyGraph.java và FamilyTreeBuilder.java. Bảng ID tiếp theo là biểu diễn dạy học, không khẳng định source lưu list ID y hệt.",
+      "source_line": "Source: FamilyGraph / FamilyTreeBuilder",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "slide_type": "HYBRID",
+      "step": "N7",
+      "state": "FGM-CHILDREN",
+      "title": "Danh sách con nhóm theo cha/mẹ",
+      "subtitle": "p→c: đưa c vào children[p].",
+      "goal": "Danh sách con nhóm theo cha/mẹ",
+      "logic": {
+        "message": "Danh sách con nhóm theo cha/mẹ",
+        "knowledge": "p→c: đưa c vào children[p].",
+        "reasoning": "A→C và A→D cùng vào hàng A.",
+        "conclusion": "Danh sách con nhóm theo cha/mẹ"
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "children_head",
+          "text": "Danh sách con",
+          "x": 0.89,
+          "y": 1.7,
+          "w": 3.0,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "table",
+          "key": "children",
+          "values": [
+            [
+              "ID",
+              "children"
+            ],
+            [
+              "A",
+              "C, D"
+            ],
+            [
+              "B",
+              "C, D"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "D",
+              "∅"
+            ],
+            [
+              "E",
+              "∅"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            0.65,
+            2.25
+          ],
+          "activeRows": [
+            1
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "reason",
+          "text": "A→C và A→D cùng vào hàng A.",
+          "x": 0.89,
+          "y": 4.66,
+          "w": 3.1,
+          "h": 0.27,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {},
+          "edgeStates": {
+            "A_C": "active",
+            "A_D": "active"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K14"
+      ],
+      "method": "giải thích cơ chế",
+      "speech": "Bảng đã hoàn chỉnh, ∅ có nghĩa không có con được ghi nhận; không nhầm hàng chưa điền với rỗng. Mọi cạnh của graph vào đúng một hàng; tổng mục kề bằng m.",
+      "source_line": "Source: Fixture giả định A–F",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "slide_type": "HYBRID",
+      "step": "N8",
+      "state": "FGM-PARENTS",
+      "title": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "subtitle": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+      "goal": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "logic": {
+        "message": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+        "knowledge": "p→c: đưa p vào parents[c].",
+        "reasoning": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+        "conclusion": "Tra nhiều thế hệ vẫn phải nối tiếp."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "parents_head",
+          "text": "Danh sách cha/mẹ",
+          "x": 0.89,
+          "y": 1.7,
+          "w": 3.1,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "table",
+          "key": "parents",
+          "values": [
+            [
+              "ID",
+              "parents"
+            ],
+            [
+              "A",
+              "∅"
+            ],
+            [
+              "B",
+              "∅"
+            ],
+            [
+              "C",
+              "A, B"
+            ],
+            [
+              "D",
+              "A, B"
+            ],
+            [
+              "E",
+              "C"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            0.65,
+            2.25
+          ],
+          "activeRows": [
+            5
+          ]
+        },
+        {
+          "kind": "text",
+          "key": "rule",
+          "text": "p→c: đưa p vào parents[c].\nTra nhiều thế hệ vẫn phải nối tiếp.",
+          "x": 0.89,
+          "y": 4.66,
+          "w": 3.1,
+          "h": 0.4,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "edges": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "states": {},
+          "edgeStates": {
+            "C_E": "active"
+          }
+        }
+      ],
+      "knowledge_ids": [
+        "K15"
+      ],
+      "method": "cơ chế và đối chiếu",
+      "speech": "Có thể quét records để tìm cha/mẹ hoặc tổ chức sẵn chỉ mục ngược. Một lookup lấy cha/mẹ trực tiếp không trả mọi tổ tiên. Không đảo arrowhead trong graph.",
+      "source_line": "Source: Fixture giả định A–F",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "slide_type": "CONTENT",
+      "step": "N9",
+      "state": "FGM-SPACE",
+      "title": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "subtitle": "Đếm graph/chỉ mục, với ID và tham chiếu có kích thước hằng số.",
+      "goal": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "logic": {
+        "message": "Bộ nhớ tăng theo số đỉnh và cạnh",
+        "knowledge": "n = |V|, m = |E|",
+        "reasoning": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+        "conclusion": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m)."
+      },
+      "blocks": [
+        {
+          "kind": "text",
+          "key": "variables",
+          "text": "n = |V|, m = |E|",
+          "x": 0.89,
+          "y": 1.78,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "rows_head",
+          "text": "n danh sách",
+          "x": 0.89,
+          "y": 2.53,
+          "w": 2.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "rows_reason",
+          "text": "Mỗi đỉnh có một phần quản lý danh sách: O(n).",
+          "x": 3.45,
+          "y": 2.57,
+          "w": 5.65,
+          "h": 0.32,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "entries_head",
+          "text": "m mục kề",
+          "x": 0.89,
+          "y": 3.18,
+          "w": 2.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "entries_reason",
+          "text": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+          "x": 3.45,
+          "y": 3.15,
+          "w": 5.65,
+          "h": 0.5,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "sum",
+          "text": "O(n) + O(m) = O(n + m)",
+          "x": 0.89,
+          "y": 3.95,
+          "w": 8.2,
+          "h": 0.4,
+          "font": "Prata",
+          "size": 20,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "constant",
+          "text": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m).",
+          "x": 0.89,
+          "y": 4.48,
+          "w": 8.2,
+          "h": 0.3,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "kind": "text",
+          "key": "fixture",
+          "text": "Ví dụ: 6 hàng, 5 mục mỗi chỉ mục. Không đếm mọi path của query.",
+          "x": 0.89,
+          "y": 4.78,
+          "w": 8.2,
+          "h": 0.25,
+          "font": "Roboto",
+          "size": 12,
+          "bold": false
+        }
+      ],
+      "knowledge_ids": [
+        "K16"
+      ],
+      "method": "suy ra độ phức tạp",
+      "speech": "Tổng outdegree bằng m vì mỗi cạnh có đúng một đầu cha/mẹ. Hai chỉ mục lưu tham chiếu đến cùng m quan hệ, không tạo 2m quan hệ. Không phải số byte, bộ nhớ mọi thuộc tính người hoặc toàn thuật toán query.",
+      "source_line": "Source: Phép đếm fixture / Princeton",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "layout": "TITLE_ONLY",
+      "layout_index": 4
+    }
+  ],
+  "knowledge": {
+    "K01": "Motivation: nhu cầu nghiệp vụ và quan hệ gián tiếp trước ID/graph",
+    "K02": "Problem Statement: gia phả và kiểm tra hôn nhân cận huyết",
+    "K03": "Input: ID duy nhất, thuộc tính, quan hệ trực tiếp",
+    "K04": "Gia phả: tham số, phạm vi và dạng kết quả",
+    "K05": "Kiểm tra: tiêu chí ba đời, kết luận có bằng chứng và giới hạn",
+    "K06": "Kết hợp records qua cùng ID để suy luận quan hệ gián tiếp",
+    "K07": "Ánh xạ và định nghĩa G=(V,E)",
+    "K08": "Hướng cạnh và chuỗi quan hệ",
+    "K09": "Ví dụ gia phả E và lý do chọn/loại",
+    "K10": "Ví dụ kiểm tra E/D: tiêu chí, A/B, bốn đường và kết luận nghiệp vụ",
+    "K11": "Directed cycle, lập luận tổng quát, DAG là điều kiện cần",
+    "K12": "DAG/rooted tree, vòng bỏ hướng và không liên thông",
+    "K13": "Model khác storage; đối chiếu implementation tĩnh",
+    "K14": "Định nghĩa và quy tắc children",
+    "K15": "Định nghĩa parents, lookup ngược và giới hạn trực tiếp",
+    "K16": "Suy ra bộ nhớ O(n+m), hai chỉ mục và giả định"
+  },
+  "nodeSpecification": {
+    "circle": true,
+    "font": "Roboto",
+    "lines": [
+      {
+        "role": "Person ID",
+        "fontPt": 14,
+        "bold": true
+      },
+      {
+        "role": "Gender",
+        "fontPt": 12,
+        "bold": false
+      }
+    ],
+    "displayMapping": {
+      "UNKNOWN": "UNK",
+      "MALE": "MALE",
+      "FEMALE": "FEMALE"
+    },
+    "colorMeaning": "semantic state only, never gender",
+    "paddingPx": 8,
+    "safetyPx": 4,
+    "scope": "All graph nodes in Family Graph Modeling v2",
+    "approval": "User explicitly retained Node Specification and approved full G1–G4 implementation",
+    "reason": "two-line hierarchy while keeping the smaller line at the approved 12 pt floor",
+    "sourceGenderUnchanged": true
+  },
+  "canvasInches": [
+    10,
+    5.625
+  ]
+}

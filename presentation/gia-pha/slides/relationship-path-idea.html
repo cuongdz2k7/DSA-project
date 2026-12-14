@@ -1,0 +1,17 @@
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-ancestor-slide bf-dictionary-slide" data-kahn="true" id="relationship-path-idea" data-title="ancestorPaths lưu gì?"><div class="xw-topline"></div><div class="xw-topbar"><div class="xw-tag"><span class="dot"></span>41 · DỮ LIỆU · ANCESTORPATHS</div><div class="xw-page">FAMILYGRAPH / BFS & EVIDENCE</div></div><h2 class="xw-title-md"><span class="xw-grad">ancestorPaths</span> lưu gì?</h2><div class="fg-content">
+<div class="bf-concept-definition"><b>Định nghĩa</b><p class="bf-concept-lead"><code>ancestorPaths</code> là dictionary được tạo khi chạy BFS từ một source. Nó lưu tất cả các path từ source đến từng vertex mà BFS tìm được trong phạm vi ba đời, kể cả path 0 cạnh chỉ chứa chính source.</p></div>
+<div class="bf-idea-grid">
+ <div class="bf-stage"><div class="bf-stage-title">Hai path từ <code>P05</code> đến <code>P02</code></div><div class="bf-graph" data-bf-graph="idea"></div>
+  <div class="bf-line-key"><span><i></i> Nét liền · 1 cạnh</span><span><i></i> Nét đứt · 2 cạnh</span></div>
+ </div>
+ <article class="bf-card soft-purple bf-ancestor-map">
+  <h3>Một entry trong <code>ancestorPaths</code> của source <code>P05</code></h3>
+  <p class="bf-ancestor-key" data-bf-ancestor-key><b>Key</b> · ID của đỉnh ở cuối path. Trong ví dụ này, key là <code>P02</code>.</p>
+  <div class="bf-ancestor-value" data-bf-ancestor-value>
+   <p><b>Value</b> · Danh sách tất cả các path từ source <code>P05</code> đến vertex <code>P02</code> trong phạm vi ba đời.</p>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>1 cạnh</span><code>[P05, P02]</code></div>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>2 cạnh</span><code>[P05, P03, P02]</code></div>
+  </div>
+  <p class="bf-dictionary-note"><b>Một key có thể chứa nhiều path.</b></p>
+ </article>
+</div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>BFS · tổ tiên trong ba đời</span><span>41 / 49</span></div></section>

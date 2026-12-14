@@ -1,0 +1,539 @@
+{
+  "status": "PASS",
+  "method": "All four C10 fields and exact planned blocks searched in slide-owned OOXML text, excluding notes; table and graph truth checked independently; followed by agent qualitative review of all rendered slides. Text presence alone does not prove explanation quality.",
+  "knowledge": {
+    "K01": {
+      "description": "Motivation: nhu cầu nghiệp vụ và quan hệ gián tiếp trước ID/graph",
+      "slides": [
+        "FGM-MOT"
+      ]
+    },
+    "K02": {
+      "description": "Problem Statement: gia phả và kiểm tra hôn nhân cận huyết",
+      "slides": [
+        "FGM-PROB"
+      ]
+    },
+    "K03": {
+      "description": "Input: ID duy nhất, thuộc tính, quan hệ trực tiếp",
+      "slides": [
+        "FGM-INPUT"
+      ]
+    },
+    "K04": {
+      "description": "Gia phả: tham số, phạm vi và dạng kết quả",
+      "slides": [
+        "FGM-OUTPUT",
+        "FGM-VIEW"
+      ]
+    },
+    "K05": {
+      "description": "Kiểm tra: tiêu chí ba đời, kết luận có bằng chứng và giới hạn",
+      "slides": [
+        "FGM-OUTPUT",
+        "FGM-CHECK"
+      ]
+    },
+    "K06": {
+      "description": "Kết hợp records qua cùng ID để suy luận quan hệ gián tiếp",
+      "slides": [
+        "FGM-LINK"
+      ]
+    },
+    "K07": {
+      "description": "Ánh xạ và định nghĩa G=(V,E)",
+      "slides": [
+        "FGM-MAP",
+        "FGM-MODEL"
+      ]
+    },
+    "K08": {
+      "description": "Hướng cạnh và chuỗi quan hệ",
+      "slides": [
+        "FGM-MODEL"
+      ]
+    },
+    "K09": {
+      "description": "Ví dụ gia phả E và lý do chọn/loại",
+      "slides": [
+        "FGM-VIEW"
+      ]
+    },
+    "K10": {
+      "description": "Ví dụ kiểm tra E/D: tiêu chí, A/B, bốn đường và kết luận nghiệp vụ",
+      "slides": [
+        "FGM-CHECK"
+      ]
+    },
+    "K11": {
+      "description": "Directed cycle, lập luận tổng quát, DAG là điều kiện cần",
+      "slides": [
+        "FGM-DAG"
+      ]
+    },
+    "K12": {
+      "description": "DAG/rooted tree, vòng bỏ hướng và không liên thông",
+      "slides": [
+        "FGM-TREE"
+      ]
+    },
+    "K13": {
+      "description": "Model khác storage; đối chiếu implementation tĩnh",
+      "slides": [
+        "FGM-STORAGE"
+      ]
+    },
+    "K14": {
+      "description": "Định nghĩa và quy tắc children",
+      "slides": [
+        "FGM-CHILDREN"
+      ]
+    },
+    "K15": {
+      "description": "Định nghĩa parents, lookup ngược và giới hạn trực tiếp",
+      "slides": [
+        "FGM-PARENTS"
+      ]
+    },
+    "K16": {
+      "description": "Suy ra bộ nhớ O(n+m), hai chỉ mục và giả định",
+      "slides": [
+        "FGM-SPACE"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "field": "message",
+      "expected": "Quan hệ gián tiếp cần được kiểm tra",
+      "passed": true
+    },
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "field": "knowledge",
+      "expected": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+      "passed": true
+    },
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "field": "reasoning",
+      "expected": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+      "passed": true
+    },
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "field": "conclusion",
+      "expected": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận.",
+      "passed": true
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "field": "message",
+      "expected": "Một mô hình phục vụ hai yêu cầu",
+      "passed": true
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "field": "knowledge",
+      "expected": "Kiểm tra hôn nhân cận huyết",
+      "passed": true
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "field": "reasoning",
+      "expected": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+      "passed": true
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "field": "conclusion",
+      "expected": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả.",
+      "passed": true
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "field": "message",
+      "expected": "Input ghi người và quan hệ trực tiếp",
+      "passed": true
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "field": "knowledge",
+      "expected": "ID duy nhất nhận diện một người.",
+      "passed": true
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "field": "reasoning",
+      "expected": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+      "passed": true
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "field": "conclusion",
+      "expected": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E.",
+      "passed": true
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "field": "message",
+      "expected": "Output cần kết luận cùng bằng chứng",
+      "passed": true
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "field": "knowledge",
+      "expected": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+      "passed": true
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "field": "reasoning",
+      "expected": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+      "passed": true
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "field": "conclusion",
+      "expected": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét.",
+      "passed": true
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "field": "message",
+      "expected": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "passed": true
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "field": "knowledge",
+      "expected": "C là cha/mẹ của E.",
+      "passed": true
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "field": "reasoning",
+      "expected": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+      "passed": true
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "field": "conclusion",
+      "expected": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E.",
+      "passed": true
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "field": "message",
+      "expected": "Cùng dữ liệu được ánh xạ thành graph",
+      "passed": true
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "field": "knowledge",
+      "expected": "ID người: A, B, C, D, E, F",
+      "passed": true
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "field": "reasoning",
+      "expected": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+      "passed": true
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "field": "conclusion",
+      "expected": "Graph giữ nguyên dữ liệu ban đầu.",
+      "passed": true
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "field": "message",
+      "expected": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "passed": true
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "field": "knowledge",
+      "expected": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+      "passed": true
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "field": "reasoning",
+      "expected": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+      "passed": true
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "field": "conclusion",
+      "expected": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C.",
+      "passed": true
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "field": "message",
+      "expected": "Gia phả chọn đúng người trong phạm vi",
+      "passed": true
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "field": "knowledge",
+      "expected": "Kết quả: E, C, A, B.",
+      "passed": true
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "field": "reasoning",
+      "expected": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+      "passed": true
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "field": "conclusion",
+      "expected": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu.",
+      "passed": true
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "field": "message",
+      "expected": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "passed": true
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "field": "knowledge",
+      "expected": "Tổ tiên chung: A và B.",
+      "passed": true
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "field": "reasoning",
+      "expected": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+      "passed": true
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "field": "conclusion",
+      "expected": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project.",
+      "passed": true
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "field": "message",
+      "expected": "Chu trình có hướng gây tự mâu thuẫn",
+      "passed": true
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "field": "knowledge",
+      "expected": "DAG: graph có hướng không có\nchu trình có hướng.",
+      "passed": true
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "field": "reasoning",
+      "expected": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+      "passed": true
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "field": "conclusion",
+      "expected": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác.",
+      "passed": true
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "field": "message",
+      "expected": "DAG không nhất thiết là cây có gốc",
+      "passed": true
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "field": "knowledge",
+      "expected": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+      "passed": true
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "field": "reasoning",
+      "expected": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+      "passed": true
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "field": "conclusion",
+      "expected": "Nhiều nhánh riêng nó vẫn có thể là tree.",
+      "passed": true
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "field": "message",
+      "expected": "Mô hình và chỉ mục có vai trò riêng",
+      "passed": true
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "field": "knowledge",
+      "expected": "Graph mô tả người, quan hệ và đường đi.",
+      "passed": true
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "field": "reasoning",
+      "expected": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+      "passed": true
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "field": "conclusion",
+      "expected": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp.",
+      "passed": true
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "field": "message",
+      "expected": "Danh sách con nhóm theo cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "field": "knowledge",
+      "expected": "p→c: đưa c vào children[p].",
+      "passed": true
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "field": "reasoning",
+      "expected": "A→C và A→D cùng vào hàng A.",
+      "passed": true
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "field": "conclusion",
+      "expected": "Danh sách con nhóm theo cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "field": "message",
+      "expected": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "field": "knowledge",
+      "expected": "p→c: đưa p vào parents[c].",
+      "passed": true
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "field": "reasoning",
+      "expected": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+      "passed": true
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "field": "conclusion",
+      "expected": "Tra nhiều thế hệ vẫn phải nối tiếp.",
+      "passed": true
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "field": "message",
+      "expected": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "passed": true
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "field": "knowledge",
+      "expected": "n = |V|, m = |E|",
+      "passed": true
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "field": "reasoning",
+      "expected": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+      "passed": true
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "field": "conclusion",
+      "expected": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m).",
+      "passed": true
+    }
+  ],
+  "qualitativeReview": {
+    "reviewer": "agent under explicit execution delegation, not user review",
+    "result": "PASS",
+    "basis": "All 15 rendered slides individually inspected; separate needs/problem, reasons on theory slides, general cycle argument, rooted-tree comparison and per-edge space derivation. Same fixture and stable graph connect content to evidence. No slide exists only for a new highlight.",
+    "acceptance": {
+      "Motivation": "Two needs and indirect-relation difficulty are explicit before records/IDs; the need to combine relations and preserve scope/evidence is visible.",
+      "ProblemStatement": "Both family-view and project marriage-check goals plus distinct output purposes are visible before technical model.",
+      "Limits": "Project scope visible; synthetic examples labeled; algorithm internals, legal and medical conclusions excluded."
+    }
+  },
+  "pptxSha256": "0e58a3d53f7462720af0a8bab7f7f2049d43ada30bf5fd5ff349fe103d3b4199",
+  "specsSha256": "4a8e3a743b03bdd7d7c8773ef008cfa27ae74b37493aea413f82c3ac9be2adb9"
+}

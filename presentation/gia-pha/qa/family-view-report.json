@@ -1,0 +1,523 @@
+{
+  "checks": [
+    "Mức, cạnh và topo lọc khớp mọi route trong biên: full",
+    "Mức, cạnh và topo lọc khớp mọi route trong biên: near",
+    "Mức, cạnh và topo lọc khớp mọi route trong biên: both",
+    "Mức, cạnh và topo lọc khớp mọi route trong biên: desc",
+    "Fixture cũ và Builder mới thống nhất relationLevels",
+    "BOTH không lấy đồng phụ huynh P06",
+    "Diamond DP: A chỉ xử lý một lần, giữ đủ các cạnh dù mức trùng",
+    "Ma trận nhãn: SELF, hai hướng, ba giới tính và greatDegree",
+    "Dock duy nhất family-pipeline-overview 1920",
+    "Dock duy nhất family-builder-method 1920",
+    "Dock duy nhất family-dp-order 1920",
+    "Dock duy nhất family-builder-trace 1920",
+    "Dock duy nhất family-label-rules 1920",
+    "Dock duy nhất family-label-trace 1920",
+    "Dock duy nhất kahn-family-tree 1920",
+    "Dock duy nhất family-pipeline-overview 1440",
+    "Dock duy nhất family-builder-method 1440",
+    "Dock duy nhất family-dp-order 1440",
+    "Dock duy nhất family-builder-trace 1440",
+    "Dock duy nhất family-label-rules 1440",
+    "Dock duy nhất family-label-trace 1440",
+    "Dock duy nhất kahn-family-tree 1440",
+    "Dock duy nhất family-pipeline-overview 1366",
+    "Dock duy nhất family-builder-method 1366",
+    "Dock duy nhất family-dp-order 1366",
+    "Dock duy nhất family-builder-trace 1366",
+    "Dock duy nhất family-label-rules 1366",
+    "Dock duy nhất family-label-trace 1366",
+    "Dock duy nhất kahn-family-tree 1366",
+    "family-builder-trace đúng mọi snapshot full",
+    "Reset family-builder-trace full",
+    "family-builder-trace đúng mọi snapshot near",
+    "Reset family-builder-trace near",
+    "family-builder-trace đúng mọi snapshot both",
+    "Reset family-builder-trace both",
+    "family-label-trace đúng mọi snapshot full",
+    "Reset family-label-trace full",
+    "family-label-trace đúng mọi snapshot near",
+    "Reset family-label-trace near",
+    "family-label-trace đúng mọi snapshot both",
+    "Reset family-label-trace both",
+    "Ancestor chạy điểm sáng ngược cạnh về phía cha/mẹ; mũi tên gốc giữ nguyên",
+    "Pause giữ nguyên bước traversal và điểm sáng",
+    "Đổi query hủy animation/timer của lượt cũ",
+    "Autoplay topo-DP Builder chạy hết và giữ đủ hai mức P05 cùng tám cạnh",
+    "Rời slide dừng cập nhật và dọn hiệu ứng",
+    "Offline không lỗi JS, request ngoài hoặc thiếu asset"
+  ],
+  "layouts": [
+    {
+      "id": "family-pipeline-overview",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1920,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "7"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1440,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "7"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-label-rules",
+      "width": 1366,
+      "bad": [],
+      "state": "6"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "4"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "7"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "kahn-family-tree",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "full-result"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "near-result"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "both-result"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "full-result"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "near-result"
+    },
+    {
+      "id": "family-label-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "both-result"
+    }
+  ],
+  "screenshots": [
+    "qa\\family-view-renders\\family-pipeline-overview-1920-0.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1920-2.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1920-3.png",
+    "qa\\family-view-renders\\family-builder-method-1920-0.png",
+    "qa\\family-view-renders\\family-builder-method-1920-2.png",
+    "qa\\family-view-renders\\family-builder-method-1920-3.png",
+    "qa\\family-view-renders\\family-dp-order-1920-0.png",
+    "qa\\family-view-renders\\family-dp-order-1920-1.png",
+    "qa\\family-view-renders\\family-builder-trace-1920-0.png",
+    "qa\\family-view-renders\\family-builder-trace-1920-17.png",
+    "qa\\family-view-renders\\family-builder-trace-1920-34.png",
+    "qa\\family-view-renders\\family-label-rules-1920-0.png",
+    "qa\\family-view-renders\\family-label-rules-1920-3.png",
+    "qa\\family-view-renders\\family-label-rules-1920-6.png",
+    "qa\\family-view-renders\\family-label-trace-1920-0.png",
+    "qa\\family-view-renders\\family-label-trace-1920-4.png",
+    "qa\\family-view-renders\\family-label-trace-1920-7.png",
+    "qa\\family-view-renders\\kahn-family-tree-1920-0.png",
+    "qa\\family-view-renders\\kahn-family-tree-1920-2.png",
+    "qa\\family-view-renders\\kahn-family-tree-1920-3.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1440-0.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1440-2.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1440-3.png",
+    "qa\\family-view-renders\\family-builder-method-1440-0.png",
+    "qa\\family-view-renders\\family-builder-method-1440-2.png",
+    "qa\\family-view-renders\\family-builder-method-1440-3.png",
+    "qa\\family-view-renders\\family-dp-order-1440-0.png",
+    "qa\\family-view-renders\\family-dp-order-1440-1.png",
+    "qa\\family-view-renders\\family-builder-trace-1440-0.png",
+    "qa\\family-view-renders\\family-builder-trace-1440-17.png",
+    "qa\\family-view-renders\\family-builder-trace-1440-34.png",
+    "qa\\family-view-renders\\family-label-rules-1440-0.png",
+    "qa\\family-view-renders\\family-label-rules-1440-3.png",
+    "qa\\family-view-renders\\family-label-rules-1440-6.png",
+    "qa\\family-view-renders\\family-label-trace-1440-0.png",
+    "qa\\family-view-renders\\family-label-trace-1440-4.png",
+    "qa\\family-view-renders\\family-label-trace-1440-7.png",
+    "qa\\family-view-renders\\kahn-family-tree-1440-0.png",
+    "qa\\family-view-renders\\kahn-family-tree-1440-2.png",
+    "qa\\family-view-renders\\kahn-family-tree-1440-3.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1366-0.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1366-2.png",
+    "qa\\family-view-renders\\family-pipeline-overview-1366-3.png",
+    "qa\\family-view-renders\\family-builder-method-1366-0.png",
+    "qa\\family-view-renders\\family-builder-method-1366-2.png",
+    "qa\\family-view-renders\\family-builder-method-1366-3.png",
+    "qa\\family-view-renders\\family-dp-order-1366-0.png",
+    "qa\\family-view-renders\\family-dp-order-1366-1.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-0.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-17.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-34.png",
+    "qa\\family-view-renders\\family-label-rules-1366-0.png",
+    "qa\\family-view-renders\\family-label-rules-1366-3.png",
+    "qa\\family-view-renders\\family-label-rules-1366-6.png",
+    "qa\\family-view-renders\\family-label-trace-1366-0.png",
+    "qa\\family-view-renders\\family-label-trace-1366-4.png",
+    "qa\\family-view-renders\\family-label-trace-1366-7.png",
+    "qa\\family-view-renders\\kahn-family-tree-1366-0.png",
+    "qa\\family-view-renders\\kahn-family-tree-1366-2.png",
+    "qa\\family-view-renders\\kahn-family-tree-1366-3.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-full-result.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-near-result.png",
+    "qa\\family-view-renders\\family-builder-trace-1366-both-result.png",
+    "qa\\family-view-renders\\family-label-trace-1366-full-result.png",
+    "qa\\family-view-renders\\family-label-trace-1366-near-result.png",
+    "qa\\family-view-renders\\family-label-trace-1366-both-result.png"
+  ],
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "layoutIssues": [],
+  "functionalPassed": true,
+  "visualGeometryPassed": true
+}

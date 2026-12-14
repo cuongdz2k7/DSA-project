@@ -1,0 +1,46 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-database-schema" data-db-lesson data-title="Cơ sở dữ liệu lưu người và quan hệ như thế nào?">
+  <h2 class="xw-title-md">Cơ sở dữ liệu lưu <span class="xw-grad">người và quan hệ</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Mỗi dòng trong <code>PERSON</code> là một đỉnh. Mỗi dòng trong <code>PARENT_CHILD</code> là một cạnh từ cha/mẹ đến con.</p>
+    <div class="fg-db-schema">
+      <article class="fg-db-panel">
+        <h3><code>PERSON</code></h3>
+        <table class="fg-db-table">
+          <thead><tr><th>ID · khóa chính</th><th>Name</th><th>Gender</th></tr></thead>
+          <tbody><tr><td>A</td><td>An</td><td>Nữ</td></tr><tr><td>B</td><td>Bình</td><td>Nam</td></tr><tr><td>C</td><td>Chi</td><td>Nữ</td></tr><tr><td>D</td><td>Dũng</td><td>Nam</td></tr><tr><td>E</td><td>Em</td><td>Nữ</td></tr><tr><td>F</td><td>Phong</td><td>Nam</td></tr></tbody>
+        </table>
+      </article>
+      <div class="fg-db-relation">←<small>Hai khóa ngoại<br>trỏ về <code>PERSON.ID</code></small></div>
+      <article class="fg-db-panel">
+        <h3><code>PARENT_CHILD</code></h3>
+        <table class="fg-db-table">
+          <thead><tr><th>ParentID</th><th>ChildID</th></tr></thead>
+          <tbody><tr><td>B</td><td>A</td></tr><tr><td>C</td><td>A</td></tr><tr><td>D</td><td>B</td></tr><tr><td>E</td><td>B</td></tr><tr><td>E</td><td>C</td></tr><tr><td>F</td><td>C</td></tr></tbody>
+        </table>
+      </article>
+      <article class="fg-db-panel">
+        <h3>Đồ thị lưu trong hai bảng</h3>
+        <svg class="fg-db-graph" viewBox="0 0 400 284" role="img" aria-label="D và E trỏ tới B, E và F trỏ tới C, B và C trỏ tới A">
+          <g class="fg-db-edges">
+            <path data-db-edge="DB" d="M56 65 C56 90 96 88 96 108"/>
+            <path data-db-edge="EB" d="M185 65 C185 92 124 87 124 108"/>
+            <path data-db-edge="EC" d="M215 65 C215 92 276 87 276 108"/>
+            <path data-db-edge="FC" d="M344 65 C344 90 304 88 304 108"/>
+            <path data-db-edge="BA" d="M110 158 C110 191 186 185 186 221"/>
+            <path data-db-edge="CA" d="M290 158 C290 191 214 185 214 221"/>
+          </g>
+          <g class="fg-db-nodes">
+            <g data-db-person="D" transform="translate(56 40)"><g class="kahn-node-visual"><rect/><text y="-1">D · Dũng</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="E" transform="translate(200 40)"><g class="kahn-node-visual"><rect/><text y="-1">E · Em</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+            <g data-db-person="F" transform="translate(344 40)"><g class="kahn-node-visual"><rect/><text y="-1">F · Phong</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="B" transform="translate(110 133)"><g class="kahn-node-visual"><rect/><text y="-1">B · Bình</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="C" transform="translate(290 133)"><g class="kahn-node-visual"><rect/><text y="-1">C · Chi</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+            <g data-db-person="A" transform="translate(200 246)"><g class="kahn-node-visual"><rect/><text y="-1">A · An</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+          </g>
+        </svg>
+      </article>
+    </div>
+    <div class="fg-outlook-note"><strong>Tìm tổ tiên của A trong tối đa 2 cạnh</strong><p data-db-status aria-live="polite">Hai cột ID trong bảng cạnh cùng tham chiếu đến PERSON.ID.</p></div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>45 / 49</span></div>
+</section>

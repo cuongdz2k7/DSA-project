@@ -1,0 +1,17 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-subgraph-cost" data-title="Chi phí xử lý theo kích thước đồ thị con">
+  <h2 class="xw-title-md">Chi phí xử lý theo <span class="xw-grad">kích thước đồ thị con</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead"><span data-math="V,E"></span> là số đỉnh và số cạnh của toàn đồ thị. <span data-math="V',E'"></span> là số đỉnh và số cạnh trong phạm vi truy vấn. <span data-math="k"></span> là số đời được yêu cầu.</p>
+    <table class="bf-cost-table fg-outlook-table">
+      <thead><tr><th>Tiêu chí</th><th>Hiện tại</th><th>Sau cải tiến</th></tr></thead>
+      <tbody>
+        <tr><td>Dữ liệu đầu vào</td><td>Toàn bộ đồ thị</td><td>Đồ thị con liên quan</td></tr>
+        <tr><td>Sắp xếp topo</td><td data-math="\mathcal O(V+E)"></td><td data-math="\mathcal O(V'+E')"></td></tr>
+        <tr><td>Quy hoạch động</td><td data-math="\mathcal O(V+kE)"></td><td data-math="\mathcal O(V'+kE')"></td></tr>
+        <tr><td>Bộ nhớ</td><td data-math="\mathcal O(kV+E)"></td><td data-math="\mathcal O(kV'+E')"></td></tr>
+      </tbody>
+    </table>
+    <div class="fg-outlook-note"><strong>Mục tiêu là xử lý theo phạm vi truy vấn</strong><p>Các cận sau cải tiến chỉ tính phần thuật toán sau khi có đồ thị con. Chi phí truy xuất từ cơ sở dữ liệu cần được tính riêng.</p></div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>44 / 44</span></div>
+</section>

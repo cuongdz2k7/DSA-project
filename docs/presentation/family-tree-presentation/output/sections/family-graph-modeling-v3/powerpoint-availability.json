@@ -1,0 +1,14 @@
+{
+  "checkedOnLocalDate": "2026-10-22",
+  "timezone": "Asia/Saigon",
+  "status": "BLOCKED",
+  "reason": "POWERPOINT_UNAVAILABLE",
+  "progIdAvailable": false,
+  "commandPath": null,
+  "foundKnownPaths": [],
+  "appPath": null,
+  "nativeRenderPerformed": false,
+  "equationEditorTestPerformed": false,
+  "saveReopenPerformed": false,
+  "scope": "Local environment detection only; no claim about other machines or accounts"
+}

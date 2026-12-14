@@ -1,0 +1,25 @@
+/* Narrative motion layer. No changes to upstream skill assets. */
+.fg-project .fg-node-visual{transform-box:fill-box;transform-origin:center;will-change:transform,opacity}
+.fg-project .fg-node{transition:opacity .4s ease}
+.fg-project [data-edge]{transition:opacity .38s ease}
+.fg-project .fg-node rect{transition:fill .35s ease,stroke .35s ease,stroke-width .35s ease}
+.fg-project .fg-node-hidden,.fg-project .fg-edge-hidden{opacity:0!important;pointer-events:none}
+.fg-project .fg-edge-base{fill:none;stroke:var(--text-2);stroke-width:3;stroke-linecap:round;opacity:.25}
+.fg-project .fg-flow-dot{fill:var(--accent);stroke:var(--bg);stroke-width:2;pointer-events:none;filter:drop-shadow(0 0 6px var(--accent))}
+.fg-project .fg-record-flight{position:fixed;z-index:80;pointer-events:none;padding:8px 15px;border:2px solid var(--accent-2);background:var(--bg);border-radius:var(--radius-sm);box-shadow:var(--shadow-lg);font:700 19px/1.3 var(--font-mono);color:var(--text-1);white-space:nowrap}
+.fg-project .fg-set{transition:opacity .4s ease,filter .4s ease}
+.fg-project .fg-set.fg-await{opacity:.22;filter:blur(1px)}
+.fg-project .fg-node-badge:empty{display:none}
+.fg-project .fg-nav{gap:5px;box-shadow:var(--shadow);white-space:nowrap;max-width:calc(100vw - 24px)}
+.fg-project .fg-nav [data-motion=play]{background:var(--xw-soft-purple);border-color:var(--accent-2);min-width:142px}
+.fg-project #fg-motion-status{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:12px/1.4 var(--font-sans);background:var(--bg);color:var(--text-2);padding:3px 12px;border-radius:var(--radius-sm);white-space:nowrap}
+.fg-project .xw-card{transition:box-shadow .25s ease,background .25s ease}
+.fg-project .fg-question{transition:border-color .3s ease}
+.fg-project .fg-question:hover{border-color:var(--accent)}
+.fg-project .fg-cover .xw-grad{background-size:200% 100%;animation:fg-spectrum 9s ease-in-out infinite alternate}
+@keyframes fg-spectrum{from{background-position:0% 50%}to{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){.fg-project *{animation:none!important;transition:none!important}.fg-project .fg-record-flight,.fg-project .fg-flow-dot{display:none!important}.fg-project .fg-node-visual{transform:none!important}}
+@media print{.fg-project .fg-record-flight,.fg-project .fg-flow-dot{display:none!important}}
+
+/* Interactive descendants stay hit-testable after animated slide changes. */
+.fg-project .deck>.slide.is-active .fg-records,.fg-project .deck>.slide.is-active button,.fg-project .deck>.slide.is-active input,.fg-project .deck>.slide.is-active select,.fg-project .deck>.slide.is-active .fg-node[data-clickable=true]:not(.fg-node-hidden),.fg-project .deck>.slide.is-active .fg-node[data-clickable=true]:not(.fg-node-hidden) *{pointer-events:auto}

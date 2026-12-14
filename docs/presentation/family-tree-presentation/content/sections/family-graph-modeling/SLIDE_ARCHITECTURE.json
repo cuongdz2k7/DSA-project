@@ -1,0 +1,863 @@
+{
+  "version": "2.0",
+  "approval": {
+    "G1_G4": "approved by user in latest message",
+    "G5": "Specs creation and implementation explicitly delegated without intermediate stop",
+    "scope": "Family Graph Modeling only",
+    "businessCriterion": "Common ancestors within project three-generation window",
+    "audience": "Graph basics known",
+    "duration": "not fixed",
+    "noExtraStructuralSlides": true,
+    "C10": "User explicitly requested writing/applying if missing",
+    "technicalDefaultsOverridden": "User template fonts/colors, C09/C10, no extra cover/disclaimer/end, no arbitrary cards, no fixed role quotas"
+  },
+  "slideCount": 15,
+  "knowledge": {
+    "K01": "Motivation: nhu cầu nghiệp vụ và quan hệ gián tiếp trước ID/graph",
+    "K02": "Problem Statement: gia phả và kiểm tra hôn nhân cận huyết",
+    "K03": "Input: ID duy nhất, thuộc tính, quan hệ trực tiếp",
+    "K04": "Gia phả: tham số, phạm vi và dạng kết quả",
+    "K05": "Kiểm tra: tiêu chí ba đời, kết luận có bằng chứng và giới hạn",
+    "K06": "Kết hợp records qua cùng ID để suy luận quan hệ gián tiếp",
+    "K07": "Ánh xạ và định nghĩa G=(V,E)",
+    "K08": "Hướng cạnh và chuỗi quan hệ",
+    "K09": "Ví dụ gia phả E và lý do chọn/loại",
+    "K10": "Ví dụ kiểm tra E/D: tiêu chí, A/B, bốn đường và kết luận nghiệp vụ",
+    "K11": "Directed cycle, lập luận tổng quát, DAG là điều kiện cần",
+    "K12": "DAG/rooted tree, vòng bỏ hướng và không liên thông",
+    "K13": "Model khác storage; đối chiếu implementation tĩnh",
+    "K14": "Định nghĩa và quy tắc children",
+    "K15": "Định nghĩa parents, lookup ngược và giới hạn trực tiếp",
+    "K16": "Suy ra bộ nhớ O(n+m), hai chỉ mục và giả định"
+  },
+  "nodeSpecification": {
+    "circle": true,
+    "font": "Roboto",
+    "lines": [
+      {
+        "role": "Person ID",
+        "fontPt": 14,
+        "bold": true
+      },
+      {
+        "role": "Gender",
+        "fontPt": 12,
+        "bold": false
+      }
+    ],
+    "displayMapping": {
+      "UNKNOWN": "UNK",
+      "MALE": "MALE",
+      "FEMALE": "FEMALE"
+    },
+    "colorMeaning": "semantic state only, never gender",
+    "paddingPx": 8,
+    "safetyPx": 4,
+    "scope": "All graph nodes in Family Graph Modeling v2",
+    "approval": "User explicitly retained Node Specification and approved full G1–G4 implementation",
+    "reason": "two-line hierarchy while keeping the smaller line at the approved 12 pt floor",
+    "sourceGenderUnchanged": true
+  },
+  "canvasInches": [
+    10,
+    5.625
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "slide_type": "CONTENT",
+      "step": "M",
+      "title": "Quan hệ gián tiếp cần được kiểm tra",
+      "logic": {
+        "message": "Quan hệ gián tiếp cần được kiểm tra",
+        "knowledge": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+        "reasoning": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+        "conclusion": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận."
+      },
+      "knowledge_ids": [
+        "K01"
+      ],
+      "method": "giải thích nhu cầu",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "M: Quan hệ gián tiếp cần được kiểm tra",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Mở bằng nhu cầu trước ID hoặc graph. Records vẫn có thể truy xuất bằng quét/nối; nhu cầu là tổ chức việc kết hợp quan hệ và phạm vi."
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "slide_type": "CONTENT",
+      "step": "P",
+      "title": "Một mô hình phục vụ hai yêu cầu",
+      "logic": {
+        "message": "Một mô hình phục vụ hai yêu cầu",
+        "knowledge": "Kiểm tra hôn nhân cận huyết",
+        "reasoning": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+        "conclusion": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả."
+      },
+      "knowledge_ids": [
+        "K02"
+      ],
+      "method": "phát biểu bài toán",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "P: Một mô hình phục vụ hai yêu cầu",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Tổ tiên chung là căn cứ kỹ thuật, mục tiêu thứ hai là kiểm tra hôn nhân cận huyết theo tiêu chí người dùng đã chốt."
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "slide_type": "HYBRID",
+      "step": "N1",
+      "title": "Input ghi người và quan hệ trực tiếp",
+      "logic": {
+        "message": "Input ghi người và quan hệ trực tiếp",
+        "knowledge": "ID duy nhất nhận diện một người.",
+        "reasoning": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+        "conclusion": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E."
+      },
+      "knowledge_ids": [
+        "K03"
+      ],
+      "method": "giải thích dữ liệu",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "table",
+          "key": "persons",
+          "data": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "key": "relations",
+          "data": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N1: Input ghi người và quan hệ trực tiếp",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Gender là thuộc tính, không mã hóa bằng màu. UNKNOWN chỉ hiển thị UNK. Không thêm tên hoặc quan hệ."
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "slide_type": "CONTENT",
+      "step": "N1",
+      "title": "Output cần kết luận cùng bằng chứng",
+      "logic": {
+        "message": "Output cần kết luận cùng bằng chứng",
+        "knowledge": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+        "reasoning": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+        "conclusion": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét."
+      },
+      "knowledge_ids": [
+        "K04",
+        "K05"
+      ],
+      "method": "giải thích contract",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "N1: Output cần kết luận cùng bằng chứng",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Ba đời tính cả mỗi source, tối đa hai cạnh đi lên. Kết luận nghiệp vụ là diễn giải theo tiêu chí project do người dùng xác nhận, không tự thêm field vào RelationshipResult. Không đồng nhất với pháp luật/y khoa."
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "slide_type": "HYBRID",
+      "step": "N2",
+      "title": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "logic": {
+        "message": "Nối bản ghi để suy ra quan hệ gián tiếp",
+        "knowledge": "C là cha/mẹ của E.",
+        "reasoning": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+        "conclusion": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E."
+      },
+      "knowledge_ids": [
+        "K06"
+      ],
+      "method": "giải thích cơ chế suy luận",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "table",
+          "key": "relations",
+          "data": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N2: Nối bản ghi để suy ra quan hệ gián tiếp",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Đây là minh họa lập luận trên dữ liệu, không phải execution trace. Records vẫn có thể được quét hoặc nối."
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "slide_type": "VISUALIZATION",
+      "step": "N3",
+      "title": "Cùng dữ liệu được ánh xạ thành graph",
+      "logic": {
+        "message": "Cùng dữ liệu được ánh xạ thành graph",
+        "knowledge": "ID người: A, B, C, D, E, F",
+        "reasoning": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+        "conclusion": "Graph giữ nguyên dữ liệu ban đầu."
+      },
+      "knowledge_ids": [
+        "K07"
+      ],
+      "method": "kiểm tra ánh xạ",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "table",
+          "key": "relations",
+          "data": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N3: Cùng dữ liệu được ánh xạ thành graph",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Đối chiếu đủ người, đủ quan hệ. F vẫn là một đỉnh dù không có cạnh. Định nghĩa tổng quát tiếp theo."
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "slide_type": "CONTENT",
+      "step": "N3",
+      "title": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "logic": {
+        "message": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+        "knowledge": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+        "reasoning": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+        "conclusion": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C."
+      },
+      "knowledge_ids": [
+        "K07",
+        "K08"
+      ],
+      "method": "định nghĩa và giải nghĩa",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "N3: Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Phân biệt tập cạnh E với Person ID E qua ngữ cảnh. Định nghĩa giúp diễn đạt những chuỗi quan hệ vừa kết hợp từ records."
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "slide_type": "HYBRID",
+      "step": "N4",
+      "title": "Gia phả chọn đúng người trong phạm vi",
+      "logic": {
+        "message": "Gia phả chọn đúng người trong phạm vi",
+        "knowledge": "Kết quả: E, C, A, B.",
+        "reasoning": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+        "conclusion": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu."
+      },
+      "knowledge_ids": [
+        "K04",
+        "K09"
+      ],
+      "method": "áp dụng quy tắc",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N4: Gia phả chọn đúng người trong phạm vi",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Các vai trò theo ví dụ: E bản thân, C cha/mẹ, A/B ông/bà. Tập kết quả là suy luận minh họa theo contract, không Java execution."
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "slide_type": "HYBRID",
+      "step": "N4",
+      "title": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "logic": {
+        "message": "Bằng chứng dẫn tới kết luận kiểm tra",
+        "knowledge": "Tổ tiên chung: A và B.",
+        "reasoning": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+        "conclusion": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project."
+      },
+      "knowledge_ids": [
+        "K05",
+        "K10"
+      ],
+      "method": "lập luận từ bằng chứng",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N4: Bằng chứng dẫn tới kết luận kiểm tra",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Không thêm cạnh hôn nhân cho E/D. Đây là cặp được kiểm tra, không phải quan hệ mới trong graph. Không đồng nhất kết luận project với pháp luật hoặc y khoa."
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "slide_type": "HYBRID",
+      "step": "N5",
+      "title": "Chu trình có hướng gây tự mâu thuẫn",
+      "logic": {
+        "message": "Chu trình có hướng gây tự mâu thuẫn",
+        "knowledge": "DAG: graph có hướng không có\nchu trình có hướng.",
+        "reasoning": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+        "conclusion": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác."
+      },
+      "knowledge_ids": [
+        "K11"
+      ],
+      "method": "lập luận tổng quát và phản ví dụ",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "E",
+              "A"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N5: Chu trình có hướng gây tự mâu thuẫn",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Đường có độ dài dương; không nhầm path source dài0 với quan hệ tổ tiên tự mâu thuẫn. Tổng quát mọi directed cycle làm một người tự là tổ tiên qua chuỗi cạnh."
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "slide_type": "HYBRID",
+      "step": "N6",
+      "title": "DAG không nhất thiết là cây có gốc",
+      "logic": {
+        "message": "DAG không nhất thiết là cây có gốc",
+        "knowledge": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+        "reasoning": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+        "conclusion": "Nhiều nhánh riêng nó vẫn có thể là tree."
+      },
+      "knowledge_ids": [
+        "K12"
+      ],
+      "method": "so sánh theo tiêu chí",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N6: DAG không nhất thiết là cây có gốc",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Không kết luận từ giao cắt cạnh. F chỉ chưa có quan hệ được ghi nhận, không chứng minh không có họ hàng ngoài dữ liệu. Không nhân đôi node để ép tree."
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "slide_type": "CONTENT",
+      "step": "N7-N8",
+      "title": "Mô hình và chỉ mục có vai trò riêng",
+      "logic": {
+        "message": "Mô hình và chỉ mục có vai trò riêng",
+        "knowledge": "Graph mô tả người, quan hệ và đường đi.",
+        "reasoning": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+        "conclusion": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp."
+      },
+      "knowledge_ids": [
+        "K13"
+      ],
+      "method": "phân biệt khái niệm",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "N7-N8: Mô hình và chỉ mục có vai trò riêng",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Đối chiếu tĩnh FamilyGraph.java và FamilyTreeBuilder.java. Bảng ID tiếp theo là biểu diễn dạy học, không khẳng định source lưu list ID y hệt."
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "slide_type": "HYBRID",
+      "step": "N7",
+      "title": "Danh sách con nhóm theo cha/mẹ",
+      "logic": {
+        "message": "Danh sách con nhóm theo cha/mẹ",
+        "knowledge": "p→c: đưa c vào children[p].",
+        "reasoning": "A→C và A→D cùng vào hàng A.",
+        "conclusion": "Danh sách con nhóm theo cha/mẹ"
+      },
+      "knowledge_ids": [
+        "K14"
+      ],
+      "method": "giải thích cơ chế",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "table",
+          "key": "children",
+          "data": [
+            [
+              "ID",
+              "children"
+            ],
+            [
+              "A",
+              "C, D"
+            ],
+            [
+              "B",
+              "C, D"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "D",
+              "∅"
+            ],
+            [
+              "E",
+              "∅"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ]
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N7: Danh sách con nhóm theo cha/mẹ",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Bảng đã hoàn chỉnh, ∅ có nghĩa không có con được ghi nhận; không nhầm hàng chưa điền với rỗng. Mọi cạnh của graph vào đúng một hàng; tổng mục kề bằng m."
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "slide_type": "HYBRID",
+      "step": "N8",
+      "title": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "logic": {
+        "message": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+        "knowledge": "p→c: đưa p vào parents[c].",
+        "reasoning": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+        "conclusion": "Tra nhiều thế hệ vẫn phải nối tiếp."
+      },
+      "knowledge_ids": [
+        "K15"
+      ],
+      "method": "cơ chế và đối chiếu",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "table",
+          "key": "parents",
+          "data": [
+            [
+              "ID",
+              "parents"
+            ],
+            [
+              "A",
+              "∅"
+            ],
+            [
+              "B",
+              "∅"
+            ],
+            [
+              "C",
+              "A, B"
+            ],
+            [
+              "D",
+              "A, B"
+            ],
+            [
+              "E",
+              "C"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ]
+        },
+        {
+          "kind": "graph",
+          "key": "model",
+          "data": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ]
+        }
+      ],
+      "narrative_role": "N8: Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Có thể quét records để tìm cha/mẹ hoặc tổ chức sẵn chỉ mục ngược. Một lookup lấy cha/mẹ trực tiếp không trả mọi tổ tiên. Không đảo arrowhead trong graph."
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "slide_type": "CONTENT",
+      "step": "N9",
+      "title": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "logic": {
+        "message": "Bộ nhớ tăng theo số đỉnh và cạnh",
+        "knowledge": "n = |V|, m = |E|",
+        "reasoning": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+        "conclusion": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m)."
+      },
+      "knowledge_ids": [
+        "K16"
+      ],
+      "method": "suy ra độ phức tạp",
+      "sources": [
+        "Approved G1–G4 and C09/C10",
+        "docs/contracts/model-contract.md"
+      ],
+      "visual_support": [
+        {
+          "kind": "none",
+          "reason": "CONTENT: definition, argument, comparison or counting is itself the evidence; no decorative diagram required."
+        }
+      ],
+      "narrative_role": "N9: Bộ nhớ tăng theo số đỉnh và cạnh",
+      "grouping_rationale": "One distinct cognitive task; explanatory content and evidence grouped for direct comparison. Static highlights do not create extra slides.",
+      "speech_supplement": "Tổng outdegree bằng m vì mỗi cạnh có đúng một đầu cha/mẹ. Hai chỉ mục lưu tham chiếu đến cùng m quan hệ, không tạo 2m quan hệ. Không phải số byte, bộ nhớ mọi thuộc tính người hoặc toàn thuật toán query."
+    }
+  ]
+}

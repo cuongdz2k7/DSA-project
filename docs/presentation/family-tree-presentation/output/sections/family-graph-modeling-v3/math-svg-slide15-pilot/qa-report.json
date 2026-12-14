@@ -1,0 +1,105 @@
+{
+  "schema": "familygraph.svg-pilot-qa.v1",
+  "date": "2026-10-22",
+  "sourcePptx": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v3\\.build\\r4\\output\\finalized.pptx",
+  "sourceSha256": "eae9e0542aca98227d7f15d5e0c8792648ee902677fb443283e4bcfd290e620a",
+  "outputPptx": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v3\\math-svg-slide15-pilot\\presentation-svg-pilot.pptx",
+  "outputSha256": "fd0550f4d6554dd63b37ddd6a95e95f5b1156ca89906a4743137f416d5dac645",
+  "renderEngine": "ArtifactTool",
+  "renderScale": 2,
+  "renderUsesSvgPrimary": true,
+  "fallbackDiagnostic": "The test package with bright-green PNG fallbacks rendered zero green pixels, proving ArtifactTool consumed the SVG extension payload for this pilot.",
+  "powerPointAvailability": "NOT_VERIFIED_POWERPOINT_UNAVAILABLE",
+  "checks": [
+    {
+      "check": "Only slide 15/package links changed",
+      "status": "PASS",
+      "detail": "changed=['[Content_Types].xml', 'ppt/slides/_rels/slide15.xml.rels', 'ppt/slides/slide15.xml']; added=['ppt/media/math-01-definitions.png', 'ppt/media/math-01-definitions.svg', 'ppt/media/math-02-rows-cost.png', 'ppt/media/math-02-rows-cost.svg', 'ppt/media/math-03-entries-cost.png', 'ppt/media/math-03-entries-cost.svg', 'ppt/media/math-04-sum.png', 'ppt/media/math-04-sum.svg', 'ppt/media/math-05-constant.png', 'ppt/media/math-05-constant.svg']"
+    },
+    {
+      "check": "All slide XML except slide 15 byte-identical",
+      "status": "PASS",
+      "detail": "Slides 1–14 XML hashes/bytes are identical to source."
+    },
+    {
+      "check": "All other existing package parts byte-identical",
+      "status": "PASS",
+      "detail": "Masters, theme, layouts, notes, data, media and slide relationships outside slide 15 are preserved byte-for-byte."
+    },
+    {
+      "check": "15-slide package retained",
+      "status": "PASS",
+      "detail": "Slide count unchanged at 15."
+    },
+    {
+      "check": "Five native SVG picture objects inserted",
+      "status": "PASS",
+      "detail": "found=5; missing=[]"
+    },
+    {
+      "check": "Slide 15 contains no old OMML equation objects",
+      "status": "PASS",
+      "detail": "Math on slide 15 is now SVG imagery; other slides are outside this pilot."
+    },
+    {
+      "check": "No rasterized full slide",
+      "status": "PASS",
+      "detail": "Only five individual math assets are pictures; prose/layout shapes remain native."
+    },
+    {
+      "check": "SVG content type registered",
+      "status": "PASS",
+      "detail": "PPTX package declares image/svg+xml."
+    },
+    {
+      "check": "LaTeX symbols, metadata, dimensions and placement preserved",
+      "status": "PASS",
+      "detail": "5/5 assets pass; SVG/PPTX aspect ratios and inline baseline geometry checked against recorded MathJax metrics."
+    },
+    {
+      "check": "All other slide 15 PowerPoint objects unchanged",
+      "status": "PASS",
+      "detail": "9 non-math/non-reflow objects compared; 9 preserved."
+    },
+    {
+      "check": "Reflow preserves exact row wording",
+      "status": "PASS",
+      "detail": "Only paragraph breaks and text-box widths changed; wording is identical."
+    },
+    {
+      "check": "All five approved expressions mapped to LaTeX",
+      "status": "PASS",
+      "detail": "No formula was added or removed; source expressions map to LaTeX SVG."
+    },
+    {
+      "check": "Same-engine render dimensions",
+      "status": "PASS",
+      "detail": "before=(1920, 1080); after=(1920, 1080); ArtifactTool at 2x."
+    },
+    {
+      "check": "Render after matches final PPTX",
+      "status": "PASS",
+      "detail": "Final deck SHA256=fd0550f4d6554dd63b37ddd6a95e95f5b1156ca89906a4743137f416d5dac645; ArtifactTool render SHA256=38c28a4df3be600bb9585b8dbc8985a6f2f298aff05b0a2c6ef67b599960afed."
+    },
+    {
+      "check": "Agent Slides validate and assets checks",
+      "status": "PASS",
+      "detail": "validate={'ok': True, 'issue_count': 0}; assets={'ok': True, 'issue_count': 0}"
+    },
+    {
+      "check": "Agent Slides lint has no new warnings",
+      "status": "PASS",
+      "detail": "Source warnings=10; pilot warnings=10; same issue set=True"
+    },
+    {
+      "check": "Microsoft PowerPoint verification",
+      "status": "NOT_VERIFIED",
+      "detail": "PowerPoint is not installed/registered in the current environment; open/render/save/reopen and Equation Editor behavior were not tested."
+    }
+  ],
+  "summary": {
+    "passed": 16,
+    "failed": 0,
+    "notVerified": 1
+  }
+}

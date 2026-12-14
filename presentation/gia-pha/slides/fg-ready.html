@@ -1,0 +1,44 @@
+<section class="slide fg-slide  " id="fg-ready" data-title="Mô hình thống nhất. Hai hướng truy vấn rõ ràng.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>13 · Nền tảng cho các phần thuật toán</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Mô hình thống nhất. <span class="xw-grad">Hai hướng truy vấn rõ ràng.</span>
+</h2>
+<div class="fg-content"><div class="explain-band"><div class="explain-block"><h3>Định danh</h3><ul><li>Một ID tương ứng một người; không nhân bản người để làm hình giống cây.</li></ul></div><div class="explain-block"><h3>Quan hệ và truy cập</h3><ul><li>Cạnh phụ huynh → con, dữ liệu hợp lệ không chu trình; children và parents phục vụ hai hướng truy cập.</li></ul></div><div class="explain-block"><h3>Bước tiếp theo</h3><ul><li>Trước khi chạy thuật toán truy vấn, input phải được parse, kiểm tra và chuyển sang model chính thức.</li></ul></div></div><!-- /explain-band -->
+<div class="xw-grid-3 fg-summary">
+<div class="xw-card soft-purple">
+<div class="xw-label">Dữ liệu</div>
+<h3>ID → một người</h3>
+<p>Thuộc tính tách khỏi cấu trúc.<br>Quan hệ chỉ là cha/mẹ → con.</p>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">Cấu trúc</div>
+<h3>DAG, có thể dùng chung node</h3>
+<p>Không chu trình có hướng.<br>Không ép gia phả thành cây.</p>
+</div>
+<div class="xw-card soft-pink">
+<div class="xw-label">Truy cập</div>
+<h3>children và parents</h3>
+<p>Đi xuôi để lấy hậu duệ.<br>Đi ngược để lấy tổ tiên.</p>
+</div>
+</div>
+<div class="xw-hero fg-closing">
+<p class="fg-lead">Bước tiếp theo: dùng phép duyệt trên mô hình này để <strong>xây gia phả theo phạm vi</strong> và <strong>tìm tổ tiên chung</strong>.</p>
+<div class="fg-equation">
+<span data-math="G=(V,E)">
+</span>
+<span> → Hai truy vấn có phạm vi</span>
+</div>
+</div>
+</div>
+
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>13 / 22</span>
+</div>
+</section>

@@ -1,0 +1,46 @@
+<section class="slide fg-slide  " id="fg-input" data-title="Một lần xử lý: người, quan hệ và một truy vấn">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar">
+<div class="xw-tag">
+<span class="dot">
+</span>03 · Dữ liệu đầu vào</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md">Một lần xử lý: <span class="xw-grad">người, quan hệ và một truy vấn</span>
+</h2>
+<div class="fg-content">
+<div class="fg-input-grid">
+<div class="xw-card">
+<div class="xw-label">01 / Danh sách người</div>
+<div id="person-table">
+</div>
+<p class="fg-caption">ID duy nhất · tên hiển thị · giới tính là thuộc tính.</p>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">02 / Quan hệ trực tiếp</div>
+<div id="edge-table">
+</div>
+<p class="fg-caption">Mỗi dòng là cha/mẹ → con. Quan hệ vợ chồng không tạo cạnh.</p>
+</div>
+<div class="fg-stack">
+<div class="xw-card soft-purple">
+<div class="xw-label">03 / Yêu cầu truy vấn</div>
+<h3>Hiển thị gia phả</h3>
+<p>Người trung tâm, số đời và hướng cần xem.</p>
+<h3>Tìm tổ tiên chung</h3>
+<p>Hai ID khác nhau, phạm vi ba đời cố định.</p>
+</div>
+<div class="fg-takeaway">Chỉ dữ liệu đã được kiểm tra hợp lệ mới chuyển sang xử lý đồ thị.</div>
+<p class="fg-caption">UNKNOWN là chưa xác định; không suy đoán giới tính.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Tách dữ liệu đầu vào thành ba khối. Mỗi người có ID, tên và giới tính; thuật toán định danh bằng ID, không dùng tên để nối quan hệ. Một cạnh chỉ dùng hai ID đã tồn tại. Mỗi lần chạy có một truy vấn thuộc một trong hai loại được hỗ trợ. Tầng input chịu trách nhiệm kiểm tra và chuẩn hóa trước khi các module thuật toán nhận graph. Không dùng slide này để giảng lại parser hoặc toàn bộ bảng mã lỗi. Nhấn mạnh rằng tên thiếu hay dữ liệu thiếu phụ huynh không đồng nghĩa input sai; thuật toán chỉ được sử dụng những quan hệ thực sự có.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>03 / 13</span>
+</div>
+</section>

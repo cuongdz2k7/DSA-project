@@ -1,0 +1,35 @@
+<section class="slide fg-slide  " id="fg-adjacency" data-title="Muốn tìm con của p? Đọc children[p].">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar">
+<div class="xw-tag">
+<span class="dot">
+</span>10 · Danh sách kề</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md">Muốn tìm con của p? <span class="xw-grad">Đọc children[p].</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="adjacency">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-index-title">children[p] — các c có cạnh p → c</div>
+<div class="fg-adj-list" id="children-list">
+</div>
+<p class="fg-caption">Chọn một hàng để đối chiếu cạnh đi ra trên graph.</p>
+<div id="children-detail" class="fg-takeaway" aria-live="polite">
+</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Chuyển tập cạnh thành danh sách kề để không quét lại mọi cạnh mỗi khi hỏi các con của một người. Với mỗi ID, lưu một danh sách các childId xuất hiện ở đầu ra cạnh. P01 có P03, P04; P06 có P08; P08 có danh sách rỗng. Hàng rỗng vẫn tồn tại vì người đó vẫn là một đỉnh, dù không có cạnh đi ra. Trong minh họa này, thứ tự các ID trong mỗi hàng giữ theo thứ tự bản ghi cạnh đầu vào. Bấm các hàng để thấy dữ liệu và mũi tên khớp nhau. Chi phí bộ nhớ sẽ được đếm sau khi bổ sung chỉ mục ngược.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>10 / 13</span>
+</div>
+</section>

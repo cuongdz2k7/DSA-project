@@ -1,0 +1,14 @@
+flowchart TB
+ H["Ông Hùng"] --> L["Bà Lan"]
+ H --> N["Ông Nam"]
+ L --> M["Minh"]
+ N --> A["An"]
+class H,N base;
+class L female;
+class M,A focus;
+
+classDef base fill:#eff6ff,stroke:#6889a8,color:#18334e,stroke-width:1.6px;
+classDef focus fill:#e0f3eb,stroke:#258566,color:#12513f,stroke-width:2.5px;
+classDef female fill:#f3effc,stroke:#9281b6,color:#49356d,stroke-width:1.6px;
+classDef active fill:#ddf5e6,stroke:#388a62,color:#164c32,stroke-width:2px;
+linkStyle default stroke:#577994,stroke-width:1.8px;

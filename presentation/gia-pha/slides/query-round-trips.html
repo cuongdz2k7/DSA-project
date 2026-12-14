@@ -1,0 +1,21 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-round-trips" data-db-lesson data-title="Giảm số lượt gọi qua mạng">
+  <h2 class="xw-title-md">Giảm số lượt gọi <span class="xw-grad">qua mạng</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Một lần gửi truy vấn, mở rộng nhiều lớp ngay trong database.</p>
+    <div class="fg-db-explain fg-db-network">
+      <article class="fg-db-panel" data-db-step="1">
+        <h3>BFS tại ứng dụng · 2 lượt với k = 2</h3>
+        <div class="fg-db-lane"><b data-db-app>Ứng dụng</b><div><span>Tra A →</span><span>← B, C</span><span>Tra B, C →</span><span>← D, E, F</span></div><b data-db-server>Database</b></div>
+      </article>
+      <article class="fg-db-panel" data-db-step="2">
+        <h3>Recursive CTE · 1 lượt với k = 2</h3>
+        <div class="fg-db-lane"><b data-db-app>Ứng dụng</b><div><span>Gửi A và k →</span><span>← Đồ thị con</span></div><b data-db-server>Database <small>A → {B, C} → {D, E, F}</small></b></div>
+      </article>
+    </div>
+    <div class="fg-outlook-note">
+      <strong>Ít lượt trao đổi hơn, phần truy xuất vẫn chạy trong database</strong>
+      <p>Nối bảng và loại trùng dùng CPU, các lớp đang duyệt cần bộ nhớ, dữ liệu trung gian lớn có thể phát sinh I/O. Đo thời gian thực tế và kế hoạch thực thi trên dữ liệu dự án.</p>
+    </div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>48 / 50</span></div>
+</section>

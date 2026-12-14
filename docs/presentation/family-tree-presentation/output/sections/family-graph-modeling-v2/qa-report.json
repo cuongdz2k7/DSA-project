@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "status": "PASS_WITH_DOCUMENTED_LIMITATIONS",
+  "scope": "Family Graph Modeling v2 only; G6 Delivery Review",
+  "pptx": "presentation.pptx",
+  "pptxSha256": "0e58a3d53f7462720af0a8bab7f7f2049d43ada30bf5fd5ff349fe103d3b4199",
+  "slides": 15,
+  "roles": {
+    "CONTENT": 6,
+    "HYBRID": 8,
+    "VISUALIZATION": 1
+  },
+  "counts": {
+    "slides": 15,
+    "nativeTables": 6,
+    "nativeNodes": 42,
+    "nativeGraphConnectors": 36
+  },
+  "preflight": "PASS",
+  "dryRun": "PASS",
+  "contentCoverage": "PASS",
+  "visualQuality": "PASS (agent review, not user approval)",
+  "nativeObjects": "PASS at OOXML structure level",
+  "packageChecks": 3439,
+  "fontTextFitChecks": 271,
+  "finalizerFindings": 0,
+  "finalizerWarnings": 0,
+  "agentSlides": {
+    "ok": true,
+    "checks": {
+      "validate": {
+        "ok": true,
+        "issue_count": 0
+      },
+      "lint": {
+        "ok": true,
+        "issue_count": 10
+      },
+      "assets": {
+        "ok": true,
+        "issue_count": 0
+      }
+    },
+    "summary": {
+      "slide_count": 15,
+      "shape_count": 295,
+      "text_shape_count": 208,
+      "chart_count": 0,
+      "table_count": 6,
+      "image_count": 0,
+      "unresolved_token_count": 0
+    }
+  },
+  "lintWarnings": 10,
+  "limitations": [
+    "Microsoft PowerPoint unavailable; no edit/save/reopen or PowerPoint render verified.",
+    "ArtifactTool emits inherited embedded-font name/weight metadata warnings; final owned text uses requested Prata/Roboto.",
+    "Synthetic examples independently checked against edges and contract, not executed Java query outputs.",
+    "RelationshipChecker.java:37 returns early when genders match; this implementation condition remains outside the approved modeling/contract teaching scope. Source unchanged; no runtime equivalence asserted."
+  ],
+  "protectedBaselineFiles": 1868,
+  "gate": "G6 Delivery Review; stop after this section"
+}

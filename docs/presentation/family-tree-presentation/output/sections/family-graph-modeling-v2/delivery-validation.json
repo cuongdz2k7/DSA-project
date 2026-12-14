@@ -1,0 +1,160 @@
+{
+  "ok": true,
+  "checks": 30,
+  "failures": [],
+  "details": [
+    {
+      "check": "C01-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C02-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C03-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C04-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C05-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C06-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C07-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C08-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C09-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C10-verbatim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AGENTS.md-C10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AGENTS.md-workflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WORKFLOW.md-C10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WORKFLOW.md-workflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "content/CONTENT_PLAN.md-C10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "content/CONTENT_PLAN.md-workflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AGENTS.md-G6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "README.md-G6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "content/CONTENT_PLAN.md-G6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "content/SLIDE_SPECS.md-G6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output/README.md-G6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local-links",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "all-protected-files",
+      "passed": true,
+      "detail": {
+        "count": 1868,
+        "changed": []
+      }
+    },
+    {
+      "check": "final-file-matches-finalizer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "render-count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no-whole-deck",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pre-coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "post-coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "specs-canonical",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "roles",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

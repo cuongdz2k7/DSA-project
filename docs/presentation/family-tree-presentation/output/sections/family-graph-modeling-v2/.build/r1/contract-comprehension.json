@@ -1,0 +1,171 @@
+{
+  "archetypes": {
+    "table": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "two_column": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "content_bullets": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "process_flow": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ],
+    "executive_summary": [
+      {
+        "name": "TITLE_AND_BODY",
+        "index": 2,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      },
+      {
+        "name": "TITLE_AND_BODY_1",
+        "index": 29,
+        "split": false,
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ]
+      }
+    ]
+  },
+  "chosenLayout": "TITLE_ONLY index4, allowed manual/table content layout; reuse native title and full manual region, not tiny body placeholder union",
+  "primaryColor": "000000",
+  "canvasInches": [
+    10,
+    5.625
+  ],
+  "layoutVariation": "Stable source layout across sequential states; different table/graph/full-width compositions by cognitive task. No decorative alternate panels introduced."
+}

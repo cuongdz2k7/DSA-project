@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fg-motivation",
+    "sha256": "cd26500a310fdebc66ff54f897a4418ec62af7290e4f8bb43ed90469be200cc2"
+  },
+  {
+    "id": "fg-multihop",
+    "sha256": "34892779ad19a05186c68f8f5450711eaa6ce8f2036b4023401913c21ef01422"
+  },
+  {
+    "id": "fg-input",
+    "sha256": "f3db3159da3d052bd2c84b596327f1bb055958257df26d5ab373d36912bf3c55"
+  },
+  {
+    "id": "fg-family-query",
+    "sha256": "e06d251cd7b618f821ab047c26639f1ce5d1afb4ea1ee0711e5f1b9f175aa8da"
+  },
+  {
+    "id": "fg-common-query",
+    "sha256": "ce52cc5e539a8289986ca0e30a6adf1b289a1740d5369ab9932df09d722313d0"
+  },
+  {
+    "id": "chapter-graph-model",
+    "sha256": "b6b38f72f72dc859995550074c8ba9369110946ce61733dd820d9a4adfa9f602"
+  },
+  {
+    "id": "fg-model",
+    "sha256": "434d898854ed1c375b8c16570b5a3566f8830f63f3f588533deea8f4b8bb1f6f"
+  },
+  {
+    "id": "fg-direction",
+    "sha256": "ea5f83c24c3e78ad25cbf1ff6ef83ad2681514d61da965e6361b7d0c7775b7e1"
+  },
+  {
+    "id": "fg-dag",
+    "sha256": "0fffc56c11e740e6d092f4ad4ed3452bf385babcc88c8c95ae067bd546c38176"
+  },
+  {
+    "id": "fg-not-tree",
+    "sha256": "9c93d8bcaa9ac6714484db2655e47c5e2d6b7a8f6d4091f3346591c8c1129ae9"
+  },
+  {
+    "id": "fg-adjacency",
+    "sha256": "c29b380d9524bd7367cf1d29dbdc09c3aa24145f98bbfffd028ad5991703f690"
+  },
+  {
+    "id": "fg-reverse-adjacency",
+    "sha256": "db1b31129d7f38658765e834236abcf3b959e1f526ad3f70075e39f2600f8abf"
+  },
+  {
+    "id": "fg-memory",
+    "sha256": "c3efcf261b2e1d7072df5b35ffb24b79c6679af0b6cd292ed4584c28e5dbcd57"
+  },
+  {
+    "id": "fg-ready",
+    "sha256": "934a2194e29a5ad4ddb0bdd1305b8f010fd40768d4aac80876d9b6af9dd75db6"
+  },
+  {
+    "id": "chapter-input-validation",
+    "sha256": "e06ea301313dbdd2799d927deb52d55d96ff17e437409bd66bdae8be779c8b36"
+  },
+  {
+    "id": "input-pipeline-overview",
+    "sha256": "15ab2a9e8f12b9258d4a968b634971df324aa74a6cf46eca0b2188d91d378858"
+  },
+  {
+    "id": "input-parse-structure",
+    "sha256": "295afe025c9c620d6d667d93de45db36c763ee39e686cf227f2f849c6e2ef0a5"
+  },
+  {
+    "id": "input-parent-gender-validation",
+    "sha256": "6e95cefa1c050bd6aa7c5e6566c9a84b1e9ef25133416b64518b0d4d0fec0ea2"
+  },
+  {
+    "id": "input-normalize-model",
+    "sha256": "2895e25b702c363d879b43db8de9e8b46e16b2e536fa4f42d93be4634abd8b98"
+  },
+  {
+    "id": "chapter-cycle-detection",
+    "sha256": "d8c4f3d81614655465de67884f94965b1ce19e59b96006d161d3125965c99890"
+  },
+  {
+    "id": "dfs-three-states",
+    "sha256": "db39fb1f98a7aef3800aa865965095189dea4486a066e0eb31f6e19074a51d90"
+  },
+  {
+    "id": "dfs-trace-cycle",
+    "sha256": "6e1890a83f741806d78d8ecf75b982775717a1d37f52a4af3cd9257b1b5d3348"
+  }
+]

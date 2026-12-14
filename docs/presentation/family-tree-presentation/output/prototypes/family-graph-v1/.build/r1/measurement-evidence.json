@@ -1,0 +1,1734 @@
+{
+  "method": "actual font measurements using skia-canvas; not PowerPoint",
+  "fonts": [
+    "Prata",
+    "Roboto",
+    "Roboto Medium"
+  ],
+  "nodes": [
+    {
+      "slide": 6,
+      "id": "A",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "14",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 206.39999999999998
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.539999961853027,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 6,
+      "id": "B",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "15",
+      "center": {
+        "x": 702.72,
+        "y": 206.39999999999998
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 11.90999984741211,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 6,
+      "id": "C",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "16",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 320.64
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.210000038146973,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 1.263021469116211
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 6,
+      "id": "D",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "17",
+      "center": {
+        "x": 702.72,
+        "y": 320.64
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 12.130000114440918,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 6,
+      "id": "E",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "18",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.5,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 6,
+      "id": "F",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "19",
+      "center": {
+        "x": 821.76,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.239999771118164,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 7,
+      "id": "A",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "13",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 206.39999999999998
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.539999961853027,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 7,
+      "id": "B",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "14",
+      "center": {
+        "x": 702.72,
+        "y": 206.39999999999998
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 11.90999984741211,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 7,
+      "id": "C",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "15",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 320.64
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.210000038146973,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 1.263021469116211
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "active"
+    },
+    {
+      "slide": 7,
+      "id": "D",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "16",
+      "center": {
+        "x": 702.72,
+        "y": 320.64
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 12.130000114440918,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 7,
+      "id": "E",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "17",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.5,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "active"
+    },
+    {
+      "slide": 7,
+      "id": "F",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "18",
+      "center": {
+        "x": 821.76,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.239999771118164,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "A",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "13",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 206.39999999999998
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.539999961853027,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "B",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "14",
+      "center": {
+        "x": 702.72,
+        "y": 206.39999999999998
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 11.90999984741211,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "C",
+      "gender": "MALE",
+      "displayGender": "MALE",
+      "shapeId": "15",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 320.64
+      },
+      "diameter": 83.52763785127048,
+      "idMeasure": {
+        "width": 12.210000038146973,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 1.263021469116211
+      },
+      "genderMeasure": {
+        "width": 42.2599983215332,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 42.2599983215332,
+      "blockH": 38.13333333333334,
+      "paddedW": 58.2599983215332,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "D",
+      "gender": "FEMALE",
+      "displayGender": "FEMALE",
+      "shapeId": "16",
+      "center": {
+        "x": 702.72,
+        "y": 320.64
+      },
+      "diameter": 97.47116076121956,
+      "idMeasure": {
+        "width": 12.130000114440918,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 60.20000076293945,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "blockW": 60.20000076293945,
+      "blockH": 38.13333333333334,
+      "paddedW": 76.20000076293945,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "E",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "17",
+      "center": {
+        "x": 481.91999999999996,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.5,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    },
+    {
+      "slide": 8,
+      "id": "F",
+      "gender": "UNKNOWN",
+      "displayGender": "UNK",
+      "shapeId": "18",
+      "center": {
+        "x": 821.76,
+        "y": 434.88
+      },
+      "diameter": 76.23660201365718,
+      "idMeasure": {
+        "width": 10.239999771118164,
+        "height": 18.666666666666668,
+        "ascent": 13.736978530883789,
+        "descent": 0.26302146911621094
+      },
+      "genderMeasure": {
+        "width": 31.829999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "blockW": 31.829999923706055,
+      "blockH": 38.13333333333334,
+      "paddedW": 47.829999923706055,
+      "paddedH": 54.13333333333334,
+      "state": "neutral"
+    }
+  ],
+  "frames": [
+    {
+      "slide": 1,
+      "step": "N1",
+      "state": "records",
+      "title": "Bản ghi lưu từng quan hệ",
+      "subtitle": "Mỗi dòng cho biết điều gì về một người hoặc một quan hệ?",
+      "goal": "Nhìn rõ records đang chứa người và quan hệ trực tiếp.",
+      "speech": "Đây là dữ liệu giả định. Hai bảng lưu người và từng quan hệ cha/mẹ–con trực tiếp; ID dùng để nối đúng người. Gender là thuộc tính, không mã hóa bằng màu. UNK chỉ là cách hiển thị UNKNOWN.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": []
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": []
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "step": "N1",
+      "state": "direct-record",
+      "title": "ID nối người với quan hệ",
+      "subtitle": "Đối chiếu hàng C–E với hai người có ID tương ứng.",
+      "goal": "Hiểu một quan hệ trực tiếp và vai trò của ID.",
+      "speech": "Hàng được chọn khẳng định C là cha/mẹ của E. C và E xuất hiện ở bảng người bằng cùng ID. Nó chưa mô tả toàn bộ tổ tiên của E.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": [
+            3,
+            5
+          ]
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "step": "N2",
+      "state": "parent-E",
+      "title": "Tìm tổ tiên bắt đầu từ E",
+      "subtitle": "Tình huống giả định: muốn xem tổ tiên của E đến ông/bà.",
+      "goal": "Nhận ra câu hỏi nhiều thế hệ cần nối tiếp việc tra cứu.",
+      "speech": "Có thể truy xuất trực tiếp trên records. Bắt đầu với E: hàng C–E cho biết cha/mẹ C. Muốn tiếp tục tới ông/bà phải tìm các hàng có C ở cột Con. Đây là suy luận minh họa, không là trace của Java.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": [
+            5
+          ]
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "step": "N2",
+      "state": "parents-C",
+      "title": "Đi qua C để tìm thế hệ trước",
+      "subtitle": "Giữ kết quả vừa tìm được, rồi tra các quan hệ có Con = C.",
+      "goal": "Thấy sự phụ thuộc giữa hai lượt tra cứu và vai trò người trung gian.",
+      "speech": "Sau khi tìm được C, hai hàng A–C và B–C cung cấp thế hệ tiếp theo. Không tạo quan hệ trực tiếp A–E hoặc B–E mới. Chúng là quan hệ gián tiếp suy ra qua C.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "step": "N2",
+      "state": "joined-records",
+      "title": "Câu trả lời cần nối các bản ghi",
+      "subtitle": "Phạm vi đang xét: E, cha/mẹ và ông/bà của E.",
+      "goal": "Thiết lập nhu cầu mô hình hóa trước khi đưa vào định nghĩa graph.",
+      "speech": "Ba hàng C–E, A–C và B–C cùng làm căn cứ. D có liên hệ gia đình nhưng không là tổ tiên của E trong ví dụ này; F chưa có quan hệ được ghi. Records đã chứa dữ liệu đủ cho suy luận này. Nhu cầu là biểu diễn và tổ chức việc nối quan hệ nhất quán, không khẳng định records không thể truy xuất.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "step": "N3",
+      "state": "vertices",
+      "title": "Mỗi người trở thành một đỉnh",
+      "subtitle": "Đang ánh xạ: 6 người → 6 đỉnh; chưa ánh xạ các cạnh.",
+      "goal": "Ánh xạ đủ mỗi người vào một đỉnh và giữ thuộc tính gender.",
+      "speech": "Một circle ứng với một Person ID, bên dưới là gender; UNKNOWN giữ nguyên trong dữ liệu và được viết UNK khi hiển thị. F vẫn có một đỉnh dù không có cạnh. Những vị trí này chỉ là bố cục minh họa, không phải chính sách thế hệ của thuật toán.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "14",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 206.39999999999998
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "15",
+          "center": {
+            "x": 702.72,
+            "y": 206.39999999999998
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "16",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 320.64
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "17",
+          "center": {
+            "x": 702.72,
+            "y": 320.64
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "18",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "19",
+          "center": {
+            "x": 821.76,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": []
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "step": "N3",
+      "state": "one-edge",
+      "title": "Quan hệ trực tiếp tạo cạnh",
+      "subtitle": "Đang ánh xạ: 1/5 quan hệ — C là cha/mẹ của E.",
+      "goal": "Hiểu ý nghĩa hướng cạnh từ một quan hệ cụ thể.",
+      "speech": "Hàng C–E được biểu diễn bằng cạnh C→E. Arrowhead chỉ vào con E, không đảo chiều vì ta từng đọc records theo chiều đi lên tổ tiên. Các cạnh khác chưa được ánh xạ trong frame này, không phải bị loại khỏi dữ liệu.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "13",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 206.39999999999998
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "14",
+          "center": {
+            "x": 702.72,
+            "y": 206.39999999999998
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "15",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 320.64
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "16",
+          "center": {
+            "x": 702.72,
+            "y": 320.64
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "17",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "18",
+          "center": {
+            "x": 821.76,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "19",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            1.35,
+            0.95
+          ],
+          "activeRows": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "step": "N3",
+      "state": "complete",
+      "title": "Đồ thị giữ nguyên các quan hệ",
+      "subtitle": "Ánh xạ hoàn tất: 6 đỉnh, 5 cạnh; chiều cạnh cha/mẹ → con.",
+      "goal": "Chốt đồ thị có hướng là cách diễn đạt cấu trúc quan hệ vừa truy xuất.",
+      "speech": "Mô hình G=(V,E): mỗi người là một đỉnh có ID tương ứng, mỗi quan hệ cha/mẹ–con là một cạnh có hướng. Hai bảng records vẫn có thể là dữ liệu lưu trữ; mô hình đồ thị không tự khẳng định một cách lưu luôn tối ưu. Dừng tại đây, chưa trình bày query, DAG hoặc adjacency list.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "13",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 206.39999999999998
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "14",
+          "center": {
+            "x": 702.72,
+            "y": 206.39999999999998
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "15",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 320.64
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "16",
+          "center": {
+            "x": 702.72,
+            "y": 320.64
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "17",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "18",
+          "center": {
+            "x": 821.76,
+            "y": 434.88
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "19",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "20",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "21",
+          "route": "elbow top-to-right"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "22",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "23",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            1.35,
+            0.95
+          ],
+          "activeRows": []
+        }
+      ]
+    }
+  ]
+}

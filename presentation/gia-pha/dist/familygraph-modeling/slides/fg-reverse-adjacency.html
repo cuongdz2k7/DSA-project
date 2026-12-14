@@ -1,0 +1,35 @@
+<section class="slide fg-slide  " id="fg-reverse-adjacency" data-title="Muốn tìm phụ huynh của c? Đọc parents[c].">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>11 · Danh sách kề ngược</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Muốn tìm phụ huynh của c? <span class="xw-grad">Đọc parents[c].</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="reverse">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-index-title">parents[c] — các p có cạnh p → c</div>
+<div class="fg-adj-list" id="parents-list">
+</div>
+<p class="fg-caption">Chọn một hàng để đối chiếu cạnh đi vào trên graph.</p>
+<div id="parents-detail" class="fg-takeaway" aria-live="polite">
+</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Tạo danh sách kề ngược bằng cách đọc cùng mỗi cạnh p, c và đưa p vào parents của c. Ví dụ parents của P06 là P03, P05. Đây là chỉ mục truy cập đi ngược, còn định nghĩa cạnh vẫn là phụ huynh đến con. Không đảo mũi tên trong hình. Hai chỉ mục phục vụ hai kiểu truy vấn: children cho hướng hậu duệ, parents cho hướng tổ tiên. Khi lưu cả hai, mỗi cạnh tạo một tham chiếu trong children và một trong parents; ta chưa nhân đôi số quan hệ gốc về mặt ngữ nghĩa. Đây là điểm dẫn sang cách đếm không gian.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>11 / 13</span>
+</div>
+</section>

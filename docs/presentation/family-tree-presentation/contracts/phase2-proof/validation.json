@@ -1,0 +1,1429 @@
+{
+  "ok": true,
+  "scope": "Phase2 proof only; no full deck, no Phase3. Structural checks plus actual-font text measurements; separate visual review/application limits.",
+  "date": "2026-10-22",
+  "pptx": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\contracts\\phase2-proof\\output\\design-system-proof-v4.pptx",
+  "pptx_sha256": "4b771b9d888f41042fa21b19e60d22918b950a66017de9a402ba773c55285255",
+  "checks_count": 234,
+  "failures": [],
+  "checks": [
+    {
+      "rule": "D-schema",
+      "passed": true,
+      "detail": "No custom fields in Agent Slides profile; CLI preflight separately loads actual Pydantic schema."
+    },
+    {
+      "rule": "D-palette",
+      "passed": true,
+      "detail": "Exactly 15 allowed colors, no extra token."
+    },
+    {
+      "rule": "E-P01",
+      "passed": true,
+      "detail": {
+        "unexpected_contract_changes": [],
+        "protected_source_content_deck_output_changes": [],
+        "template_sha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9"
+      }
+    },
+    {
+      "rule": "D-G01",
+      "passed": true,
+      "detail": "Four proof slides, exact source dimensions."
+    },
+    {
+      "rule": "E-package",
+      "passed": true,
+      "detail": "All ZIP CRCs pass."
+    },
+    {
+      "rule": "E-N02",
+      "passed": true,
+      "detail": "Slide1: no slide-owned raster images; inherited source decorations remain separate."
+    },
+    {
+      "rule": "D-T05",
+      "passed": true,
+      "detail": "Slide1: no shrink-to-fit."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_title: Prata30."
+    },
+    {
+      "rule": "D-G01-title",
+      "passed": true,
+      "detail": "1:s01_title: source title geometry preserved; vertical inset adapted separately."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_direction: Roboto12."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G01_state_visited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G01_state_visited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G01_state_visited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G01_state_visited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G01",
+        "actual_diameter_px": 49.62320209973753,
+        "padded_text_diagonal_px": 47.623239414078604,
+        "clearance_px": 1.9999626856589288
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G01: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G02_state_neutral is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G02_state_neutral exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G02_state_neutral flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G02_state_neutral: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G02",
+        "actual_diameter_px": 59.33984251968504,
+        "padded_text_diagonal_px": 57.339832514054905,
+        "clearance_px": 2.0000100056301378
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G02: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G03_state_active is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G03_state_active exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G03_state_active flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G03_state_active: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G03",
+        "actual_diameter_px": 52.5407874015748,
+        "padded_text_diagonal_px": 50.54081979609771,
+        "clearance_px": 1.9999676054770958
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G03: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G04_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G04_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G04_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G04_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G04",
+        "actual_diameter_px": 64.03107611548556,
+        "padded_text_diagonal_px": 62.03111747447273,
+        "clearance_px": 1.9999586410128316
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G04: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G05_state_result is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G05_state_result exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G05_state_result flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G05_state_result: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G05",
+        "actual_diameter_px": 52.5485564304462,
+        "padded_text_diagonal_px": 50.548559171568826,
+        "clearance_px": 1.9999972588773716
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G05: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "1:graph_family_node_G06_state_error is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "1:graph_family_node_G06_state_error exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "1:graph_family_node_G06_state_error flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "1:graph_family_node_G06_state_error: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 1,
+        "node": "G06",
+        "actual_diameter_px": 57.12,
+        "padded_text_diagonal_px": 55.119999316676434,
+        "clearance_px": 2.000000683323563
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "1:G06: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_key_head: Prata20."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_key_1: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_key_2: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_error_1: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_error_2: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_legend_active: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_legend_active: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_legend_error: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_legend_error: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_legend_unvisited: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_legend_unvisited: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_legend_visited: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_legend_visited: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_legend_result: Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "1:s01_body_legend_result: Roboto12."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "1:graph_family_edge_G04_to_G06 endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "1:graph_family_edge_G04_to_G06 boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "1:graph_family_edge_G04_to_G06: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G06 endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G06 boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G06: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G05 endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G05 boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "1:graph_family_edge_G03_to_G05: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "1:graph_family_edge_G02_to_G03 endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "1:graph_family_edge_G02_to_G03 boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "1:graph_family_edge_G02_to_G03: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "1:graph_family_edge_G01_to_G03 endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "1:graph_family_edge_G01_to_G03 boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "1:graph_family_edge_G01_to_G03: arrow at target end."
+    },
+    {
+      "rule": "V-G06",
+      "passed": true,
+      "detail": "Slide1: exact edge set preserved."
+    },
+    {
+      "rule": "E-N02",
+      "passed": true,
+      "detail": "Slide2: no slide-owned raster images; inherited source decorations remain separate."
+    },
+    {
+      "rule": "D-T05",
+      "passed": true,
+      "detail": "Slide2: no shrink-to-fit."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "2:s02_title: Prata30."
+    },
+    {
+      "rule": "D-G01-title",
+      "passed": true,
+      "detail": "2:s02_title: source title geometry preserved; vertical inset adapted separately."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "2:s2_body_current: Roboto12."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "2:graph_trace_node_A_state_active is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "2:graph_trace_node_A_state_active exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "2:graph_trace_node_A_state_active flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "2:graph_trace_node_A_state_active: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 2,
+        "node": "A",
+        "actual_diameter_px": 43.50992125984252,
+        "padded_text_diagonal_px": 41.50992143826183,
+        "clearance_px": 1.999999821580694
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "2:A: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "2:graph_trace_node_B_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "2:graph_trace_node_B_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "2:graph_trace_node_B_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "2:graph_trace_node_B_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 2,
+        "node": "B",
+        "actual_diameter_px": 43.21217847769029,
+        "padded_text_diagonal_px": 41.212145222852406,
+        "clearance_px": 2.0000332548378807
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "2:B: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "2:graph_trace_node_C_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "2:graph_trace_node_C_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "2:graph_trace_node_C_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "2:graph_trace_node_C_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 2,
+        "node": "C",
+        "actual_diameter_px": 43.490813648293965,
+        "padded_text_diagonal_px": 41.49081936935335,
+        "clearance_px": 1.999994278940612
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "2:C: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "2:graph_trace_node_D_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "2:graph_trace_node_D_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "2:graph_trace_node_D_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "2:graph_trace_node_D_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 2,
+        "node": "D",
+        "actual_diameter_px": 43.54813648293963,
+        "padded_text_diagonal_px": 41.548164821084455,
+        "clearance_px": 1.9999716618551773
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "2:D: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-T03",
+      "passed": true,
+      "detail": "Slide2 native table values equal fixture; no rows lost."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide2: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "2:s2_body_code1: Consolas14."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "2:s2_body_code2: Consolas14."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "2:s2_body_code3: Consolas14."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "2:s2_body_caption: Roboto12."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "2:graph_trace_edge_C_to_D endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "2:graph_trace_edge_C_to_D boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "2:graph_trace_edge_C_to_D: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "2:graph_trace_edge_B_to_D endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "2:graph_trace_edge_B_to_D boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "2:graph_trace_edge_B_to_D: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_C endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_C boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_C: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_B endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_B boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "2:graph_trace_edge_A_to_B: arrow at target end."
+    },
+    {
+      "rule": "V-G06",
+      "passed": true,
+      "detail": "Slide2: exact edge set preserved."
+    },
+    {
+      "rule": "V-A02",
+      "passed": true,
+      "detail": "Trace1: state mapping matches snapshot."
+    },
+    {
+      "rule": "E-N02",
+      "passed": true,
+      "detail": "Slide3: no slide-owned raster images; inherited source decorations remain separate."
+    },
+    {
+      "rule": "D-T05",
+      "passed": true,
+      "detail": "Slide3: no shrink-to-fit."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "3:s03_title: Prata30."
+    },
+    {
+      "rule": "D-G01-title",
+      "passed": true,
+      "detail": "3:s03_title: source title geometry preserved; vertical inset adapted separately."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "3:s3_body_current: Roboto12."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "3:graph_trace_node_A_state_visited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "3:graph_trace_node_A_state_visited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "3:graph_trace_node_A_state_visited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "3:graph_trace_node_A_state_visited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 3,
+        "node": "A",
+        "actual_diameter_px": 43.50992125984252,
+        "padded_text_diagonal_px": 41.50992143826183,
+        "clearance_px": 1.999999821580694
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "3:A: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "3:graph_trace_node_B_state_active is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "3:graph_trace_node_B_state_active exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "3:graph_trace_node_B_state_active flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "3:graph_trace_node_B_state_active: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 3,
+        "node": "B",
+        "actual_diameter_px": 43.21217847769029,
+        "padded_text_diagonal_px": 41.212145222852406,
+        "clearance_px": 2.0000332548378807
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "3:B: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "3:graph_trace_node_C_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "3:graph_trace_node_C_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "3:graph_trace_node_C_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "3:graph_trace_node_C_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 3,
+        "node": "C",
+        "actual_diameter_px": 43.490813648293965,
+        "padded_text_diagonal_px": 41.49081936935335,
+        "clearance_px": 1.999994278940612
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "3:C: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-G01",
+      "passed": true,
+      "detail": "3:graph_trace_node_D_state_unvisited is a true circle."
+    },
+    {
+      "rule": "D-C-semantic",
+      "passed": true,
+      "detail": "3:graph_trace_node_D_state_unvisited exact fill/stroke pair."
+    },
+    {
+      "rule": "V-G02",
+      "passed": true,
+      "detail": "3:graph_trace_node_D_state_unvisited flat fill/no effects."
+    },
+    {
+      "rule": "D-T03",
+      "passed": true,
+      "detail": "3:graph_trace_node_D_state_unvisited: Roboto12, no14pt exception."
+    },
+    {
+      "rule": "V-G03",
+      "passed": true,
+      "detail": {
+        "slide": 3,
+        "node": "D",
+        "actual_diameter_px": 43.54813648293963,
+        "padded_text_diagonal_px": 41.548164821084455,
+        "clearance_px": 1.9999716618551773
+      }
+    },
+    {
+      "rule": "V-G04",
+      "passed": true,
+      "detail": "3:D: label/short-ID mapping preserved."
+    },
+    {
+      "rule": "V-T03",
+      "passed": true,
+      "detail": "Slide3 native table values equal fixture; no rows lost."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide3: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "3:s3_body_code1: Consolas14."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "3:s3_body_code2: Consolas14."
+    },
+    {
+      "rule": "D-T04",
+      "passed": true,
+      "detail": "3:s3_body_code3: Consolas14."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "3:s3_body_caption: Roboto12."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "3:graph_trace_edge_C_to_D endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "3:graph_trace_edge_C_to_D boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "3:graph_trace_edge_C_to_D: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "3:graph_trace_edge_B_to_D endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "3:graph_trace_edge_B_to_D boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "3:graph_trace_edge_B_to_D: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_C endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_C boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_C: arrow at target end."
+    },
+    {
+      "rule": "E-N04",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_B endpoint IDs refer to exact intended circles."
+    },
+    {
+      "rule": "V-G05",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_B boundary connection sites correct."
+    },
+    {
+      "rule": "V-G05-arrow",
+      "passed": true,
+      "detail": "3:graph_trace_edge_A_to_B: arrow at target end."
+    },
+    {
+      "rule": "V-G06",
+      "passed": true,
+      "detail": "Slide3: exact edge set preserved."
+    },
+    {
+      "rule": "V-A02",
+      "passed": true,
+      "detail": "Trace2: state mapping matches snapshot."
+    },
+    {
+      "rule": "E-N02",
+      "passed": true,
+      "detail": "Slide4: no slide-owned raster images; inherited source decorations remain separate."
+    },
+    {
+      "rule": "D-T05",
+      "passed": true,
+      "detail": "Slide4: no shrink-to-fit."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "4:s04_title: Prata30."
+    },
+    {
+      "rule": "D-G01-title",
+      "passed": true,
+      "detail": "4:s04_title: source title geometry preserved; vertical inset adapted separately."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "4:s04_body_unit: Roboto12."
+    },
+    {
+      "rule": "V-T03",
+      "passed": true,
+      "detail": "Slide4 native table values equal fixture; no rows lost."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-table",
+      "passed": true,
+      "detail": "Slide4: native table cell Roboto12."
+    },
+    {
+      "rule": "D-T-role",
+      "passed": true,
+      "detail": "4:s04_body_caption: Roboto12."
+    },
+    {
+      "rule": "V-G06",
+      "passed": true,
+      "detail": "Slide4: exact edge set preserved."
+    },
+    {
+      "rule": "V-C-native",
+      "passed": true,
+      "detail": {
+        "charts": 1,
+        "tables": 3
+      }
+    },
+    {
+      "rule": "V-C03",
+      "passed": true,
+      "detail": {
+        "chart_categories": [
+          "A",
+          "B",
+          "C"
+        ],
+        "chart_values": [
+          8.0,
+          5.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "rule": "V-C02",
+      "passed": true,
+      "detail": "Native chart has no3D, gradient or shadow."
+    },
+    {
+      "rule": "V-C01",
+      "passed": true,
+      "detail": "Chart uses base palette only; semantic states not used as decorative emphasis."
+    },
+    {
+      "rule": "V-C-workbook",
+      "passed": true,
+      "detail": "Native chart references embedded literal-data workbook (finalizer verifies cache/workbook)."
+    },
+    {
+      "rule": "V-A03",
+      "passed": true,
+      "detail": "Trace node coordinates/sizes exactly stable in exported EMU across frames."
+    },
+    {
+      "rule": "D-G03",
+      "passed": true,
+      "detail": {
+        "measured_diameters_px": [
+          43.212,
+          43.491,
+          43.51,
+          43.548,
+          49.623,
+          52.541,
+          52.549,
+          57.12,
+          59.34,
+          64.031
+        ],
+        "fixed_size_used": false
+      }
+    },
+    {
+      "rule": "V-error-fixture",
+      "passed": true,
+      "detail": "Error semantic is tied to explicit invalid-date fixture; no graph edge removed."
+    },
+    {
+      "rule": "V-error-fixture",
+      "passed": true,
+      "detail": "Fixture date is independently invalid."
+    },
+    {
+      "rule": "V-A04",
+      "passed": true,
+      "detail": "BFS synthetic snapshot1 matches independent runner."
+    },
+    {
+      "rule": "V-A04",
+      "passed": true,
+      "detail": "BFS synthetic snapshot2 matches independent runner."
+    },
+    {
+      "rule": "V-Q-overflow",
+      "passed": true,
+      "detail": {
+        "checked_exported_text_and_cells": 79,
+        "method": "Measured text from exported/reimported PPTX layout with registered fonts; not PowerPoint application text metrics."
+      }
+    },
+    {
+      "rule": "D-C-textcontrast",
+      "passed": true,
+      "detail": {
+        "active": {
+          "black_text_on_fill": 13.98,
+          "stroke_on_fill": 2.61,
+          "stroke_on_white": 3.93
+        },
+        "error": {
+          "black_text_on_fill": 13.23,
+          "stroke_on_fill": 2.19,
+          "stroke_on_white": 3.48
+        },
+        "unvisited": {
+          "black_text_on_fill": 14.87,
+          "stroke_on_fill": 1.83,
+          "stroke_on_white": 2.59
+        },
+        "visited": {
+          "black_text_on_fill": 15.48,
+          "stroke_on_fill": 2.25,
+          "stroke_on_white": 3.06
+        },
+        "result": {
+          "black_text_on_fill": 14.78,
+          "stroke_on_fill": 2.08,
+          "stroke_on_white": 2.95
+        }
+      }
+    },
+    {
+      "rule": "E-finalizer",
+      "passed": true,
+      "detail": "Final file hash matches validated finalizer receipt."
+    },
+    {
+      "rule": "E-preflight",
+      "passed": true,
+      "detail": "Agent Slides preflight passes current schema/profile."
+    }
+  ],
+  "contrast": {
+    "active": {
+      "black_text_on_fill": 13.98,
+      "stroke_on_fill": 2.61,
+      "stroke_on_white": 3.93
+    },
+    "error": {
+      "black_text_on_fill": 13.23,
+      "stroke_on_fill": 2.19,
+      "stroke_on_white": 3.48
+    },
+    "unvisited": {
+      "black_text_on_fill": 14.87,
+      "stroke_on_fill": 1.83,
+      "stroke_on_white": 2.59
+    },
+    "visited": {
+      "black_text_on_fill": 15.48,
+      "stroke_on_fill": 2.25,
+      "stroke_on_white": 3.06
+    },
+    "result": {
+      "black_text_on_fill": 14.78,
+      "stroke_on_fill": 2.08,
+      "stroke_on_white": 2.95
+    }
+  },
+  "contrast_boundary_diagnostic_below_3to1": {
+    "active": {
+      "black_text_on_fill": 13.98,
+      "stroke_on_fill": 2.61,
+      "stroke_on_white": 3.93
+    },
+    "error": {
+      "black_text_on_fill": 13.23,
+      "stroke_on_fill": 2.19,
+      "stroke_on_white": 3.48
+    },
+    "unvisited": {
+      "black_text_on_fill": 14.87,
+      "stroke_on_fill": 1.83,
+      "stroke_on_white": 2.59
+    },
+    "visited": {
+      "black_text_on_fill": 15.48,
+      "stroke_on_fill": 2.25,
+      "stroke_on_white": 3.06
+    },
+    "result": {
+      "black_text_on_fill": 14.78,
+      "stroke_on_fill": 2.08,
+      "stroke_on_white": 2.95
+    }
+  },
+  "contrast_policy": "Do not change approved palette. Boundary ratios below3 are review diagnostics; black text contrast and text labels support state recognition. No claim of universal accessibility compliance.",
+  "text_fit": {
+    "checked": 79,
+    "ok": true
+  },
+  "native": {
+    "nodes": 14,
+    "graph_edges": 13,
+    "tables": 3,
+    "charts": 1,
+    "rasterized_graphs": 0
+  },
+  "stable_trace_coordinates": true,
+  "unique_node_diameters_px": [
+    43.212,
+    43.491,
+    43.51,
+    43.548,
+    49.623,
+    52.541,
+    52.549,
+    57.12,
+    59.34,
+    64.031
+  ],
+  "source_unchanged": true,
+  "phase1_unchanged_except_profile": true,
+  "preflight": {
+    "ok": true,
+    "issues": [
+      {
+        "code": "OPTIONAL_DEPENDENCY_MISSING",
+        "severity": "warning",
+        "message": "soffice is unavailable. Required for PDF conversion during layout preview and screenshot extraction",
+        "path": "dependencies.soffice"
+      }
+    ]
+  },
+  "powerpoint_application_validation": {
+    "performed": false,
+    "reason": "Microsoft PowerPoint not available in task environment; native edit/drag/save/reopen remains unverified."
+  },
+  "rules_14pt_graph_trace_exceptions_used": [],
+  "manual_review_required": [
+    "Final rendered Vietnamese/diacritics and visual density",
+    "PowerPoint edit/drag/save/reopen",
+    "Stroke boundary contrast on actual projector",
+    "Semantic correctness on future real data; proof uses synthetic fixture."
+  ]
+}

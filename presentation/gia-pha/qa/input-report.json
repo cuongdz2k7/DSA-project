@@ -1,0 +1,297 @@
+{
+  "date": "2026-10-22",
+  "browser": "155.0.8059.85",
+  "checks": [
+    "DFS xét đúng 11 cạnh",
+    "Mọi snapshot khớp activePath, activeIndexes, VISITING",
+    "Trả sớm lần lượt qua G,F,D,A",
+    "28 slide: giữ 13 slide cũ và thêm 15 slide",
+    "Không còn ghi chú ẩn trong slide",
+    "Mọi slide có nội dung giải thích hiển thị, chia tiêu đề và bullet",
+    "dfs-three-states snapshot 0 có đủ trạng thái",
+    "dfs-three-states snapshot 1 có đủ trạng thái",
+    "dfs-three-states snapshot 2 có đủ trạng thái",
+    "dfs-three-states snapshot 3 có đủ trạng thái",
+    "dfs-three-states snapshot 4 có đủ trạng thái",
+    "dfs-three-states snapshot 5 có đủ trạng thái",
+    "dfs-three-states snapshot 6 có đủ trạng thái",
+    "dfs-three-states snapshot 7 có đủ trạng thái",
+    "dfs-three-states snapshot 8 có đủ trạng thái",
+    "dfs-three-states giữ SVG ổn định",
+    "Previous phục hồi snapshot",
+    "Reset về đầu đoạn",
+    "dfs-trace-prefix snapshot 0 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 1 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 2 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 3 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 4 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 5 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 6 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 7 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 8 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 9 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 10 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 11 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 12 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 13 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 14 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 15 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 16 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 17 có đủ trạng thái",
+    "dfs-trace-prefix snapshot 18 có đủ trạng thái",
+    "dfs-trace-prefix giữ SVG ổn định",
+    "Previous phục hồi snapshot",
+    "Reset về đầu đoạn",
+    "dfs-trace-cycle snapshot 0 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 1 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 2 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 3 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 4 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 5 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 6 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 7 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 8 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 9 có đủ trạng thái",
+    "dfs-trace-cycle snapshot 10 có đủ trạng thái",
+    "dfs-trace-cycle giữ SVG ổn định",
+    "Previous phục hồi snapshot",
+    "Reset về đầu đoạn",
+    "C → B là VISITED",
+    "G → D làm nổi đủ ba cạnh chu trình",
+    "Giới tính phụ huynh: valid",
+    "Giới tính phụ huynh: male",
+    "Giới tính phụ huynh: female",
+    "Giới tính phụ huynh: unknown",
+    "Parse báo sai cấu trúc",
+    "Token sai được minh họa ở Validate",
+    "Normalize ánh xạ person",
+    "Normalize ánh xạ edge",
+    "Normalize ánh xạ family",
+    "Normalize ánh xạ relationship",
+    "Facade: parse-error",
+    "Facade: validate-error",
+    "Facade: success",
+    "fg-common-query fit 1440x900",
+    "input-parse-structure fit 1440x900",
+    "dfs-trace-cycle fit 1440x900",
+    "input-parent-gender-validation fit 1440x900",
+    "input-normalize-model fit 1440x900",
+    "fg-common-query fit 1366x768",
+    "input-parse-structure fit 1366x768",
+    "dfs-trace-cycle fit 1366x768",
+    "input-parent-gender-validation fit 1366x768",
+    "input-normalize-model fit 1366x768",
+    "Autoplay tiến trace",
+    "Finish hủy timer cũ",
+    "Đổi slide hủy autoplay",
+    "Offline: không lỗi JS, asset thiếu hoặc request mạng"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "layouts": [
+    {
+      "id": "fg-motivation",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-multihop",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-input",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-family-query",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-common-query",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-model",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-direction",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-dag",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-not-tree",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-adjacency",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-memory",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "fg-ready",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-pipeline-overview",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-parse-structure",
+      "overflow": [],
+      "scrollers": [
+        "ip-mono ip-raw"
+      ],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-parsed-model",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-validation-gate",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-validation-goal",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-three-states",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-cycle-condition",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-trace-prefix",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-validation-result",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "dfs-complexity",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-normalize-model",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    },
+    {
+      "id": "input-pipeline-result",
+      "overflow": [],
+      "scrollers": [],
+      "panelOverflow": []
+    }
+  ],
+  "screenshots": [
+    "input-renders/fg-motivation.png",
+    "input-renders/fg-multihop.png",
+    "input-renders/fg-input.png",
+    "input-renders/fg-family-query.png",
+    "input-renders/fg-common-query.png",
+    "input-renders/fg-model.png",
+    "input-renders/fg-direction.png",
+    "input-renders/fg-dag.png",
+    "input-renders/fg-not-tree.png",
+    "input-renders/fg-adjacency.png",
+    "input-renders/fg-reverse-adjacency.png",
+    "input-renders/fg-memory.png",
+    "input-renders/fg-ready.png",
+    "input-renders/input-pipeline-overview.png",
+    "input-renders/input-parse-structure.png",
+    "input-renders/input-parsed-model.png",
+    "input-renders/input-validation-gate.png",
+    "input-renders/dfs-validation-goal.png",
+    "input-renders/dfs-three-states.png",
+    "input-renders/dfs-cycle-condition.png",
+    "input-renders/dfs-trace-prefix.png",
+    "input-renders/dfs-trace-cycle.png",
+    "input-renders/dfs-cycle-witness.png",
+    "input-renders/dfs-validation-result.png",
+    "input-renders/dfs-complexity.png",
+    "input-renders/input-parent-gender-validation.png",
+    "input-renders/input-normalize-model.png",
+    "input-renders/input-pipeline-result.png"
+  ],
+  "layoutIssues": [],
+  "functionalPassed": true,
+  "visualGeometryPassed": true
+}

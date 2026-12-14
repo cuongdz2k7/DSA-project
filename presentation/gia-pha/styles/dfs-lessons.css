@@ -1,0 +1,97 @@
+/* DFS prose, argument, cycle extraction and complexity use the deck's tokens. */
+.df-state-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;flex:none}
+.df-state-cards article{border-bottom:4px solid var(--accent-2);border-radius:18px;padding:15px 20px;background:var(--xw-soft-purple)}
+.df-state-cards article:nth-child(2){background:var(--xw-soft-orange);border-color:var(--warn)}.df-state-cards article:nth-child(3){background:var(--xw-soft-green);border-color:var(--good)}
+.df-state-cards b{font:750 24px var(--font-mono)}.df-state-cards p{font-size:23px;margin-top:6px}
+.df-algorithm-grid{display:grid;grid-template-columns:1.28fr 1fr;gap:30px;align-items:center;flex:1;min-height:0}
+.df-steps{list-style:none!important;margin:0!important;padding:0!important;display:flex;flex-direction:column;gap:10px}
+.df-lesson .df-step{display:grid;grid-template-columns:45px 1fr;gap:15px;padding:12px 17px;border-left:3px solid var(--border-strong);border-radius:0 16px 16px 0}
+.df-step>span{font:750 24px var(--font-mono);color:var(--accent-2)}.df-step.is-current{background:var(--xw-soft-purple);border-color:var(--accent-2)}
+.df-lesson .df-step h3{font-size:26px;margin:0 0 6px}.df-lesson .df-step p{font-size:23px;line-height:1.35}
+.df-algorithm-demo{padding:20px 23px;background:var(--xw-soft-blue);border:1px solid var(--border);border-radius:23px;min-width:0}
+.df-algorithm-demo .df-graph{height:300px}.df-algorithm-demo h3{font-size:26px}.df-algorithm-demo p{font-size:24px}
+.df-svg{width:100%;height:100%;overflow:visible;display:block}
+.df-node{text-anchor:middle}.df-node rect{fill:var(--bg);stroke:var(--border-strong);stroke-width:2.5}.df-node-visual{transform-box:fill-box;transform-origin:center}
+.df-node-id{font:750 29px var(--font-sans);fill:var(--text-1)}.df-node-gender{font:600 16px var(--font-mono);fill:var(--text-2)}
+.df-node.VISITING rect{fill:var(--xw-soft-orange);stroke:var(--warn);stroke-width:4}.df-node.VISITED rect{fill:var(--xw-soft-green);stroke:var(--good);stroke-width:4}
+.df-node.is-current rect{stroke:var(--accent-2);stroke-width:5}.df-node.is-cycle rect{stroke:var(--bad);fill:var(--xw-soft-pink)}
+.df-edge{stroke:var(--text-3);stroke-width:3.5;fill:none;stroke-linecap:round}.df-edge.is-current{stroke:var(--accent-2);stroke-width:6}.df-edge.is-cycle{stroke:var(--bad);stroke-width:6}
+.df-stack{display:flex;gap:10px;align-items:center;min-height:55px;margin:10px 0}
+.df-chip{padding:8px 15px;border:2px solid var(--warn);border-radius:12px;background:var(--xw-soft-orange);font:750 25px var(--font-mono)}
+.df-stack em{color:var(--text-2);font:24px var(--font-mono)}
+.df-stack-caption{font-size:22px;font-weight:650;color:var(--text-2);margin-top:13px}
+.df-proof-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:35px;flex:1;min-height:0;align-items:center}
+.df-proof-scene{background:var(--xw-soft-blue);border:1px solid var(--border);border-radius:23px;padding:25px}
+.df-proof-scene .df-graph{height:310px}.df-proof-scene p{font-size:23px}
+.df-proof-copy{display:flex;flex-direction:column;gap:16px}.df-proof-step{padding:18px 22px;border-left:4px solid var(--border-strong);border-radius:0 17px 17px 0;background:var(--bg-soft)}
+.df-proof-step.is-current{background:var(--xw-soft-purple);border-color:var(--accent-2)}
+.df-proof-step h3{font-size:26px}.df-proof-step p{font-size:24px;line-height:1.38}
+.df-note{background:var(--xw-soft-purple);border-left:4px solid var(--accent-2);border-radius:0 15px 15px 0;padding:16px 22px;font-size:24px;line-height:1.4;flex:none}
+.df-witness-grid{display:grid;grid-template-columns:1.14fr 1fr;gap:28px;align-items:center;flex:1;min-height:0}
+.df-witness-scene{padding:30px 30px;background:var(--xw-soft-blue);border:1px solid var(--border);border-radius:23px}.df-witness-scene .df-graph{height:440px}
+#dfs-cycle-witness .df-stack-caption{font-size:26px;margin-top:16px}
+#dfs-cycle-witness .df-chip{font-size:29px;padding:10px 18px}
+#dfs-cycle-witness .df-steps{gap:13px}
+#dfs-cycle-witness .df-step{padding:13px 18px}
+#dfs-cycle-witness .df-step h3{font-size:29px}
+#dfs-cycle-witness .df-step p{font-size:26px;line-height:1.36}
+#dfs-cycle-witness .df-cycle-result{padding:20px 24px}
+#dfs-cycle-witness .df-return-result{padding:18px 24px}
+.df-cycle-result{border:1px solid var(--border);border-radius:17px;background:var(--xw-soft-pink);padding:18px 22px;margin-top:18px}
+.df-cycle-result b{font-size:25px;display:block}.df-cycle-result code{font:750 32px var(--font-mono);display:block;margin-top:12px}
+.df-return-result{visibility:hidden;margin-top:12px;padding:15px 22px;border-left:4px solid var(--bad);border-radius:0 15px 15px 0;background:var(--xw-soft-pink)}
+.df-return-result.is-visible{visibility:visible}.df-return-result b{font-size:23px;display:block}.df-return-result code{font:750 30px var(--font-mono);color:var(--bad);display:block;min-height:1.2em;margin-top:7px}
+#dfs-cycle-witness .df-nowrap{white-space:nowrap}
+.df-pop-flight{position:fixed;z-index:90;padding:8px 15px;border:2px solid var(--warn);border-radius:12px;background:var(--xw-soft-orange);font:750 25px var(--font-mono);pointer-events:none}
+.df-cost-grid{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:30px;align-items:center;flex:none;min-height:0;margin-top:20px}
+.df-cost-grid .df-cost-table td{padding-top:24px;padding-bottom:24px}
+.df-cost-table{width:100%;border-collapse:separate;border-spacing:0 9px;table-layout:fixed}.df-cost-table th,.df-cost-table td{text-align:left;padding:17px;font-size:24px;line-height:1.35}
+.df-cost-table thead th{font-size:21px;color:var(--text-2)}.df-cost-table th:first-child{width:29%}.df-cost-table th:nth-child(2){width:50%}.df-cost-table th:last-child{width:21%}
+.df-cost-table td{background:var(--xw-soft-blue)}.df-cost-table tr:nth-child(2n) td{background:var(--xw-soft-purple)}.df-cost-table tr.is-current td{background:var(--xw-soft-orange)}
+.df-cost-table td:last-child{font:750 22px var(--font-mono);white-space:nowrap}
+.df-cost-sum{padding:20px 24px;border-left:4px solid var(--accent-2)}.df-cost-sum>p:first-of-type{font:700 29px/1.6 var(--font-mono);color:var(--accent-2)}
+.df-cost-sum>b{font:800 34px var(--font-mono);display:block;border-top:2px solid var(--border-strong);padding-top:14px;margin-top:15px;white-space:nowrap}
+.df-cost-sum.is-complete>b{color:var(--good);border-color:var(--good)}.df-cost-sum>p:last-child{font-size:23px;margin-top:15px}
+.df-memory{display:grid;grid-template-columns:1fr 1fr;gap:25px;flex:none}.df-memory>div{padding:15px 20px;background:var(--xw-soft-purple);border-left:4px solid var(--accent-2);border-radius:0 15px 15px 0}
+.df-memory>div:last-child{background:var(--xw-soft-blue);border-color:var(--accent-3)}.df-memory b{font-size:25px}.df-memory p{font-size:23px;margin-top:6px}
+@media(prefers-reduced-motion:reduce){.df-pop-flight{display:none!important}}
+.df-proof-grid{grid-template-columns:.9fr 1.3fr}.df-proof-step{padding:14px 20px}
+.df-lesson .df-step{padding-top:9px;padding-bottom:9px}.df-steps{gap:7px}
+.df-algorithm-grid .df-step{padding-top:7px;padding-bottom:7px}
+
+
+/* Static DFS explanation: definitions, decisions, then outcomes. */
+.df-words-grid{display:grid;grid-template-columns:1.08fr 1fr;gap:36px;align-items:start}
+.df-words-grid .kx-kicker{margin-bottom:10px}
+.df-words-grid .df-step{padding:6px 14px;grid-template-columns:38px minmax(0,1fr);gap:12px}
+.df-words-grid .df-step h3{margin-bottom:3px}
+.df-words-grid .df-step p,.df-branch-card p{font-size:23px;line-height:1.32}
+.df-words-grid code{font-size:.9em}
+.df-source-note{margin-top:9px;padding-left:14px;color:var(--text-2);font-size:19px;line-height:1.3}
+.df-branches{min-width:0}
+.df-branch-card{padding:13px 19px;border-left:4px solid var(--accent-2);border-radius:0 18px 18px 0;background:var(--xw-soft-purple)}
+.df-branch-card + .df-branch-card{margin-top:10px}
+.df-branch-card:nth-of-type(2){background:var(--xw-soft-orange);border-color:var(--warn)}
+.df-branch-card:nth-of-type(3){background:var(--xw-soft-green);border-color:var(--good)}
+.df-branch-card b{font-size:25px;display:block;margin-bottom:5px}
+.df-outcomes{display:grid;grid-template-columns:1.08fr 1fr;gap:16px;flex:none}
+.df-outcomes > div{padding:10px 16px;border-left:4px solid var(--warn);border-radius:0 14px 14px 0;background:var(--xw-soft-orange)}
+.df-outcomes > div:last-child{border-color:var(--good);background:var(--xw-soft-green)}
+.df-outcomes b{font-size:22px}
+.df-outcomes p{font-size:21px;line-height:1.3;margin-top:3px}
+#dfs-three-states .kx-kicker{font-size:21px;line-height:1.2;margin-bottom:9px}
+#dfs-three-states .df-branches>.kx-kicker [data-math]{font-size:1.4em;letter-spacing:normal}
+#dfs-three-states .df-state-section{flex:none}
+#dfs-three-states .df-steps{gap:13px}
+#dfs-three-states .df-step{padding:11px 17px}
+#dfs-three-states .df-branch-card{padding:15px 20px}
+#dfs-three-states .df-results{flex:none;margin-top:15px}
+#dfs-three-states .df-outcomes>div{padding:12px 18px}
+@media(max-width:1500px){
+ #dfs-three-states .df-steps{gap:9px}
+ #dfs-three-states .df-step{padding-top:8px;padding-bottom:8px}
+ #dfs-three-states .df-results{margin-top:5px}
+}
+.df-cost-definition{display:flex;align-items:center;gap:25px;padding:17px 23px;border-left:4px solid var(--accent-2);border-radius:0 16px 16px 0;background:var(--xw-soft-purple)}
+.df-cost-definition>strong{font-size:26px;white-space:nowrap;color:var(--accent-2)}
+.df-cost-definition p{font-size:25px;line-height:1.4;margin:0}

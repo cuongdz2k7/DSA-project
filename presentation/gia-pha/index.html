@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FamilyGraph · Bài toán và mô hình hóa đồ thị gia phả</title>
+<meta name="description" content="Presentation HTML tương tác về bài toán, DAG và danh sách kề của đồ thị gia phả.">
+<link rel="stylesheet" href="styles/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/rainbow-gradient.css" id="theme-link">
+<link rel="stylesheet" href="assets/animations.css">
+<link rel="stylesheet" href="assets/template.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="styles/familygraph.css">
+<link rel="stylesheet" href="styles/motion.css">
+<link rel="stylesheet" href="styles/dfs.css">
+<link rel="stylesheet" href="styles/section-v2.css">
+<link rel="stylesheet" href="styles/kahn.css">
+<link rel="stylesheet" href="styles/family-view.css">
+<link rel="stylesheet" href="styles/dfs-lessons.css">
+<link rel="stylesheet" href="styles/bfs.css">
+<link rel="stylesheet" href="styles/opening.css">
+<link rel="stylesheet" href="styles/outlook.css">
+</head>
+<body class="tpl-xhs-white-editorial fg-project fg-nav-collapsed" data-themes="rainbow-gradient" data-theme-base="assets/">
+<div class="deck" data-w="1920" data-h="1080"><section class="slide fg-slide v2-slide v2-divider" id="chapter-introduction" data-title="Gia phả và những câu hỏi"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">01</div><div class="v2-eyebrow">PHẦN 01 · MỞ ĐẦU</div><h2 class="xw-title-md"><span class="xw-grad">Gia phả và những câu hỏi</span></h2><p class="v2-divider-lead">Từ dữ liệu cha mẹ và con, ta có thể trả lời những câu hỏi nào về gia đình?</p><p class="v2-divider-detail">Xem gia phả theo số đời và tìm tổ tiên chung của hai người.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-01" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".55" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-3)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110,286 Q200 187 290,160"/><path class="v2-divider-link" style="--i:1" d="M110,286 Q205 302 300,390"/><path class="v2-divider-link" style="--i:2" d="M290,160 Q392.5 154 495,220"/><path class="v2-divider-link" style="--i:3" d="M300,390 Q397.5 269 495,220"/><path class="v2-divider-link" style="--i:4" d="M495,220 Q587.5 131.5 680,115"/><path class="v2-divider-link" style="--i:5" d="M495,220 Q597.5 251.5 700,355"/><path class="v2-divider-link" style="--i:6" d="M680,115 Q757.5 141.5 835,240"/><path class="v2-divider-link" style="--i:7" d="M700,355 Q767.5 261.5 835,240"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>01 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide op-slide op-cover is-active" id="fg-motivation" data-title="Một gia đình, nhiều thế hệ. Làm sao đọc được các mối quan hệ?"><div class="xw-topline"></div><h1 class="op-title">Một gia đình, nhiều thế hệ.<br><span class="xw-grad">Làm sao đọc được các mối quan hệ?</span></h1><div class="fg-content"><div class="op-hero-grid"><div class="op-hero-copy"><span class="op-eyebrow">FAMILYGRAPH</span><p class="op-intro">Mỗi người là một phần của gia đình.<br>Những mối quan hệ nối họ qua nhiều thế hệ.</p><div class="op-questions"><div class="op-question"><span>01 / XEM GIA PHẢ</span><h3>Gia phả của Minh<br>gồm những ai?</h3></div><div class="op-question"><span>02 / TÌM TỔ TIÊN CHUNG</span><h3>Minh và An có<br>quan hệ cận huyết hay không?</h3></div></div><p class="op-footnote">Cùng một gia đình, hai nhu cầu cần giải đáp.</p></div><div class="op-family-stage"><div class="op-stage-heading"><span>GIA PHẢ GIA ĐÌNH</span><span>Ví dụ minh họa · 8 người</span></div><div class="op-pedigree" data-pedigree="cover"></div><p class="op-stage-caption">Các nhánh nối cha mẹ với con trong cùng gia đình.</p></div></div></div><div class="xw-footer"><span>02 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide op-slide" id="fg-multihop" data-title="Ba bản ghi trực tiếp, một quan hệ nhiều đời."><div class="xw-topline"></div><h2 class="op-title">Ba bản ghi trực tiếp,<br><span class="xw-grad">một quan hệ nhiều đời.</span></h2><div class="fg-content"><div class="op-detail-grid"><div class="op-family-stage"><div class="op-stage-heading"><span>GIA PHẢ GIA ĐÌNH</span><span>Ví dụ minh họa · 8 người</span></div><div class="op-pedigree" data-pedigree="records"></div><p class="op-stage-caption">Các nhánh nối cha mẹ với con trong cùng gia đình.</p></div><aside class="op-story"><span class="op-eyebrow">NAM CÓ QUAN HỆ GÌ VỚI BẢO?</span><p class="op-intro">Ta bắt đầu từ những điều đã biết.</p><ol class="op-record-steps"><li data-op-record="1"><span>01</span><p><b>Minh</b> là bố của <b>Bảo</b>.</p></li><li data-op-record="2"><span>02</span><p><b>Bình</b> là bố của <b>Minh</b>.</p></li><li data-op-record="3"><span>03</span><p><b>Nam</b> là bố của <b>Bình</b>.</p></li></ol><div class="op-answer" data-op-answer aria-live="polite"></div><p class="op-footnote">Mỗi bản ghi nói về hai người. Kết hợp các bản ghi giúp nhận ra quan hệ qua nhiều đời.</p></aside></div><div class="v2-controls" role="group" aria-label="Các bước minh họa gia phả"><button data-v2-action="prev">← Bước trước</button><button data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1800">Chậm</option><option value="1200" selected>Vừa</option><option value="700">Nhanh</option></select></label><output></output></div></div><div class="xw-footer"><span>03 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide op-slide" id="fg-input" data-title="Người trong gia đình, quan hệ đã biết và điều muốn hỏi."><div class="xw-topline"></div><h2 class="op-title">Người trong gia đình, quan hệ đã biết<br><span class="xw-grad">và điều muốn hỏi.</span></h2><div class="fg-content"><div class="op-input-grid"><article class="op-input-panel"><div class="op-panel-heading"><span>01</span><h3>Hồ sơ người</h3></div><div class="op-people-list" data-op-people></div><p class="op-footnote">Mã định danh giúp phân biệt những người trùng tên.</p></article><article class="op-input-panel"><div class="op-panel-heading"><span>02</span><h3>Quan hệ đã biết</h3></div><ol class="op-all-records" data-op-relations></ol><p class="op-footnote">Mỗi bản ghi xác định một người là bố hoặc mẹ của người khác.</p></article><article class="op-input-panel op-query-panel"><div class="op-panel-heading"><span>03</span><h3>Điều muốn hỏi</h3></div><div class="op-query-card"><span>XEM GIA PHẢ</span><h3>Minh · hai đời</h3><p>Xem cả tổ tiên và hậu duệ.</p></div><div class="op-query-card"><span>TÌM TỔ TIÊN CHUNG</span><h3>Minh và An</h3><p>Kiểm tra trong phạm vi ba đời.</p></div><div class="op-data-note"><b>Cung cấp những gì đã biết.</b><p>Thiếu tên hoặc thông tin cha mẹ không tự động là lỗi. Giới tính chưa xác định được giữ nguyên.</p></div></article></div></div><div class="xw-footer"><span>04 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide op-slide" id="fg-family-query" data-title="Chọn Minh, rồi chọn phần gia đình muốn xem."><div class="xw-topline"></div><h2 class="op-title">Chọn Minh, rồi chọn<br><span class="xw-grad">phần gia đình muốn xem.</span></h2><div class="fg-content"><div class="op-detail-grid"><div class="op-family-stage"><div class="op-stage-heading"><span>GIA PHẢ GIA ĐÌNH</span><span>Ví dụ minh họa · 8 người</span></div><div class="op-pedigree" data-pedigree="query"></div><p class="op-stage-caption">Các nhánh nối cha mẹ với con trong cùng gia đình.</p></div><aside class="op-story"><span class="op-eyebrow">NGƯỜI TRUNG TÂM · MINH</span><div class="op-direction-picker" role="group" aria-label="Phần gia phả muốn xem"><button data-op-direction="ANCESTORS">Tổ tiên</button><button data-op-direction="DESCENDANTS">Hậu duệ</button><button data-op-direction="BOTH">Cả hai</button></div><label class="op-range">Số đời <b data-op-generations>2</b><input id="op-generations" data-op-range aria-label="Số đời gia phả" type="range" min="1" max="3" value="2" step="1"></label><div class="op-query-card"><span>PHẠM VI ĐƯỢC CHỌN</span><h3 data-op-scope></h3><p data-op-query-description></p></div><div class="op-answer" data-op-family-result aria-live="polite"></div><p class="op-footnote">Chỉ lấy tổ tiên và hậu duệ trong phạm vi. Anh chị em và người đồng phụ huynh không tự động được đưa vào.</p></aside></div><div class="v2-controls" role="group" aria-label="Các bước minh họa gia phả"><button data-v2-action="prev">← Bước trước</button><button data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1800">Chậm</option><option value="1200" selected>Vừa</option><option value="700">Nhanh</option></select></label><output></output></div></div><div class="xw-footer"><span>05 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide op-slide" id="fg-common-query" data-title="Minh và An có chung ông bà trong ba đời không?"><div class="xw-topline"></div><h2 class="op-title">Minh và An có chung ông bà<br><span class="xw-grad">trong ba đời không?</span></h2><div class="fg-content"><div class="op-detail-grid"><div class="op-family-stage"><div class="op-stage-heading"><span>GIA PHẢ GIA ĐÌNH</span><span>Ví dụ minh họa · 8 người</span></div><div class="op-pedigree" data-pedigree="common"></div><p class="op-stage-caption">Các nhánh nối cha mẹ với con trong cùng gia đình.</p></div><aside class="op-story"><span class="op-eyebrow">BA ĐỜI · BẢN THÂN, CHA MẸ, ÔNG BÀ</span><div class="op-common-picker" role="group" aria-label="Quan sát từng phía"><button data-op-common="0">Từ Minh</button><button data-op-common="1">Từ An</button><button data-op-common="2">Cùng tổ tiên</button></div><div class="op-family-route source-a"><span>PHÍA MINH</span><p>Minh có bố là Bình.<br>Bình có bố mẹ là Nam và Hoa.</p></div><div class="op-family-route source-b"><span>PHÍA AN</span><p>An có mẹ là Lan.<br>Lan có bố mẹ là Nam và Hoa.</p></div><div class="op-answer" data-op-common-result aria-live="polite"></div><p class="op-footnote">Kết quả chỉ nói về phạm vi ba đời và thông tin gia đình hiện có.</p></aside></div><div class="v2-controls" role="group" aria-label="Các bước minh họa gia phả"><button data-v2-action="prev">← Bước trước</button><button data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1800">Chậm</option><option value="1200" selected>Vừa</option><option value="700">Nhanh</option></select></label><output></output></div></div><div class="xw-footer"><span>06 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-graph-model" data-title="Từ quan hệ đến đồ thị"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">02</div><div class="v2-eyebrow">PHẦN 02 · GRAPH MODEL</div><h2 class="xw-title-md"><span class="xw-grad">Từ quan hệ đến đồ thị</span></h2><p class="v2-divider-lead">Làm sao lưu và xử lý những quan hệ này bằng chương trình?</p><p class="v2-divider-detail">Từ hồ sơ người và bản ghi quan hệ, ta xây dựng mô hình để chương trình xử lý.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-02" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".55" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-3)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110,286 Q200 187 290,160"/><path class="v2-divider-link" style="--i:1" d="M110,286 Q205 302 300,390"/><path class="v2-divider-link" style="--i:2" d="M290,160 Q392.5 154 495,220"/><path class="v2-divider-link" style="--i:3" d="M300,390 Q397.5 269 495,220"/><path class="v2-divider-link" style="--i:4" d="M495,220 Q587.5 131.5 680,115"/><path class="v2-divider-link" style="--i:5" d="M495,220 Q597.5 251.5 700,355"/><path class="v2-divider-link" style="--i:6" d="M680,115 Q757.5 141.5 835,240"/><path class="v2-divider-link" style="--i:7" d="M700,355 Q767.5 261.5 835,240"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>07 / 49</span></div></section>
+
+<section class="slide fg-slide  " id="fg-model" data-title="Ánh xạ dữ liệu thành G = (V, E)">
+<div class="xw-topline">
+</div>
+
+<h2 class="xw-title-md" data-anim="fade-up">Ánh xạ dữ liệu thành <span class="xw-grad">
+<span data-math="G=(V,E)">
+</span>
+</span>
+</h2>
+<div class="fg-content"><p class="op-model-bridge">“Bình là bố của Minh” được biểu diễn bằng hai đỉnh <b>P03</b>, <b>P06</b> và cạnh <b>P03 → P06</b>.</p><div class="explain-band"><div class="explain-block"><h3>Người → đỉnh</h3><ul><li>Mỗi ID tạo đúng một phần tử của V; tên và giới tính được giữ trong bản ghi thuộc tính.</li></ul></div><div class="explain-block"><h3>Quan hệ → cạnh</h3><ul><li>Mỗi bản ghi phụ huynh–con tạo một cặp có thứ tự (p,c) trong E.</li></ul></div><div class="explain-block"><h3>Vai trò thuộc tính</h3><ul><li>Giới tính phục vụ kiểm tra và gắn nhãn quan hệ; không quyết định định danh hoặc tạo thêm đỉnh.</li></ul></div></div><!-- /explain-band -->
+<div class="fg-controls fg-stage-controls">
+<button data-model-stage="people">1 · Người → đỉnh</button>
+<button data-model-stage="edges">2 · Quan hệ → cạnh</button>
+<button data-model-stage="complete">3 · Đồ thị hoàn chỉnh</button>
+</div>
+<div class="fg-split fg-model-split">
+<div class="fg-graph-panel">
+<div data-graph="model">
+</div>
+</div>
+<div class="fg-side">
+<div id="model-records" class="fg-records">
+</div>
+<div id="model-explanation" class="fg-note" aria-live="polite">
+</div>
+<div class="fg-equation">
+<span class="fg-caption">Quy mô dữ liệu gốc</span><br>
+<span data-math="|V|=8,\quad |E|=8">
+</span>
+</div>
+<p class="fg-caption">ID là nhãn chính. Tên và giới tính thuộc bản ghi của người; không tạo đỉnh mới.</p>
+</div>
+</div>
+</div>
+
+<div class="xw-footer"><span>08 / 49</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-dag" data-title="Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình">
+<div class="xw-topline">
+</div>
+
+<h2 class="xw-title-md" data-anim="fade-up">Chu trình có hướng sẽ làm một người <span class="xw-grad">thành tổ tiên của chính mình</span>
+</h2>
+<div class="fg-content"><div class="explain-band"><div class="explain-block"><h3>Vì sao từ chối?</h3><ul><li>Một đường có hướng quay về chính người ban đầu khiến người đó thành tổ tiên của chính mình.</li></ul></div><div class="explain-block"><h3>Phản ví dụ</h3><ul><li>Cạnh thử P08 → P01 khép vòng P01 → P03 → P06 → P08 → P01; không được chấp nhận vào fixture.</li></ul></div><div class="explain-block"><h3>Điều kiện cần</h3><ul><li>Không chu trình là một ràng buộc. Một DAG vẫn có thể vi phạm những quy tắc dữ liệu khác.</li></ul></div></div><!-- /explain-band -->
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="dag">
+</div>
+</div>
+<div class="fg-side">
+<div class="xw-card">
+<div class="xw-label">Graph gốc</div>
+<h3>Directed Acyclic Graph</h3>
+<p>Có hướng và không có chu trình có hướng — DAG.</p>
+</div>
+<div class="fg-controls">
+<button data-action="cycle-on">Thử thêm P08 → P01</button>
+<button data-action="cycle-off">Bỏ cạnh thử</button>
+</div>
+<div id="cycle-result" class="fg-note" aria-live="polite">
+</div>
+<div class="fg-takeaway">Không chu trình là điều kiện cấu trúc cần thiết; input vẫn cần các kiểm tra ID, cạnh và quy tắc khác.</div>
+</div>
+</div>
+</div>
+
+<div class="xw-footer"><span>09 / 49</span>
+</div>
+</section>
+
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-input-validation" data-title="Từ văn bản đến dữ liệu đã kiểm chứng"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">03</div><div class="v2-eyebrow">PHẦN 03 · INPUT PIPELINE</div><h2 class="xw-title-md"><span class="xw-grad">Từ văn bản đến dữ liệu đã kiểm chứng</span></h2></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-03" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".55" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-3)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110,286 Q200 187 290,160"/><path class="v2-divider-link" style="--i:1" d="M110,286 Q205 302 300,390"/><path class="v2-divider-link" style="--i:2" d="M290,160 Q392.5 154 495,220"/><path class="v2-divider-link" style="--i:3" d="M300,390 Q397.5 269 495,220"/><path class="v2-divider-link" style="--i:4" d="M495,220 Q587.5 131.5 680,115"/><path class="v2-divider-link" style="--i:5" d="M495,220 Q597.5 251.5 700,355"/><path class="v2-divider-link" style="--i:6" d="M680,115 Q757.5 141.5 835,240"/><path class="v2-divider-link" style="--i:7" d="M700,355 Q767.5 261.5 835,240"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>10 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide" id="input-pipeline-overview" data-title="Một pipeline. Hai nhánh dừng. Một đầu ra hợp lệ."><div class="xw-topline"></div><h2 class="xw-title-md">Một pipeline. Hai nhánh dừng. <span class="xw-grad">Một đầu ra hợp lệ.</span></h2><div class="fg-content"><p class="v2-lead">Dữ liệu chỉ tới Normalize khi <strong>đọc được cấu trúc</strong> và <strong>vượt qua mọi kiểm tra</strong>.</p><div class="v2-overview" data-overview><svg viewBox="0 0 1700 410" class="v2-diagram" role="img" aria-label="Sơ đồ xử lý"><defs><marker id="overview-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z" fill="context-stroke"/></marker></defs><g><path class="v2-link" data-flow-edge="raw-parse" d="M170 125 H245" marker-end="url(#overview-arrow)"/></g><g><path class="v2-link" data-flow-edge="parse-read" d="M455 125 H482" marker-end="url(#overview-arrow)"/></g><g><path class="v2-link" data-flow-edge="read-validate" d="M618 125 H680" marker-end="url(#overview-arrow)"/><text x="650" y="112" class="v2-link-label v2-branch-yes">Có</text></g><g><path class="v2-link" data-flow-edge="validate-check" d="M920 125 H972" marker-end="url(#overview-arrow)"/></g><g><path class="v2-link" data-flow-edge="check-normalize" d="M1108 125 H1150" marker-end="url(#overview-arrow)"/><text x="1128" y="112" class="v2-link-label v2-branch-yes">Có</text></g><g><path class="v2-link" data-flow-edge="normalize-success" d="M1370 125 H1475" marker-end="url(#overview-arrow)"/></g><g><path class="v2-link" data-flow-edge="parse-fail" d="M550 189 V270 Q550 330 665 330 H690" marker-end="url(#overview-arrow)"/><text x="425" y="238" class="v2-link-label v2-branch-no"><tspan x="425">Không</tspan><tspan x="425" dy="24">MALFORMED_INPUT</tspan></text></g><g><path class="v2-link" data-flow-edge="validate-fail" d="M1040 189 V270 Q1040 330 1020 330 H1010" marker-end="url(#overview-arrow)"/><text x="1180" y="238" class="v2-link-label v2-branch-no"><tspan x="1180">Không</tspan><tspan x="1180" dy="24">lỗi dữ liệu</tspan></text></g><g class="v2-node" data-flow-node="raw" transform="translate(100,125)"><g class="v2-node-visual"><rect x="-70" y="-42" width="140" height="84" rx="18"/><text y="6" class="v2-svg-title">Raw text</text></g></g><g class="v2-node" data-flow-node="parse" transform="translate(350,125)"><g class="v2-node-visual"><rect x="-105" y="-42" width="210" height="84" rx="18"/><text y="7" class="v2-svg-title">Parse</text></g></g><g class="v2-node decision" data-flow-node="read" transform="translate(550,125)"><g class="v2-node-visual"><path d="M0 -64 L68 0 L0 64 L-68 0Z"/><text y="6" class="v2-svg-title">Đọc được?</text></g></g><g class="v2-node" data-flow-node="validate" transform="translate(800,125)"><g class="v2-node-visual"><rect x="-120" y="-42" width="240" height="84" rx="18"/><text y="7" class="v2-svg-title">Validate</text></g></g><g class="v2-node decision" data-flow-node="check" transform="translate(1040,125)"><g class="v2-node-visual"><path d="M0 -64 L68 0 L0 64 L-68 0Z"/><text y="6" class="v2-svg-title">Hợp lệ?</text></g></g><g class="v2-node" data-flow-node="normalize" transform="translate(1260,125)"><g class="v2-node-visual"><rect x="-110" y="-42" width="220" height="84" rx="18"/><text y="7" class="v2-svg-title">Normalize</text></g></g><g class="v2-node" data-flow-node="success" transform="translate(1560,125)"><g class="v2-node-visual"><rect x="-85" y="-42" width="170" height="84" rx="18"/><text y="7" class="v2-svg-title">Success</text></g></g><g class="v2-node" data-flow-node="failure" transform="translate(850,330)"><g class="v2-node-visual"><rect x="-160" y="-42" width="320" height="84" rx="18"/><text y="7" class="v2-svg-title">ValidationResult.failure</text></g></g></svg></div><div class="v2-columns"><div><h3>01 · Đọc cấu trúc</h3><ul><li>Làm sạch dòng; đọc và xác định người, cạnh và query.</li><li>Tạo ParsedInput chính là input đã có cấu trúc.</li></ul></div><div><h3>02 · Kiểm tra dữ liệu</h3><ul><li>Duyệt các gate theo thứ tự ưu tiên.</li><li>Gặp lỗi đầu tiên: trả lỗi ngay, không đi tiếp.</li></ul></div><div><h3>03 · Dựng model chính thức</h3><ul><li>Chuyển các raw token thành các enum / số có ý nghĩa.</li><li>Trả NormalizedInput chứa graph và query để các module sau sử dụng.</li></ul></div></div><div class="v2-caption" data-v2-message role="status" aria-live="polite"></div><div class="v2-controls" role="group" aria-label="Điều khiển mô phỏng"><button data-v2-action="prev" aria-label="Bước mô phỏng trước">← Bước trước</button><button class="v2-primary" data-v2-action="play" aria-pressed="false">▶ Phát</button><button data-v2-action="next" aria-label="Bước mô phỏng tiếp theo">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed aria-label="Tốc độ animation"><option value="1000">Chậm</option><option value="650" selected>Vừa</option><option value="300">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>11 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide" id="input-parse-structure" data-title="Theo một input qua từng gate kiểm tra."><div class="xw-topline"></div><h2 class="xw-title-md">Theo một input qua <span class="xw-grad">từng gate kiểm tra.</span></h2><div class="fg-content"><div class="v2-choices"><button data-v2-mode="valid">Input hợp lệ</button><button data-v2-mode="syntax">Sai cấu trúc</button><button data-v2-mode="unknown">ID không tồn tại</button><button data-v2-mode="gender">Phụ huynh cùng giới tính</button></div><div class="v2-pipeline-stage"><div class="v2-input"><div class="v2-eyebrow">01 / RAW TEXT</div><h3>3 người · 2 cạnh · 1 query</h3><div class="v2-code" data-pipeline-raw></div><p class="v2-hint" data-variant-note></p><div class="v2-mini-model"><strong>Đường đi đang chạy</strong><p data-pipeline-phase></p></div></div><div class="v2-gates" data-pipeline-graph></div><div class="v2-inspector"><div class="v2-eyebrow">03 / TRẠNG THÁI</div><h3 data-pipeline-title></h3><p data-pipeline-detail></p><pre data-pipeline-value></pre><div class="v2-terminal" data-pipeline-result></div></div></div><div class="v2-controls" role="group" aria-label="Điều khiển mô phỏng"><button data-v2-action="prev" aria-label="Bước mô phỏng trước">← Bước trước</button><button class="v2-primary" data-v2-action="play" aria-pressed="false">▶ Phát</button><button data-v2-action="next" aria-label="Bước mô phỏng tiếp theo">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed aria-label="Tốc độ animation"><option value="1000">Chậm</option><option value="650" selected>Vừa</option><option value="300">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>12 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide" id="input-parent-gender-validation" data-title="Cùng một người con: ghi nhớ phụ huynh theo giới tính."><div class="xw-topline"></div><h2 class="xw-title-md">Cùng một người con: ghi nhớ phụ huynh <span class="xw-grad">theo giới tính.</span></h2><div class="fg-content"><div class="v2-choices"><button data-v2-mode="valid">MALE + FEMALE</button><button data-v2-mode="male">MALE + MALE</button><button data-v2-mode="female">FEMALE + FEMALE</button><button data-v2-mode="unknown">MALE + UNKNOWN</button></div><div class="v2-gender-stage"><div data-v2-gender-graph></div><div class="v2-gender-inspector"><h3>Phụ huynh đầu tiên của P03</h3><table class="v2-gender-table"><thead><tr><th>Người con</th><th>MALE</th><th>FEMALE</th></tr></thead><tbody data-v2-gender-map></tbody></table><div class="v2-terminal" data-v2-gender-result></div><ul><li>So sánh hai phụ huynh <strong>khác ID của cùng người con</strong>.</li><li>UNKNOWN được bỏ qua; không suy đoán giới tính.</li><li>Thiếu phụ huynh không phải yêu cầu bổ sung đủ cặp.</li></ul></div></div><div class="v2-caption" data-v2-message></div><div class="v2-controls" role="group" aria-label="Điều khiển mô phỏng"><button data-v2-action="prev" aria-label="Bước mô phỏng trước">← Bước trước</button><button class="v2-primary" data-v2-action="play" aria-pressed="false">▶ Phát</button><button data-v2-action="next" aria-label="Bước mô phỏng tiếp theo">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed aria-label="Tốc độ animation"><option value="1000">Chậm</option><option value="650" selected>Vừa</option><option value="300">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>13 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-cycle-detection" data-title="DFS giữ đường đang đi để tìm chu trình"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">04</div><div class="v2-eyebrow">PHẦN 04 · CYCLE DETECTION</div><h2 class="xw-title-md"><span class="xw-grad">DFS giữ đường đang đi để tìm chu trình</span></h2></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-04" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".55" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-3)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110,286 Q200 187 290,160"/><path class="v2-divider-link" style="--i:1" d="M110,286 Q205 302 300,390"/><path class="v2-divider-link" style="--i:2" d="M290,160 Q392.5 154 495,220"/><path class="v2-divider-link" style="--i:3" d="M300,390 Q397.5 269 495,220"/><path class="v2-divider-link" style="--i:4" d="M495,220 Q587.5 131.5 680,115"/><path class="v2-divider-link" style="--i:5" d="M495,220 Q597.5 251.5 700,355"/><path class="v2-divider-link" style="--i:6" d="M680,115 Q757.5 141.5 835,240"/><path class="v2-divider-link" style="--i:7" d="M700,355 Q767.5 261.5 835,240"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>14 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide df-lesson" data-kahn="true" id="dfs-three-states" data-title="DFS phát hiện chu trình qua một cạnh quay lại đường đang duyệt"><div class="xw-topline"></div><h2 class="xw-title-md">DFS phát hiện chu trình qua <span class="xw-grad">một cạnh quay lại đường đang duyệt</span></h2><div class="fg-content"><div class="df-state-section"><div class="kx-kicker">CÁC TRẠNG THÁI CỦA MỘT ĐỈNH</div><div class="df-state-cards" aria-label="Ba trạng thái DFS">
+      <article><b>UNVISITED</b><p>DFS chưa khám phá đỉnh này.</p></article>
+      <article><b>VISITING</b><p>Đỉnh đang nằm trên đường duyệt hiện tại.</p></article>
+      <article><b>VISITED</b><p>DFS đã xét hết các cạnh đi ra và rời đỉnh này.</p></article>
+    </div></div>
+    <div class="df-words-grid">
+      <div>
+        <div class="kx-kicker">TRÌNH TỰ DUYỆT</div>
+        <ol class="df-steps">
+          <li class="df-step"><span aria-hidden="true">01</span><div><h3>Khởi tạo</h3><p>Mọi đỉnh bắt đầu ở trạng thái <code>UNVISITED</code>. Stack lưu đường DFS hiện tại.</p></div></li>
+          <li class="df-step"><span aria-hidden="true">02</span><div><h3>Chọn điểm bắt đầu</h3><p>Xét lần lượt mọi đỉnh và gọi DFS từ mỗi đỉnh còn <code>UNVISITED</code>. Nhờ vậy, ta xét được cả những đỉnh mà lượt duyệt trước chưa tới.</p></div></li>
+          <li class="df-step"><span aria-hidden="true">03</span><div><h3>Đi vào một đỉnh</h3><p>Khi gọi <code>DFS(u)</code>, đánh dấu <code>u</code> là <code>VISITING</code>, đưa <code>u</code> vào stack và ghi vị trí.<br>Xét lần lượt từng cạnh <span data-math="u \to v"></span> theo ba trường hợp bên phải.</p></div></li>
+          <li class="df-step"><span aria-hidden="true">04</span><div><h3>Quay lui khi hết cạnh</h3><p>Nếu chưa tìm thấy chu trình, lấy <code>u</code> khỏi stack, xóa vị trí và đánh dấu <code>u</code> là <code>VISITED</code>.</p></div></li>
+        </ol>
+      </div>
+      <aside class="df-branches">
+        <div class="kx-kicker">XỬ LÝ CẠNH <span data-math="u \to v"></span></div>
+        <article class="df-branch-card"><b><code>UNVISITED</code> · Duyệt tiếp</b><p>Gọi <code>DFS(v)</code>. Nếu nhánh này tìm thấy chu trình, trả ngay kết quả đó.</p></article>
+        <article class="df-branch-card"><b><code>VISITING</code> · Phát hiện chu trình</b><p>Stack đã chứa đường từ <code>v</code> đến <code>u</code>. Cạnh <span data-math="u \to v"></span> sẽ khép vòng, tạo ra chu trình.</p></article>
+        <article class="df-branch-card"><b><code>VISITED</code> · Bỏ qua</b><p>Các nhánh từ <code>v</code> đã được kiểm tra. Tiếp tục xét cạnh đi ra tiếp theo của <code>u</code>.</p></article>
+      </aside>
+    </div>
+    <div class="df-results"><div class="kx-kicker">KẾT QUẢ</div><div class="df-outcomes" aria-label="Hai kết quả của DFS">
+      <div><b>Tìm thấy chu trình</b><p>Trả danh sách đỉnh theo thứ tự của vòng, với đỉnh đầu lặp lại ở cuối.</p></div>
+      <div><b>Duyệt hết đồ thị</b><p>Trả danh sách rỗng và kết luận đồ thị là DAG.</p></div>
+    </div></div></div><div class="xw-footer"><span>15 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide" id="dfs-trace-cycle" data-title="Theo đường DFS: hoàn tất hoặc tìm được chu trình."><div class="xw-topline"></div><h2 class="xw-title-md">Theo đường DFS: hoàn tất hoặc <span class="xw-grad">tìm được chu trình.</span></h2><div class="fg-content"><div class="v2-choices"><button data-v2-mode="cycle">Có chu trình · 11 cạnh</button><button data-v2-mode="dag">Không chu trình · bỏ G → D</button></div><div class="v2-dfs-stage"><div class="v2-dfs-scene"><div data-v2-dfs-graph></div><div class="v2-dfs-legend"><span>○ Chưa khám phá</span><span>● Cam: trên đường hiện tại</span><span>● Xanh lá: đã hoàn tất</span></div></div><div class="v2-dfs-inspector"><h3>Đường đệ quy <small>đáy → đỉnh</small></h3><div class="v2-stack" data-v2-stack></div><div class="v2-dfs-states" data-v2-states></div><div class="v2-rule"><div class="v2-eyebrow" data-dfs-event></div><h3 data-v2-dfs-rule></h3><p data-v2-dfs-message></p></div><div class="v2-terminal" data-v2-dfs-result role="status" aria-live="polite"></div></div></div><div class="v2-controls" role="group" aria-label="Điều khiển mô phỏng"><button data-v2-action="prev" aria-label="Bước mô phỏng trước">← Bước trước</button><button class="v2-primary" data-v2-action="play" aria-pressed="false">▶ Phát</button><button data-v2-action="next" aria-label="Bước mô phỏng tiếp theo">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed aria-label="Tốc độ animation"><option value="1000">Chậm</option><option value="650" selected>Vừa</option><option value="300">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>16 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide df-lesson" data-kahn="true" id="dfs-cycle-witness" data-title="Lấy đúng đoạn khép vòng, giữ A ở ngoài chu trình."><div class="xw-topline"></div><h2 class="xw-title-md">Lấy đúng đoạn khép vòng, <span class="xw-grad">giữ A ở ngoài chu trình.</span></h2><div class="fg-content">
+
+<div class="df-witness-grid"><div class="df-witness-scene"><div class="df-graph" data-df-witness-graph></div><div class="df-stack-caption">Stack lưu đỉnh trên đường đi DFS · đáy → đỉnh</div><div class="df-stack" data-df-copy-stack></div></div>
+<aside class="df-witness-copy"><ol class="df-steps"><li class="df-step" data-df-step="0"><span>01</span><div><h3>Dừng ở cạnh quay lại G → D.</h3><p>D có mặt trên đường từ gốc DFS tới G, nên <span class="df-nowrap">D → F → G → D</span> là một chu trình.</p></div></li><li class="df-step" data-df-step="1"><span>02</span><div><h3>Pop để lấy các đỉnh thuộc chu trình trong stack.</h3><p>Lần lượt lấy G, F, D. <strong>DỪNG TRƯỚC A</strong>; A chỉ dẫn vào chu trình, không nằm trong đoạn khép vòng.</p></div></li><li class="df-step" data-df-step="2"><span>03</span><div><h3>Đảo thứ tự và nối lại đỉnh đầu.</h3><p>[G, F, D] → [D, F, G]; thêm D ở cuối để biểu diễn cạnh <span class="df-nowrap">G → D.</span></p></div></li></ol><div class="df-cycle-result"><b data-df-tray-title></b><code data-df-witness-output></code></div><div class="df-return-result" data-df-return aria-live="polite"><b>Phát hiện chu trình · Kết quả trả về</b><code data-df-return-value></code></div></aside></div>
+<div class="v2-controls" role="group" aria-label="Điều khiển giải thích DFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>17 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide df-lesson" data-kahn="true" id="dfs-complexity" data-title="Mỗi đỉnh khám phá một lần, mỗi cạnh xét nhiều nhất một lần."><div class="xw-topline"></div><h2 class="xw-title-md">Mỗi đỉnh khám phá một lần, <span class="xw-grad">mỗi cạnh xét nhiều nhất một lần.</span></h2><div class="fg-content">
+<div class="df-cost-definition"><strong>Định nghĩa</strong><p><span data-math="V"></span> là tập đỉnh, <span data-math="E"></span> là tập cạnh. <span data-math="\lvert V\rvert"></span> và <span data-math="\lvert E\rvert"></span> lần lượt là số đỉnh và số cạnh.</p></div>
+<div class="df-cost-grid"><table class="df-cost-table"><thead><tr><th>Thao tác</th><th>Chi tiết</th><th>Chi phí</th></tr></thead><tbody>
+<tr data-df-cost="0"><td>Khởi tạo đồ thị</td><td>Khởi tạo <span data-math="\lvert V\rvert"></span> đỉnh, thêm <span data-math="\lvert E\rvert"></span> cạnh. Parse và các gate lần lượt xét ID theo từng bước.</td><td><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span></td></tr>
+<tr data-df-cost="1"><td>Khám phá và hoàn tất đỉnh</td><td>Chỉ đệ quy khi UNVISITED. VISITING chặn đi vòng; VISITED chặn duyệt lại phần đã xong.</td><td><span data-math="\mathcal{O}(\lvert V\rvert)"></span></td></tr>
+<tr data-df-cost="2"><td>Xét cạnh đi ra</td><td>Mỗi cạnh kề của đỉnh chỉ được duyệt một lần khi quét DFS; tổng số lần duyệt cạnh tối đa là <span data-math="\lvert E\rvert"></span>.</td><td><span data-math="\mathcal{O}(\lvert E\rvert)"></span></td></tr>
+</tbody></table><aside class="df-cost-sum"><div class="kx-kicker">CỘNG CÁC PHẦN VIỆC</div><p><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span><br>+ <span data-math="\mathcal{O}(\lvert V\rvert)"></span><br>+ <span data-math="\mathcal{O}(\lvert E\rvert)"></span></p><b><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span></b><p data-df-cost-message></p></aside></div>
+<div class="v2-controls" role="group" aria-label="Điều khiển giải thích DFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>18 / 49</span></div></section>
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-kahn" data-title="Sắp xếp theo ràng buộc cha mẹ trước con"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">05</div><div class="v2-eyebrow">PHẦN 05 · KAHN</div><h2 class="xw-title-md"><span class="xw-grad">Sắp xếp theo ràng buộc cha mẹ trước con</span></h2><p class="v2-divider-lead">Trước khi dựng gia phả, ta cần một thứ tự không đặt con lên trước cha mẹ.</p><p class="v2-divider-detail">Kahn tạo thứ tự topo; dữ liệu quan hệ của truy vấn mới quyết định cách đặt từng người vào tầng.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-05" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".52" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--good)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110 286 Q205 145 300 155"/><path class="v2-divider-link" style="--i:1" d="M110 286 Q205 402 300 400"/><path class="v2-divider-link" style="--i:2" d="M300 155 Q400 280 500 280"/><path class="v2-divider-link" style="--i:3" d="M300 400 Q400 300 500 280"/><path class="v2-divider-link" style="--i:4" d="M500 280 Q600 165 700 160"/><path class="v2-divider-link" style="--i:5" d="M500 280 Q600 405 700 405"/><path class="v2-divider-link" style="--i:6" d="M700 160 Q795 280 835 280"/><path class="v2-divider-link" style="--i:7" d="M700 405 Q795 300 835 280"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(300 155)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 400)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(500 280)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(700 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 405)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 280)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>19 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-motivation" data-title="Đưa cha mẹ lên trên con để đọc gia phả qua nhiều thế hệ."><div class="xw-topline"></div><h2 class="xw-title-md">Đưa cha mẹ lên trên con <span class="xw-grad">để đọc gia phả qua nhiều thế hệ.</span></h2><div class="fg-content"><p class="kx-lead">Tám người và tám quan hệ đã có. Điều còn thiếu là cách bố trí để nhìn ra các thế hệ.</p>
+<div class="kx-main-split"><div class="kx-scene-wrap"><div class="kx-scene-label" data-scene-title></div><div class="kx-scene" data-scene="motivation"></div></div>
+<aside class="kx-copy"><div class="kx-kicker">ĐÍCH HIỂN THỊ</div><h3>Giữ quan hệ, thay cách đọc</h3><p data-narrative></p>
+<div class="kx-rule"><b>Một người, một node</b><p>Người có nhiều mức quan hệ đặt ở mức xa target nhất; vẫn giữ mọi nhãn và cạnh.</p></div>
+<div class="kx-rule blue"><b>Ba phần cùng tạo bố cục</b><p>Thứ tự topo giữ cha mẹ trước con. Mức quan hệ và nhãn giúp đặt node vào các tầng.</p></div></aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>20 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="topo-definition" data-title="Topo giữ ràng buộc: cha mẹ đứng trước con."><div class="xw-topline"></div><h2 class="xw-title-md">Topo giữ ràng buộc: <span class="xw-grad">cha mẹ đứng trước con.</span></h2><div class="fg-content"><div class="kx-definition"><b>Sắp xếp topo</b><p>Liệt kê mỗi đỉnh đúng một lần sao cho với mọi cạnh <strong>cha/mẹ → con</strong>, cha/mẹ xuất hiện trước con trong danh sách.</p></div>
+<div class="kx-definition-grid"><div class="kx-scene-wrap"><div class="kx-scene" data-scene="definition"></div></div><aside class="kx-copy"><div class="kx-kicker">ĐỌC CÙNG MỘT RÀNG BUỘC</div><h3 data-scene-title></h3><p data-narrative></p><ul><li>Đầu vào là DAG đã qua validation.</li><li>Các node độc lập có thể đổi thứ tự.</li><li>Danh sách topo chưa phải hàng thế hệ.</li></ul></aside></div>
+<div class="kx-order-band"><b>topoOrder</b><div data-definition-order class="kx-tokens"></div></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>21 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-preparation" data-title="Khi không còn cạnh đi vào, một người đã sẵn sàng."><div class="xw-topline"></div><h2 class="xw-title-md">Khi không còn cạnh đi vào, <span class="xw-grad">một người đã sẵn sàng.</span></h2><div class="fg-content"><p class="kx-lead">Ta theo dõi số cạnh chưa xử lý thay vì tìm lại mọi phụ huynh sau mỗi lượt.</p>
+<div class="kx-prep-grid"><div class="kx-prep-demo"><div class="kx-scene-label" data-scene-title></div><div data-prep-graph class="kx-mini-graph"></div><div class="kx-degree-focus"><span><span data-math="\operatorname{indeg}(P05)"></span></span><strong data-prep-degree>2</strong><p data-narrative></p></div></div>
+<aside class="kx-glossary"><article><span class="kx-symbol"><span data-math="\operatorname{indeg}(v)"></span></span><h3>Số cạnh đi vào còn lại</h3><p><i>v</i> là một người. Số đếm này thay đổi khi xử lý các cạnh; nó không phải số cha/mẹ ban đầu.</p></article><article><span class="kx-symbol">Q</span><h3>Hàng đợi FIFO</h3><p>Người vào trước được lấy ra trước. Chỉ thêm một người khi indeg vừa về 0.</p></article><article><span class="kx-symbol">topoOrder</span><h3>Danh sách kết quả</h3><p>Mỗi ID được thêm khi người đó được lấy khỏi đầu Q.</p></article></aside></div>
+<div class="kx-order-band"><b>Q · đầu → cuối</b><div class="kx-tokens" data-prep-queue></div><span class="kx-band-note" data-prep-queue-note></span></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>22 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-explainer" data-title="Chọn người sẵn sàng, cập nhật những người con."><div class="xw-topline"></div><h2 class="xw-title-md">Chọn người sẵn sàng, <span class="xw-grad">cập nhật những người con.</span></h2><div class="fg-content"><p class="kx-lead"><b>Chuẩn bị:</b> đếm indeg cho từng người; đưa P01–P04 vào Q vì indeg của họ bằng 0.</p>
+<div class="kx-lesson-grid"><ol class="kx-ordered-steps">
+<li data-lesson-step="0"><span class="kx-step-icon">↗</span><div><h3>Lấy người đầu Q và thêm vào kết quả</h3><p>Người đó không còn cạnh đi vào từ phần chưa xử lý, nên có thể đứng trước các con.</p></div></li>
+<li data-lesson-step="1"><span class="kx-step-icon">→</span><div><h3>Xét từng cạnh đi ra tới người con</h3><p>Với cạnh <code>v → c</code>, <i>c</i> là người con; xử lý cạnh làm indeg của <i>c</i> giảm một.</p></div></li>
+<li data-lesson-step="2"><span class="kx-step-icon">＋</span><div><h3>Đưa người con vừa có indeg 0 vào Q</h3><p>Thêm vào cuối hàng đợi khi mọi phụ huynh của người con ấy đã được xử lý.</p></div></li>
+<li data-lesson-step="3"><span class="kx-step-icon">↻</span><div><h3>Gỡ node đã xét hết cạnh và tiếp tục</h3><p>Lặp lại tới khi Q rỗng. Với DAG hợp lệ, mọi ID đều có mặt trong topoOrder.</p></div></li>
+</ol><aside class="kx-loop-example"><div class="kx-kicker">THEO MỘT LƯỢT XỬ LÝ P02</div><div data-loop-graph class="kx-loop-graph"></div><h3 data-scene-title></h3><p data-narrative></p><dl><dt>Q</dt><dd data-loop-queue></dd><dt>topoOrder</dt><dd data-loop-order></dd></dl></aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>23 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-trace" data-title="Theo Kahn trên đồ thị rải tự do."><div class="xw-topline"></div><h2 class="xw-title-md">Theo Kahn trên <span class="xw-grad">đồ thị rải tự do.</span></h2><div class="fg-content"><div class="kx-trace-action"><span class="kx-event-index" data-event-index></span><div><h3 data-scene-title></h3><p data-narrative></p></div><span class="kx-event-badge" data-event-badge></span></div>
+<div class="kx-trace-upper"><div class="kx-scene-wrap"><div class="kx-scene" data-scene="trace"></div></div><aside class="kx-indeg"><div class="kx-kicker">CẠNH ĐI VÀO CÒN LẠI</div><h3><span data-math="\operatorname{indeg}(v)"></span></h3><table><thead><tr><th>Người v</th><th>indeg</th><th>Trạng thái</th></tr></thead><tbody data-trace-indeg></tbody></table></aside></div>
+<div class="kx-trace-tracks"><div class="kx-order-band"><b>Q · đầu → cuối</b><div class="kx-tokens" data-trace-queue></div></div><div class="kx-order-band result"><b>topoOrder</b><div class="kx-tokens" data-trace-order></div></div></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>24 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-complexity" data-title="Chi phí tăng theo số đỉnh và số cạnh."><div class="xw-topline"></div><h2 class="xw-title-md">Chi phí tăng theo <span class="xw-grad">số đỉnh và số cạnh.</span></h2><div class="fg-content"><p class="kx-lead"><span data-math="V"></span> là tập người, <span data-math="E"></span> là tập cạnh; <code><span data-math="\lvert V\rvert"></span></code>, <code><span data-math="\lvert E\rvert"></span></code> là số phần tử. Ký hiệu <span data-math="\mathcal{O}"></span> mô tả bậc tăng của chi phí, bỏ các hệ số hằng.</p>
+<div class="kx-proof-grid"><table class="kx-cost-table"><thead><tr><th>Thao tác</th><th>Số lần thực hiện</th><th>Chi phí</th></tr></thead><tbody>
+<tr data-cost-row="0"><td><span>01</span> Khởi tạo dữ liệu cho đỉnh</td><td>Một lần cho mỗi người</td><td><span data-math="\mathcal{O}(\lvert V\rvert)"></span></td></tr>
+<tr data-cost-row="1"><td><span>02</span> Lập adjacency và indeg</td><td>Quét mỗi cạnh một lần</td><td><span data-math="\mathcal{O}(\lvert E\rvert)"></span></td></tr>
+<tr data-cost-row="2"><td><span>03</span> Đưa vào / lấy khỏi Q</td><td>Mỗi người nhiều nhất một lần cho mỗi thao tác</td><td><span data-math="\mathcal{O}(\lvert V\rvert)"></span></td></tr>
+<tr data-cost-row="3"><td><span>04</span> Xét các cạnh đi ra</td><td>Mỗi cạnh đúng một lần trong vòng lặp</td><td><span data-math="\mathcal{O}(\lvert E\rvert)"></span></td></tr>
+</tbody></table><aside class="kx-sum-proof"><div class="kx-kicker">CỘNG CÁC PHẦN VIỆC</div><div class="kx-sum-line" data-sum-line="0"><span data-math="\mathcal{O}(\lvert V\rvert)"></span></div><div class="kx-sum-line" data-sum-line="1">+ <span data-math="\mathcal{O}(\lvert E\rvert)"></span></div><div class="kx-sum-line" data-sum-line="2">+ <span data-math="\mathcal{O}(\lvert V\rvert)"></span></div><div class="kx-sum-line" data-sum-line="3">+ <span data-math="\mathcal{O}(\lvert E\rvert)"></span></div><div class="kx-sum-final" data-sum-final><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span></div><p data-narrative></p></aside></div>
+<div class="kx-memory-ledger"><b>Bộ nhớ phụ</b><span>indeg <strong><span data-math="\mathcal{O}(\lvert V\rvert)"></span></strong></span><span>adjacency <strong><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span></strong></span><span>Q + kết quả <strong><span data-math="\mathcal{O}(\lvert V\rvert)"></span></strong></span><strong class="kx-memory-total"><span data-math="\mathcal{O}(\lvert V\rvert + \lvert E\rvert)"></span></strong></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>25 / 49</span></div></section>
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-family-tree" data-title="Từ thứ tự topo đến các tầng quan hệ"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">06</div><div class="v2-eyebrow">PHẦN 06 · FAMILY TREE</div><h2 class="xw-title-md"><span class="xw-grad">Từ thứ tự topo đến các tầng quan hệ</span></h2><p class="v2-divider-lead">Thứ tự topo giữ đúng chiều cha mẹ → con; nhãn quan hệ trả lời người đó ở tầng nào so với P08.</p><p class="v2-divider-detail">Ta ghép hai nguồn thông tin, giữ một node cho mỗi người và không bỏ cạnh trực tiếp dù cạnh ấy nối qua nhiều tầng.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M120 110 Q290 185 430 250"/><path class="v2-divider-link" style="--i:1" d="M390 110 Q410 190 430 250"/><path class="v2-divider-link" style="--i:2" d="M560 110 Q570 185 610 250"/><path class="v2-divider-link" style="--i:3" d="M820 110 Q690 185 610 250"/><path class="v2-divider-link" style="--i:4" d="M430 250 Q510 350 520 430"/><path class="v2-divider-link" style="--i:5" d="M610 250 Q550 350 520 430"/><path class="v2-divider-link" style="--i:6" d="M520 430 V510"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(120 110)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(390 110)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(560 110)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(820 110)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(430 250)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(610 250)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(520 430)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>26 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="family-pipeline-overview" data-title="Mỗi bước bổ sung một loại thông tin."><div class="xw-topline"></div><h2 class="xw-title-md">Mỗi bước bổ sung <span class="xw-grad">một loại thông tin.</span></h2><div class="fg-content">
+<p class="kx-lead">Đầu vào là đồ thị hợp lệ, query và thứ tự topo. Builder dùng DP để tính các tập mức trước khi gắn nhãn.</p>
+<ol class="fv-pipeline">
+<li data-pipe-stage="0"><span>01</span><div><h3>TopologicalSorter</h3><p>Sắp toàn bộ người theo ràng buộc cha/mẹ trước con.</p><code>FamilyGraph → TopoResult</code><b>Đã có thứ tự; chưa có phạm vi hay nhãn.</b></div></li>
+<li data-pipe-stage="1"><span>02</span><div><h3>FamilyTreeBuilder</h3><p>Dùng thứ tự topo để truyền các tập mức từ target; giữ người, cạnh và mọi mức trong giới hạn.</p><code>graph + query + topo → OrderedFamilyGraph</code><b>Ví dụ P05 có relationLevels = [1, 2].</b></div></li>
+<li data-pipe-stage="2"><span>03</span><div><h3>LabelFamilyGraph</h3><p>Đổi từng mức thành nhãn dựa trên giới tính của chính người được gắn nhãn.</p><code>OrderedFamilyGraph → FamilyTreeResult</code><b>P05 MALE: [1, 2] → Bố, Ông.</b></div></li>
+<li data-pipe-stage="3"><span>04</span><div><h3>Bố trí hiển thị</h3><p>Chọn một tầng cho mỗi người, rồi đặt nhãn và vẽ lại các cạnh có trong kết quả.</p><code>FamilyTreeResult → sơ đồ theo tầng</code><b>P05 ở +2, vẫn giữ nhãn Bố và cạnh trực tiếp.</b></div></li></ol>
+<div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>27 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="family-builder-method" data-title="Tính tập mức của cha/mẹ từ các con trực tiếp"><div class="xw-topline"></div><h2 class="xw-title-md">Tính tập mức của cha/mẹ <span class="xw-grad">từ các con trực tiếp</span></h2><div class="fg-content"><div class="dp-definition"><strong>Định nghĩa</strong><p><span data-math="L(v)"></span> là tập các mức quan hệ của <span data-math="v"></span> so với target. Nếu có nhiều đường với độ dài khác nhau, <span data-math="v"></span> có thể có nhiều mức.</p></div>
+<div class="dp-method-grid"><div class="kx-scene-wrap"><div class="kx-scene-label">Ví dụ tổ tiên P08 · đọc ngược topo · bố trí DAG để minh họa</div><div class="kx-scene" data-dp-method-scene></div><div class="dp-equation" data-dp-method-equation></div></div>
+<aside><div class="dp-main-idea"><h3>Ý tưởng chính để tính tập mức</h3><p>Dựa trên ý tưởng quy nạp, ta có thể suy ra <span data-math="L(p)"></span> từ <span data-math="L(c)"></span> của các con trực tiếp <span data-math="c"></span>.</p><p>Với mỗi con, cộng <span data-math="1"></span> vào các mức trong <span data-math="L(c)"></span>, rồi hợp các mức nhận được vào tập mức của cha/mẹ <span data-math="p"></span>.</p></div><ol class="kx-ordered-steps dp-steps">
+<li data-builder-step="0"><span class="kx-step-icon">01</span><div><h3>Bắt đầu ở target</h3><p><strong>Target là P08.</strong><br>Đặt <span data-math="L(\mathrm{P08})=\{0\}"></span>. Các đỉnh còn lại bắt đầu với tập rỗng.</p></div></li>
+<li data-builder-step="1"><span class="kx-step-icon">02</span><div><h3>Truyền mức từ P08</h3><p>Từ mức <span data-math="0"></span> của P08, cập nhật thêm mức <span data-math="+1"></span> cho P05 và P07.</p></div></li>
+<li data-builder-step="2"><span class="kx-step-icon">03</span><div><h3>Hợp các mức nhận được</h3><p>P05 đã có <span data-math="+1"></span> từ P08. P07 có <span data-math="+1"></span>, nên truyền thêm <span data-math="+2"></span> lên P05.</p></div></li>
+<li data-builder-step="3"><span class="kx-step-icon">04</span><div><h3>Đọc tập mức</h3><p><span data-math="L(\mathrm{P05})=\{+1,+2\}"></span>: hai đường từ P08 lên P05 dài một và hai cạnh.</p></div></li></ol></aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>28 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="family-dp-order" data-title="Cập nhật L(v) trên mỗi cạnh"><div class="xw-topline"></div><h2 class="xw-title-md">Cập nhật <span data-math="L(v)"></span> <span class="xw-grad">trên mỗi cạnh</span></h2><div class="fg-content">
+<div class="dp-order-grid"><div class="dp-order-visual"><div class="kx-scene-wrap"><div class="kx-scene-label" data-dp-order-title></div><div class="kx-scene" data-dp-order-scene></div></div><div class="dp-order-strip"><b data-dp-order-caption></b><div data-dp-order-list></div></div></div>
+<aside class="dp-direction-cards">
+<article class="dp-direction-card" data-dp-direction="0"><h3>↓ Hậu duệ</h3><div data-math="L(c)\leftarrow L(c)\cup\{\ell-1:\ell\in L(p),\ |\ell|&lt;D\}"></div><p>Với mỗi mức hợp lệ <span data-math="\ell"></span> của cha/mẹ, thêm <span data-math="\ell-1"></span> vào tập của con.</p></article>
+<article class="dp-direction-card" data-dp-direction="1"><h3>↑ Tổ tiên</h3><div data-math="L(p)\leftarrow L(p)\cup\{\ell+1:\ell\in L(c),\ |\ell|&lt;D\}"></div><p>Với mỗi mức hợp lệ <span data-math="\ell"></span> của con, thêm <span data-math="\ell+1"></span> vào tập của cha/mẹ.</p></article>
+<ul class="dp-formula-key"><li><span data-math="p"></span> là cha/mẹ; <span data-math="c"></span> là con; <span data-math="\ell"></span> là mức đang truyền.</li><li>Với truy vấn <span data-math="k"></span> đời, <span data-math="D=k-1"></span> là số cạnh tối đa.</li></ul>
+<article class="dp-scan-card"><h3>Duyệt đỉnh như thế nào để tính tập mức của cả đồ thị?</h3>
+<p><strong>Tính tập mức của hậu duệ:</strong> Topo xếp cha/mẹ trước con, nên khi đến con, mọi cha/mẹ đã xử lý và truyền đủ các mức hợp lệ.</p>
+<p><strong>Tính tập mức của tổ tiên:</strong> Đảo thứ tự topo để con đứng trước cha/mẹ. Khi đến cha/mẹ, mọi con trực tiếp đã truyền đủ các mức hợp lệ.</p>
+</article></aside></div>
+<div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>29 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="family-builder-trace" data-title="Theo dải topo, truyền và hoàn tất từng tập mức."><div class="xw-topline"></div><h2 class="xw-title-md">Theo dải topo, <span class="xw-grad">truyền và hoàn tất từng tập mức.</span></h2><div class="fg-content"><div class="fv-case-picker" role="group" aria-label="Chọn truy vấn"><button data-family-case="full">P08 · 4 đời · Tổ tiên ↑</button><button data-family-case="desc">P01 · 4 đời · Hậu duệ ↓</button><button data-family-case="near">P08 · 2 đời · Tổ tiên ↑</button><button data-family-case="both">P05 · 3 đời · BOTH</button></div>
+<div class="dp-trace-topo"><b data-family-schedule-title></b><div data-family-schedule></div></div>
+<div class="fv-trace-grid dp-trace-grid"><div class="kx-scene-wrap"><div class="kx-scene-label">DAG bố trí sẵn để theo dõi phép tính · chưa phải gia phả đầu ra</div><div class="kx-scene" data-family-scene></div><div class="dp-equation" data-family-transfer></div></div>
+<aside class="fv-level-panel"><h3>relationLevels</h3><table><thead><tr><th>Người</th><th>Tập mức đã ghi</th></tr></thead><tbody data-family-levels></tbody></table><div class="dp-status-legend"><span>✓ Xanh: đã xong · Cam: đang xét</span></div></aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>30 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="family-label-rules" data-title="Mỗi mức và giới tính xác định một nhãn."><div class="xw-topline"></div><h2 class="xw-title-md">Mỗi mức và giới tính <span class="xw-grad">xác định một nhãn.</span></h2><div class="fg-content">
+<p class="kx-lead">Đọc giới tính của người đang được gắn nhãn. Đặt <span data-math="d = \lvert\mathrm{level}\rvert"></span>; với <span data-math="d \ge  3"></span>, <code><span data-math="\mathrm{greatDegree} = d - 2"></span></code> cho biết độ xa vượt qua ông/bà hoặc cháu.</p>
+<table class="fv-label-matrix"><thead><tr><th>Mức</th><th>MALE · Nam</th><th>FEMALE · Nữ</th><th>UNKNOWN · Chưa rõ</th></tr></thead><tbody>
+<tr data-label-rule="0"><th>0</th><td colspan="3">Bản thân <code>SELF</code> — không phụ thuộc giới tính</td></tr>
+<tr data-label-rule="1"><th>+1</th><td>Bố <code>FATHER</code></td><td>Mẹ <code>MOTHER</code></td><td>Cha/mẹ <code>PARENT</code></td></tr>
+<tr data-label-rule="2"><th>+2</th><td>Ông <code>GRANDFATHER</code></td><td>Bà <code>GRANDMOTHER</code></td><td>Ông/bà <code>GRANDPARENT</code></td></tr>
+<tr data-label-rule="3"><th>+d, <span data-math="d \ge  3"></span></th><td>Tổ tiên nam <code>GREAT_GRANDFATHER_(d−2)</code></td><td>Tổ tiên nữ <code>GREAT_GRANDMOTHER_(d−2)</code></td><td>Tổ tiên <code>GREAT_GRANDPARENT_(d−2)</code></td></tr>
+<tr data-label-rule="4"><th>−1</th><td>Con trai <code>SON</code></td><td>Con gái <code>DAUGHTER</code></td><td>Con <code>CHILD</code></td></tr>
+<tr data-label-rule="5"><th>−2</th><td>Cháu trai <code>GRANDSON</code></td><td>Cháu gái <code>GRANDDAUGHTER</code></td><td>Cháu <code>GRANDCHILD</code></td></tr>
+<tr data-label-rule="6"><th>−d, <span data-math="d \ge  3"></span></th><td>Hậu duệ nam <code>GREAT_GRANDSON_(d−2)</code></td><td>Hậu duệ nữ <code>GREAT_GRANDDAUGHTER_(d−2)</code></td><td>Hậu duệ <code>GREAT_GRANDCHILD_(d−2)</code></td></tr>
+</tbody></table>
+<div class="fv-message">Không duyệt lại graph. UNKNOWN dùng nhãn trung tính; các nhãn sắp theo <span data-math="\lvert\mathrm{level}\rvert"></span> rồi code. Query, topoOrder và cạnh giữ nguyên.</div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>31 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide" data-kahn="true" id="kahn-family-tree" data-title="Mức xa nhất quyết định tầng; mọi nhãn vẫn còn."><div class="xw-topline"></div><h2 class="xw-title-md">Mức xa nhất quyết định tầng; <span class="xw-grad">mọi nhãn vẫn còn.</span></h2><div class="fg-content">
+<p class="kx-lead">Với target P08: 0 là bản thân; +1 là cha/mẹ; +2 là ông/bà; +3 là cụ. Chọn mức có <span data-math="\lvert\mathrm{level}\rvert"></span> lớn nhất làm tầng hiển thị.</p>
+<div class="kx-main-split"><div class="kx-scene-wrap"><div class="kx-scene-label" data-scene-title></div><div class="kx-scene" data-scene="family"></div></div>
+<aside class="kx-copy"><div class="kx-rule"><b>P05 có mức +1 và +2</b><p>Đặt một node ở tầng +2. Giữ cả nhãn “Bố”, “Ông” và cạnh trực tiếp P05 → P08.</p></div>
+<div class="kx-rule blue"><b>P01/P02 có mức +2 và +3</b><p>Đặt ở +3; vẫn ghi cả nhãn ông/bà và cụ. Tầng không thay thế tập quan hệ đã tính.</p></div>
+</aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>32 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-relationship-bfs" data-title="Tổ tiên chung và bằng chứng"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">07</div><div class="v2-eyebrow">PHẦN 07 · BFS</div><h2 class="xw-title-md"><span class="xw-grad">Tổ tiên chung và bằng chứng</span></h2><p class="v2-divider-lead">Để kiểm tra quan hệ huyết thống trong phạm vi ba đời, ta tìm những tổ tiên chung của hai người.</p><p class="v2-divider-detail">BFS lần từ mỗi người lên cha mẹ, ông bà và giữ mọi đường đến tổ tiên chung làm bằng chứng.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110 125 Q250 260 390 170"/><path class="v2-divider-link" style="--i:1" d="M110 125 Q250 360 390 390"/><path class="v2-divider-link" style="--i:2" d="M390 170 Q520 270 650 170"/><path class="v2-divider-link" style="--i:3" d="M390 390 Q520 300 650 390"/><path class="v2-divider-link" style="--i:4" d="M650 170 Q770 280 825 280"/><path class="v2-divider-link" style="--i:5" d="M650 390 Q770 300 825 280"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 125)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(390 170)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(390 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(650 170)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(650 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(825 280)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>33 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-example-slide" data-kahn="true" id="relationship-input-output" data-title="Nhận FamilyGraph và hai ID, trả tổ tiên chung cùng các path."><div class="xw-topline"></div><h2 class="xw-title-md">Nhận FamilyGraph và hai ID, <span class="xw-grad">trả tổ tiên chung cùng các path.</span></h2><div class="fg-content">
+<div class="bf-picker bf-case-tabs" role="tablist" aria-label="Ví dụ Input/Output">
+ <button id="bf-example-tab-related" role="tab" aria-controls="bf-example-related" aria-selected="true" data-bf-example-tab="related">Có tổ tiên chung trong 3 đời</button>
+ <button id="bf-example-tab-unrelated" role="tab" aria-controls="bf-example-unrelated" aria-selected="false" tabindex="-1" data-bf-example-tab="unrelated">Chưa tìm thấy tổ tiên chung trong 3 đời</button>
+</div>
+<div class="bf-io-cases">
+<section id="bf-example-related" class="bf-io-panel" role="tabpanel" aria-labelledby="bf-example-tab-related" >
+ <div class="bf-stage">
+  <div class="bf-stage-title">FamilyGraph · P05 và P06</div><div class="bf-graph" data-bf-graph="io"></div>
+  <div class="bf-query bf-scope-card"><b><code>MAX_GENERATIONS = 3</code></b><p>Chương trình xét <strong>bản thân → cha mẹ → ông bà</strong>, tối đa hai cạnh từ mỗi source.</p><p>Động cơ: Luật Hôn nhân và gia đình cấm kết hôn giữa người cùng dòng máu trực hệ hoặc có họ trong phạm vi ba đời.</p><small>Luật tính đời từ người cùng gốc sinh ra; cách đếm khác phạm vi BFS của chương trình. · Điều 3 và Điều 5, Luật HN&amp;GĐ</small></div>
+ </div>
+ <aside class="bf-io-output">
+  <div class="bf-card soft-purple"><h3><code>commonAncestorIds = [P01, P02]</code></h3><p>Kết quả giữ 5 path, 6 người và 7 cạnh làm bằng chứng.</p></div>
+  <div class="bf-card soft-blue"><p><b><code>related() = true</code></b> · Có tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.</p></div>
+  <p class="bf-note bf-example-note" data-bf-example-message role="status"></p>
+  <div class="bf-source-legend"><span class="source-a">● Nguồn 1 · P05</span><span class="source-b">● Nguồn 2 · P06</span></div>
+ </aside>
+</section>
+<section id="bf-example-unrelated" class="bf-io-panel" role="tabpanel" aria-labelledby="bf-example-tab-unrelated" hidden>
+ <div class="bf-stage">
+  <div class="bf-stage-title">FamilyGraph · Q09 và Q10</div><div class="bf-graph" data-bf-case="empty" data-bf-graph="io-empty"></div>
+  <div class="bf-query bf-scope-card"><b><code>MAX_GENERATIONS = 3</code></b><p>Chương trình xét <strong>bản thân → cha mẹ → ông bà</strong>, tối đa hai cạnh từ mỗi source.</p><p>Động cơ: Luật Hôn nhân và gia đình cấm kết hôn giữa người cùng dòng máu trực hệ hoặc có họ trong phạm vi ba đời.</p><small>Luật tính đời từ người cùng gốc sinh ra; cách đếm khác phạm vi BFS của chương trình. · Điều 3 và Điều 5, Luật HN&amp;GĐ</small></div>
+ </div>
+ <aside class="bf-io-output">
+  <div class="bf-card soft-purple"><h3><code>commonAncestorIds = []</code></h3><p>Q09 và Q10 có chung cụ ở đời thứ tư.</p></div>
+  <div class="bf-card soft-pink"><p><b><code>related() = false</code></b> · Chưa tìm thấy tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.</p></div>
+  <p class="bf-note bf-example-note" data-bf-example-message role="status"></p>
+  <div class="bf-source-legend"><span class="source-a">● Nguồn 1 · Q09</span><span class="source-b">● Nguồn 2 · Q10</span></div>
+ </aside>
+</section></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>34 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-ancestor-slide bf-dictionary-slide" data-kahn="true" id="relationship-path-idea" data-title="ancestorPaths lưu gì?"><div class="xw-topline"></div><h2 class="xw-title-md"><span class="xw-grad">ancestorPaths</span> lưu gì?</h2><div class="fg-content">
+<div class="bf-concept-definition"><b>Định nghĩa</b><p class="bf-concept-lead"><code>ancestorPaths</code> là dictionary được tạo khi chạy BFS từ một source. Nó lưu tất cả các path từ source đến từng vertex mà BFS tìm được trong phạm vi ba đời, kể cả path 0 cạnh chỉ chứa chính source.</p></div>
+<div class="bf-idea-grid">
+ <div class="bf-stage"><div class="bf-stage-title">Hai path từ <code>P05</code> đến <code>P02</code></div><div class="bf-graph" data-bf-graph="idea"></div>
+  <div class="bf-line-key"><span><i></i> Nét liền · 1 cạnh</span><span><i></i> Nét đứt · 2 cạnh</span></div>
+ </div>
+ <article class="bf-card soft-purple bf-ancestor-map">
+  <h3>Một entry trong <code>ancestorPaths</code> của source <code>P05</code></h3>
+  <p class="bf-ancestor-key" data-bf-ancestor-key><b>Key</b> · ID của đỉnh ở cuối path. Trong ví dụ này, key là <code>P02</code>.</p>
+  <div class="bf-ancestor-value" data-bf-ancestor-value>
+   <p><b>Value</b> · Danh sách tất cả các path từ source <code>P05</code> đến vertex <code>P02</code> trong phạm vi ba đời.</p>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>1 cạnh</span><code>[P05, P02]</code></div>
+   <div class="bf-route-card source-a" data-bf-ancestor-route><span>2 cạnh</span><code>[P05, P03, P02]</code></div>
+  </div>
+  <p class="bf-dictionary-note"><b>Một key có thể chứa nhiều path.</b></p>
+ </article>
+</div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>35 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-proof-flow-slide" data-kahn="true" id="relationship-project-flow" data-title="Từ FamilyGraph đến RelationshipResult">
+  <div class="xw-topline"></div>
+  
+  <h2 class="xw-title-md">Từ FamilyGraph đến <span class="xw-grad">RelationshipResult</span></h2>
+  <div class="fg-content">
+    <p class="bf-flow-lead">Chạy BFS từ hai source, tìm ID tổ tiên chung rồi dùng các path tương ứng để dựng đồ thị bằng chứng.</p>
+    <div class="bf-proof-flow-grid">
+      <div class="bf-flow-pipeline">
+        <div class="bf-flow-diagram">
+          <svg class="bf-flow-wires" viewBox="0 0 1000 604" preserveAspectRatio="none" aria-hidden="true">
+            <defs><marker id="bf-pipeline-arrow" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12Z" fill="context-stroke"/></marker></defs>
+            <path data-bf-wire="index" d="M81 110 V159" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="keys" d="M81 275 V324" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="common" d="M81 440 V489" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="paths" d="M754 220 H956 Q979 220 979 243 V526 Q979 549 956 549 H755" marker-end="url(#bf-pipeline-arrow)"/>
+          </svg>
+          <ol class="bf-flow-steps">
+            <li data-bf-flow-step><span class="bf-flow-number">1</span><div><h3>Lập danh sách kề ngược</h3><code>buildParentsByChild()</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">2</span><div><h3>Chạy BFS từ hai source</h3><code>findAncestorPaths()</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">3</span><div><h3>Lấy giao và sắp xếp ID</h3><code>commonAncestorIds</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">4</span><div><h3>Dựng đồ thị bằng chứng</h3><code>RelationshipResult</code></div></li>
+          </ol>
+          <code class="bf-flow-wire-label bf-flow-index">parentsByChild</code>
+          <span class="bf-flow-wire-label bf-flow-keys"><b>Key</b> từ hai dictionary</span>
+          <code class="bf-flow-wire-label bf-flow-common">commonAncestorIds</code>
+          <span class="bf-flow-map-note"><b>Hai dictionary</b><code>ancestorPaths</code><span>Giữ cả key và value</span></span>
+        </div>
+      </div>
+      <div class="bf-stage bf-flow-visual">
+        <div class="bf-flow-stage-header">
+          <h3 data-bf-flow-title></h3>
+          <div class="bf-flow-legend"><span class="source-a">P05</span><span class="source-b">P06</span></div>
+        </div>
+        <div class="bf-flow-scene">
+          <div class="bf-graph" data-bf-graph="project"></div>
+          <div class="bf-flow-evidence-list" data-bf-flow-paths hidden aria-label="Chọn path bằng chứng"></div>
+        </div>
+        <div class="bf-flow-data">
+          <div class="bf-flow-example" data-bf-flow-view="index">
+            <code>parentsByChild[P05] =</code>
+            <span class="bf-flow-values" data-bf-flow-parents></span>
+          </div>
+          <div class="bf-flow-dictionaries bf-flow-full-maps" data-bf-flow-view="full" hidden></div>
+          <div class="bf-flow-dictionaries" data-bf-flow-view="maps" hidden></div>
+          <div class="bf-flow-result" data-bf-flow-view="result" hidden></div>
+        </div>
+        <div class="bf-flow-explainer" role="status">
+          <div data-bf-flow-explanation>
+            <b data-bf-flow-caption></b>
+            <p data-bf-flow-detail></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển pipeline">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>36 / 49</span></div>
+</section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-source-trace" data-kahn="true" id="relationship-bfs-trace" data-title="Chạy BFS từ từng nguồn."><div class="xw-topline"></div><h2 class="xw-title-md">Chạy BFS từ <span class="xw-grad">từng nguồn.</span></h2><div class="fg-content"><div class="bf-trace-tools"><div class="bf-picker" role="group" aria-label="Nguồn BFS"><button data-bf-source="P05">Nguồn 1 · P05</button><button data-bf-source="P06">Nguồn 2 · P06</button></div></div><div class="bf-trace-grid"><div class="bf-stage"><div class="bf-stage-title">FamilyGraph · cạnh cha/mẹ → con</div><div class="bf-graph" data-bf-graph="trace"></div></div><div class="bf-stage bf-tree-stage"><div class="bf-stage-title">Cây tiền tố · các nhánh đã sinh</div><div class="bf-tree" data-bf-tree="trace"></div></div><aside class="bf-map-panel"><h3>ancestorPaths</h3><div class="bf-map" data-bf-map></div><p class="bf-map-caption">Khi lấy một đường ra, ghi vào nhóm của ID cuối.</p></aside></div><div class="bf-queue-band"><b>Queue · đầu → cuối</b><div data-bf-queue></div></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>37 / 49</span></div></section>
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-sets-slide" data-kahn="true" id="relationship-ancestor-sets" data-title="Từ ancestorPaths đến tập A(s)">
+  <div class="xw-topline"></div>
+  
+  <h2 class="xw-title-md">Từ ancestorPaths đến <span class="xw-grad">tập <span data-math="A(s)"></span></span></h2>
+  <div class="fg-content">
+    <section class="bf-set-definition" aria-labelledby="bf-ancestor-definition">
+      <h3 id="bf-ancestor-definition"><span data-math="A(s)"></span></h3>
+      <div>
+        <p><strong>Tập ID mà BFS tìm được từ source <span data-math="s"></span> trong phạm vi ba đời</strong>, tính cả <span data-math="s"></span>.</p>
+        <p>BFS đi ngược từ con lên cha mẹ tối đa hai cạnh. Lấy các <strong>key</strong> của <code>ancestorPaths</code> để tạo tập.</p>
+      </div>
+    </section>
+    <div class="bf-sets-tables" data-bf-ancestor-tables></div>
+    <div class="bf-sets-summary" data-bf-ancestor-summary></div>
+    <p class="bf-note" data-bf-ancestor-status role="status"></p>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>38 / 49</span></div>
+</section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-intersection-slide" data-kahn="true" id="relationship-intersection" data-title="Lấy giao để xác định tổ tiên chung">
+  <div class="xw-topline"></div>
+  
+  <h2 class="xw-title-md">Lấy giao để <span class="xw-grad">xác định tổ tiên chung</span></h2>
+  <div class="fg-content">
+    <div class="bf-intersection-layout">
+      <div class="bf-intersection-copy">
+        <section class="bf-set-definition" aria-labelledby="bf-intersection-definition">
+          <h3 id="bf-intersection-definition"><span data-math="C=A(s_1)\cap A(s_2)"></span></h3>
+          <p><strong>Lấy những ID xuất hiện trong cả hai tập.</strong> Mỗi ID trong <span data-math="C"></span> là một tổ tiên chung trong phạm vi ba đời của truy vấn.</p>
+        </section>
+        <div class="bf-compare-rules">
+          <p><span data-math="|C|\ge 1"></span><span><strong>Ít nhất một tổ tiên chung.</strong> Xác định có quan hệ huyết thống trong phạm vi ba đời.</span></p>
+          <p><span data-math="|C|=0"></span><span><strong>Giao rỗng.</strong> Chưa tìm thấy quan hệ huyết thống trong phạm vi truy vấn, trên dữ liệu hiện có.</span></p>
+        </div>
+      </div>
+      <div class="bf-intersection-example">
+        <div class="bf-picker" role="group" aria-label="Ví dụ phép giao">
+          <button type="button" data-bf-intersection-mode="bfs" aria-pressed="true">Tiếp từ BFS · P05 và P06</button>
+          <button type="button" data-bf-intersection-mode="empty" aria-pressed="false">Ví dụ giả định · Giao rỗng</button>
+        </div>
+        <div class="bf-compare-board" data-bf-compare-board></div>
+        <p class="bf-note bf-compare-status" data-bf-compare-status role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>39 / 49</span></div>
+</section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-pair-slide" data-kahn="true" id="relationship-evidence-trace" data-title="Ghép hai path tại cùng một tổ tiên">
+  <div class="xw-topline"></div>
+  
+  <h2 class="xw-title-md">Ghép hai path <span class="xw-grad">tại cùng một tổ tiên</span></h2>
+  <div class="fg-content">
+    <div class="bf-pair-layout">
+      <div class="bf-pair-walkthrough">
+        <div class="bf-pair-lead">
+          <code data-bf-proof-shared></code>
+        </div>
+        <div class="bf-pair-sources" data-bf-proof-sources></div>
+        <section class="bf-pair-workbench" aria-label="Ghép path tại cùng ID">
+          <strong data-bf-proof-title></strong>
+          <div class="bf-pair-extract bf-graph" data-bf-proof-extract></div>
+          <p data-bf-proof-message aria-live="polite"></p>
+        </section>
+        <section class="bf-pair-result">
+          <h3>Kết quả · Đường bằng chứng</h3>
+          <ol class="bf-pair-ledger" data-bf-proof-ledger aria-label="Các cặp bằng chứng"></ol>
+        </section>
+      </div>
+      <section class="bf-pair-graph">
+        <div class="bf-pair-graph-head"><h3>Đồ thị bằng chứng</h3><span data-bf-proof-count></span></div>
+        <div class="bf-graph" data-bf-graph="evidence-trace"></div>
+        <div class="bf-pair-graph-legend"><span class="source-a">Path từ P05</span><span class="source-b">Path từ P06</span><span>Cạnh hướng cha mẹ → con</span></div>
+      </section>
+    </div>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển ghép path">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>40 / 49</span></div>
+</section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide " data-kahn="true" id="relationship-complexity" data-title="Thời gian của bộ kiểm tra quan hệ"><div class="xw-topline"></div><h2 class="xw-title-md">Thời gian của <span class="xw-grad">bộ kiểm tra quan hệ</span></h2><div class="fg-content"><p class="kx-lead"><span data-math="|V|, |E|"></span> là số người và số cạnh. Giả sử mỗi người có tối đa hai cha mẹ, BFS xét ba đời (tối đa hai cạnh).</p><div class="bf-cost-grid"><table class="bf-cost-table"><thead><tr><th>Phần việc</th><th>Số lượt cần tính</th><th>Chi phí</th></tr></thead><tbody>
+ <tr data-bf-cost="0"><td>Tìm người và lập <code>parentsByChild</code></td><td><code>findPerson()</code> quét người hai lần. <code>buildParentsByChild()</code> quét các cạnh.</td><td data-math="\mathcal{O}(|V|+|E|)"></td></tr>
+ <tr data-bf-cost="1"><td>Chạy BFS từ hai nguồn</td><td>Mỗi lượt xử lý tối đa <span data-math="1+2+4=7"></span> path, tính cả path 0 cạnh.</td><td data-math="\mathcal{O}(1)"></td></tr>
+ <tr data-bf-cost="2"><td>Lấy giao, sắp ID và gom path</td><td>Hai bảng key có tối đa 7 phần tử mỗi bảng. Số path cần gom cũng bị chặn.</td><td data-math="\mathcal{O}(1)"></td></tr>
+ <tr data-bf-cost="3"><td>Lọc đồ thị bằng chứng</td><td>Quét người và cạnh trong đồ thị gốc để giữ thứ tự ban đầu.</td><td data-math="\mathcal{O}(|V|+|E|)"></td></tr>
+ </tbody></table><aside class="bf-card soft-purple"><h3>Tổng thời gian</h3><div class="bf-total-formula" data-math="T=\mathcal{O}(|V|+|E|)"></div><p data-bf-cost-message></p></aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>41 / 49</span></div></section>
+
+<section class="slide fg-slide v2-slide kx-slide bf-slide " data-kahn="true" id="relationship-memory" data-title="Bộ nhớ và ví dụ anh chị em ruột"><div class="xw-topline"></div><h2 class="xw-title-md">Bộ nhớ và <span class="xw-grad">ví dụ anh chị em ruột</span></h2><div class="fg-content"><div class="bf-memory-grid"><div class="bf-stage"><div class="bf-stage-title">Hai anh chị em ruột có 2 cha mẹ và 4 ông bà chung</div><div class="bf-memory-numbers"><div><strong>6</strong><span>ID tổ tiên chung</span></div><div><strong>12</strong><span>path trong kết quả</span></div></div><div class="bf-memory-slots" data-bf-memory-slots></div><p class="bf-memory-caption">Mỗi nguồn sinh 7 path. Path 0 cạnh chứa X hoặc Y được giữ trong BFS. Kết quả lấy 6 path mỗi nguồn tới tổ tiên chung.</p><div class="bf-equation" data-math="6+6=12"></div></div><aside>
+ <div class="bf-card soft-purple" data-bf-memory="0"><h3>Đồ thị gốc và parentsByChild</h3><p>Đồ thị gốc chứa người và cạnh. Chỉ mục ngược giữ các tham chiếu cha mẹ theo ID con.</p><div class="bf-bound" data-math="S=\mathcal{O}(|V|+|E|)"></div></div>
+ <div class="bf-card soft-blue" data-bf-memory="1"><h3>Queue và ancestorPaths</h3><p>Với tối đa hai cha mẹ và hai cạnh, mỗi lượt lưu nhiều nhất 7 path, mỗi path tối đa 3 ID.</p><div data-math="\mathcal{O}(1)"></div></div>
+ <div class="bf-card soft-orange" data-bf-memory="2"><h3>RelationshipResult</h3><p>Số path và kích thước bằng chứng bị chặn dưới cùng giả định. Ca anh chị em này cho 8 người và 8 cạnh.</p><div data-math="\mathcal{O}(1)"></div></div>
+ </aside></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>42 / 49</span></div></section>
+<section class="slide fg-slide v2-slide v2-divider" id="chapter-query-outlook" data-title="Khi dữ liệu gia phả lớn dần"><div class="xw-topline"></div><div class="v2-divider-grid"><div class="v2-divider-copy"><div class="v2-divider-index">08</div><div class="v2-eyebrow">PHẦN 08 · HẠN CHẾ VÀ HƯỚNG PHÁT TRIỂN</div><h2 class="xw-title-md"><span class="xw-grad">Khi dữ liệu gia phả lớn dần</span></h2><p class="v2-divider-lead">Một truy vấn vài đời cần đọc bao nhiêu dữ liệu?</p><p class="v2-divider-detail">Xem chi phí khi tải cả đồ thị và cách truy xuất đúng phần dữ liệu cần xử lý.</p></div><div class="v2-divider-visual"><svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true"><defs><linearGradient id="divider-line-08" x1="0" x2="1"><stop stop-color="var(--accent-2)"/><stop offset=".55" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-3)"/></linearGradient></defs><g class="divider-links"><path class="v2-divider-link" style="--i:0" d="M110,286 Q200 187 290,160"/><path class="v2-divider-link" style="--i:1" d="M110,286 Q205 302 300,390"/><path class="v2-divider-link" style="--i:2" d="M290,160 Q392.5 154 495,220"/><path class="v2-divider-link" style="--i:3" d="M300,390 Q397.5 269 495,220"/><path class="v2-divider-link" style="--i:4" d="M495,220 Q587.5 131.5 680,115"/><path class="v2-divider-link" style="--i:5" d="M495,220 Q597.5 251.5 700,355"/><path class="v2-divider-link" style="--i:6" d="M680,115 Q757.5 141.5 835,240"/><path class="v2-divider-link" style="--i:7" d="M700,355 Q767.5 261.5 835,240"/></g><g class="divider-nodes"><g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g><g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g></g></svg><span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span></div></div><div class="xw-footer"><span>43 / 49</span></div></section>
+
+<section class="slide fg-slide kx-slide fg-outlook" id="query-limitations" data-title="Truy vấn vài đời vẫn phải tải cả đồ thị">
+  <h2 class="xw-title-md">Truy vấn vài đời <span class="xw-grad">vẫn phải tải cả đồ thị</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Một truy vấn gia phả thường chỉ cần một số ít người và quan hệ. Đầu vào hiện tại vẫn là toàn bộ tập đỉnh và tập cạnh.</p>
+    <div class="fg-outlook-steps" aria-label="Luồng xử lý hiện tại">
+      <article><h3>Tải toàn bộ dữ liệu</h3><p>Đưa tất cả người và quan hệ cha mẹ – con vào bộ nhớ.</p></article>
+      <span aria-hidden="true">→</span>
+      <article><h3>Tiền xử lý cả đồ thị</h3><p>Lập danh sách kề và tiền xử lý với chi phí <span data-math="\mathcal O(V+E)"></span>.</p></article>
+      <span aria-hidden="true">→</span>
+      <article><h3>Trả gia phả vài đời</h3><p>Kết quả chỉ chứa những người và quan hệ thuộc phạm vi truy vấn.</p></article>
+    </div>
+    <div class="fg-outlook-note"><strong>Khi dữ liệu lên đến hàng triệu thành viên</strong><p>Mỗi truy vấn vẫn phải truyền nhiều dữ liệu, dùng thêm bộ nhớ và dành thời gian xử lý những quan hệ nằm ngoài phạm vi cần xem.</p></div>
+  </div>
+  <div class="xw-footer"><span>44 / 49</span></div>
+</section>
+
+<section class="slide fg-slide kx-slide fg-outlook" id="query-database-schema" data-db-lesson data-title="Cơ sở dữ liệu lưu người và quan hệ như thế nào?">
+  <h2 class="xw-title-md">Cơ sở dữ liệu lưu <span class="xw-grad">người và quan hệ</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Mỗi dòng trong <code>PERSON</code> là một đỉnh. Mỗi dòng trong <code>PARENT_CHILD</code> là một cạnh từ cha/mẹ đến con.</p>
+    <div class="fg-db-schema">
+      <article class="fg-db-panel">
+        <h3><code>PERSON</code></h3>
+        <table class="fg-db-table">
+          <thead><tr><th>ID · khóa chính</th><th>Name</th><th>Gender</th></tr></thead>
+          <tbody><tr><td>A</td><td>An</td><td>Nữ</td></tr><tr><td>B</td><td>Bình</td><td>Nam</td></tr><tr><td>C</td><td>Chi</td><td>Nữ</td></tr><tr><td>D</td><td>Dũng</td><td>Nam</td></tr><tr><td>E</td><td>Em</td><td>Nữ</td></tr><tr><td>F</td><td>Phong</td><td>Nam</td></tr></tbody>
+        </table>
+      </article>
+      <div class="fg-db-relation">←<small>Hai khóa ngoại<br>trỏ về <code>PERSON.ID</code></small></div>
+      <article class="fg-db-panel">
+        <h3><code>PARENT_CHILD</code></h3>
+        <table class="fg-db-table">
+          <thead><tr><th>ParentID</th><th>ChildID</th></tr></thead>
+          <tbody><tr><td>B</td><td>A</td></tr><tr><td>C</td><td>A</td></tr><tr><td>D</td><td>B</td></tr><tr><td>E</td><td>B</td></tr><tr><td>E</td><td>C</td></tr><tr><td>F</td><td>C</td></tr></tbody>
+        </table>
+      </article>
+      <article class="fg-db-panel">
+        <h3>Đồ thị lưu trong hai bảng</h3>
+        <svg class="fg-db-graph" viewBox="0 0 400 284" role="img" aria-label="D và E trỏ tới B, E và F trỏ tới C, B và C trỏ tới A">
+          <g class="fg-db-edges">
+            <path data-db-edge="DB" d="M56 65 C56 90 96 88 96 108"/>
+            <path data-db-edge="EB" d="M185 65 C185 92 124 87 124 108"/>
+            <path data-db-edge="EC" d="M215 65 C215 92 276 87 276 108"/>
+            <path data-db-edge="FC" d="M344 65 C344 90 304 88 304 108"/>
+            <path data-db-edge="BA" d="M110 158 C110 191 186 185 186 221"/>
+            <path data-db-edge="CA" d="M290 158 C290 191 214 185 214 221"/>
+          </g>
+          <g class="fg-db-nodes">
+            <g data-db-person="D" transform="translate(56 40)"><g class="kahn-node-visual"><rect/><text y="-1">D · Dũng</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="E" transform="translate(200 40)"><g class="kahn-node-visual"><rect/><text y="-1">E · Em</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+            <g data-db-person="F" transform="translate(344 40)"><g class="kahn-node-visual"><rect/><text y="-1">F · Phong</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="B" transform="translate(110 133)"><g class="kahn-node-visual"><rect/><text y="-1">B · Bình</text><text class="fg-db-sex" y="15">Nam</text></g></g>
+            <g data-db-person="C" transform="translate(290 133)"><g class="kahn-node-visual"><rect/><text y="-1">C · Chi</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+            <g data-db-person="A" transform="translate(200 246)"><g class="kahn-node-visual"><rect/><text y="-1">A · An</text><text class="fg-db-sex" y="15">Nữ</text></g></g>
+          </g>
+        </svg>
+      </article>
+    </div>
+    <div class="fg-outlook-note"><strong>Tìm tổ tiên của A trong tối đa 2 cạnh</strong><p data-db-status aria-live="polite">Hai cột ID trong bảng cạnh cùng tham chiếu đến PERSON.ID.</p></div>
+  </div>
+  <div class="xw-footer"><span>45 / 49</span></div>
+</section>
+
+<section class="slide fg-slide kx-slide fg-outlook" id="query-recursive-sql" data-db-lesson data-title="Kỹ thuật truy vấn Recursive CTE">
+  <h2 class="xw-title-md">Kỹ thuật truy vấn <span class="xw-grad">Recursive CTE</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Ví dụ PostgreSQL · Tìm tổ tiên của <code>A</code> trong tối đa <code><span data-math="k = 2"></span></code> cạnh.</p>
+    <div class="fg-db-columns fg-db-cte">
+      <pre class="fg-db-sql"><code>WITH RECURSIVE
+<mark data-db-step="0">params(root_id, max_depth) AS (
+    VALUES ('A'::text, 2)
+),</mark>
+reached(person_id, depth) AS (
+    <mark data-db-step="0">SELECT p.id, 0
+    FROM person AS p JOIN params AS cfg ON p.id = cfg.root_id</mark>
+    <mark data-db-step="3">UNION</mark>
+    <mark data-db-step="1 2">SELECT e.parent_id, r.depth + 1
+    FROM reached AS r
+    JOIN parent_child AS e ON e.child_id = r.person_id</mark>
+    CROSS JOIN params AS cfg
+    <mark data-db-step="4">WHERE r.depth &lt; cfg.max_depth</mark>
+)
+<mark data-db-step="5">SELECT DISTINCT e.parent_id, e.child_id
+FROM reached AS r
+JOIN parent_child AS e ON e.child_id = r.person_id
+CROSS JOIN params AS cfg
+WHERE r.depth &lt; cfg.max_depth;</mark></code></pre>
+      <div class="fg-db-query-visual">
+        <article class="fg-db-panel fg-db-query-result">
+          <div>
+            <h3>Đồ thị tổ tiên của A</h3>
+            <div data-db-graph-copy></div>
+          </div>
+          <div class="fg-db-result-table">
+            <h3>Kết quả truy vấn</h3>
+            <p data-db-result-wait>Bảng cạnh sẽ hiện sau khi các vòng lặp kết thúc.</p>
+            <table class="fg-db-table" data-db-query-rows hidden>
+              <thead><tr><th>parent_id</th><th>child_id</th></tr></thead>
+              <tbody>
+                <tr data-db-result-edge="BA"><td>B</td><td>A</td></tr>
+                <tr data-db-result-edge="CA"><td>C</td><td>A</td></tr>
+                <tr data-db-result-edge="DB"><td>D</td><td>B</td></tr>
+                <tr data-db-result-edge="EB"><td>E</td><td>B</td></tr>
+                <tr data-db-result-edge="EC"><td>E</td><td>C</td></tr>
+                <tr data-db-result-edge="FC"><td>F</td><td>C</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <div class="fg-db-explain fg-db-walkthrough fg-db-current-step">
+        <article class="fg-db-panel" data-db-step="0">
+          <h3>Khởi tạo · Lớp 0</h3>
+          <p>Đặt <code><span data-math="k = 2"></span></code>. Bảng làm việc bắt đầu với <code>(A, 0)</code>.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="1">
+          <h3>Vòng 1 · Từ A lên B và C</h3>
+          <p><code>JOIN</code> tra <code>child_id = A</code>. Hai trạng thái <code>(B, 1)</code> và <code>(C, 1)</code> trở thành đầu vào vòng 2.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="2">
+          <h3>Vòng 2 · Các dòng do JOIN sinh ra</h3>
+          <p>Từ B có <code>(D, 2)</code>, <code>(E, 2)</code>. Từ C có <code>(E, 2)</code>, <code>(F, 2)</code>. Có 4 dòng trước khi gộp.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="3">
+          <h3>Vòng 2 · UNION hai tập kết quả</h3>
+          <div class="fg-db-merge"><span><small>Qua B</small><code>{(D, 2), (E, 2)}</code></span><span>∪</span><span><small>Qua C</small><code>{(E, 2), (F, 2)}</code></span></div>
+          <p data-db-merge-result><strong>Sau UNION</strong> <code>{(D, 2), (E, 2), (F, 2)}</code></p>
+        </article>
+        <article class="fg-db-panel" data-db-step="4">
+          <h3>Vòng 3 · Không còn dòng để mở rộng</h3>
+          <p>Ba trạng thái ở lớp 2 đều không thỏa <code>depth &lt; 2</code>. Vòng 3 trả tập rỗng và CTE dừng.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="5">
+          <h3>Kết quả · Đọc lại 6 cạnh từ bảng gốc</h3>
+          <p>Tra các cạnh vào A, B và C. <code>DISTINCT</code> gộp theo cặp cha/mẹ – con, nên giữ cả hai cạnh của E.</p>
+        </article>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="xw-footer"><span>46 / 49</span></div>
+</section>
+
+<section class="slide fg-slide kx-slide fg-outlook" id="query-round-trips" data-db-lesson data-title="Giảm số lượt gọi qua mạng">
+  <h2 class="xw-title-md">Giảm số lượt gọi <span class="xw-grad">qua mạng</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Một lần gửi truy vấn, mở rộng nhiều lớp ngay trong database.</p>
+    <div class="fg-db-explain fg-db-network">
+      <article class="fg-db-panel" data-db-step="1">
+        <h3>BFS tại ứng dụng · 2 lượt với <span data-math="k = 2"></span></h3>
+        <div class="fg-db-lane"><b data-db-app>Ứng dụng</b><div><span>Tra A →</span><span>← B, C</span><span>Tra B, C →</span><span>← D, E, F</span></div><b data-db-server>Database</b></div>
+      </article>
+      <article class="fg-db-panel" data-db-step="2">
+        <h3>Recursive CTE · 1 lượt với <span data-math="k = 2"></span></h3>
+        <div class="fg-db-lane"><b data-db-app>Ứng dụng</b><div><span>Gửi A và k →</span><span>← Đồ thị con</span></div><b data-db-server>Database <small>A → {B, C} → {D, E, F}</small></b></div>
+      </article>
+    </div>
+    <div class="fg-outlook-note">
+      <strong>Ít lượt trao đổi hơn, phần truy xuất vẫn chạy trong database</strong>
+      <p>Nối bảng và loại trùng dùng CPU, các lớp đang duyệt cần bộ nhớ, dữ liệu trung gian lớn có thể phát sinh I/O. Đo thời gian thực tế và kế hoạch thực thi trên dữ liệu dự án.</p>
+    </div>
+  </div>
+  <div class="xw-footer"><span>47 / 49</span></div>
+</section>
+
+<section class="slide fg-slide kx-slide fg-outlook" id="query-subgraph-cost" data-title="Chi phí xử lý theo kích thước đồ thị con">
+  <h2 class="xw-title-md">Chi phí xử lý theo <span class="xw-grad">kích thước đồ thị con</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead"><span data-math="V,E"></span> là số đỉnh và số cạnh của toàn đồ thị. <span data-math="V',E'"></span> là số đỉnh và số cạnh trong phạm vi truy vấn. <span data-math="k"></span> là số đời được yêu cầu.</p>
+    <table class="bf-cost-table fg-outlook-table">
+      <thead><tr><th>Tiêu chí</th><th>Hiện tại</th><th>Sau cải tiến</th></tr></thead>
+      <tbody>
+        <tr><td>Dữ liệu đầu vào</td><td>Toàn bộ đồ thị</td><td>Đồ thị con liên quan</td></tr>
+        <tr><td>Sắp xếp topo</td><td data-math="\mathcal O(V+E)"></td><td data-math="\mathcal O(V'+E')"></td></tr>
+        <tr><td>Quy hoạch động</td><td data-math="\mathcal O(V+kE)"></td><td data-math="\mathcal O(V'+kE')"></td></tr>
+        <tr><td>Bộ nhớ</td><td data-math="\mathcal O(kV+E)"></td><td data-math="\mathcal O(kV'+E')"></td></tr>
+      </tbody>
+    </table>
+    <div class="fg-outlook-note"><strong>Mục tiêu là xử lý theo phạm vi truy vấn</strong><p>Các cận sau cải tiến chỉ tính phần thuật toán sau khi có đồ thị con. Chi phí truy xuất từ cơ sở dữ liệu cần được tính riêng.</p></div>
+  </div>
+  <div class="xw-footer"><span>48 / 49</span></div>
+</section>
+
+<section class="slide fg-slide v2-slide v2-divider" id="closing-thanks" data-title="Cảm ơn đã lắng nghe">
+  <div class="v2-divider-grid">
+    <div class="v2-divider-copy">
+      <h2 class="xw-title-md"><span class="xw-grad">Cảm ơn đã lắng nghe</span></h2>
+      <p class="v2-divider-lead">Nhóm xin cảm ơn thầy cô và các bạn.</p>
+    </div>
+    <div class="v2-divider-visual">
+      <svg class="v2-divider-graph" viewBox="0 0 940 560" aria-hidden="true">
+        <g class="divider-links">
+          <path class="v2-divider-link" style="--i:0" d="M110 286 Q200 187 290 160"/>
+          <path class="v2-divider-link" style="--i:1" d="M110 286 Q205 302 300 390"/>
+          <path class="v2-divider-link" style="--i:2" d="M290 160 Q392 154 495 220"/>
+          <path class="v2-divider-link" style="--i:3" d="M300 390 Q397 269 495 220"/>
+          <path class="v2-divider-link" style="--i:4" d="M495 220 Q587 131 680 115"/>
+          <path class="v2-divider-link" style="--i:5" d="M495 220 Q598 251 700 355"/>
+          <path class="v2-divider-link" style="--i:6" d="M680 115 Q757 141 835 240"/>
+          <path class="v2-divider-link" style="--i:7" d="M700 355 Q768 261 835 240"/>
+        </g>
+        <g class="divider-nodes">
+          <g style="--i:0" transform="translate(110 286)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:1" transform="translate(290 160)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:2" transform="translate(300 390)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:3" transform="translate(495 220)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:4" transform="translate(680 115)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:5" transform="translate(700 355)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+          <g style="--i:6" transform="translate(835 240)"><circle r="22"/><circle class="divider-node-core" r="6"/></g>
+        </g>
+      </svg>
+      <span class="v2-divider-orbit orbit-a"></span><span class="v2-divider-orbit orbit-b"></span><span class="v2-divider-glow"></span>
+    </div>
+  </div>
+  <div class="xw-footer"><span>49 / 49</span></div>
+</section>
+</div>
+<nav id="fg-presentation-controls" class="fg-nav" aria-label="Trình chiếu và minh họa">
+  <span id="fg-motion-status" role="status" aria-live="polite">Sẵn sàng</span>
+  <button data-nav="prev" aria-label="Slide trước">←</button>
+  <span id="fg-v2-control-slot" class="fg-v2-control-slot"></span>
+  <button data-motion="play">▶ Phát minh họa</button>
+  <button data-motion="replay" aria-label="Bắt đầu lại minh họa" title="Bắt đầu lại minh họa">↺</button>
+  <button data-motion="finish">Hiện đầy đủ</button>
+  <button data-nav="overview">Mục lục</button>
+  <button data-nav="next" aria-label="Slide sau">→</button>
+  <button data-nav-toggle="hide" aria-label="Ẩn thanh điều khiển" title="Ẩn thanh điều khiển (H)">Ẩn · H</button>
+</nav>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="math-content.js"></script>
+<script src="family-data.js"></script>
+<script src="opening.js"></script>
+<script src="slide-aliases.js"></script>
+<script src="presentation.js"></script>
+<script src="motion.js"></script>
+<script src="dfs-data.js"></script>
+<script src="dfs-trace.js"></script>
+<script src="assets/fx/_util.js"></script>
+<script src="assets/fx/confetti-cannon.js"></script>
+<script src="input-flow.js"></script>
+<script src="kahn-data.js"></script>
+<script src="family-view-data.js"></script>
+<script src="kahn-section.js"></script>
+<script src="family-view-section.js"></script>
+<script src="dfs-lessons.js"></script>
+<script src="bfs-data.js"></script>
+<script src="bfs-section.js"></script>
+<script src="outlook.js"></script>
+<script src="section-v2.js"></script>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

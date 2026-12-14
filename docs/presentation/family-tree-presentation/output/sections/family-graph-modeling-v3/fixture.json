@@ -1,0 +1,57 @@
+{
+  "kind": "Approved synthetic fixture; contract illustration, not Java execution",
+  "persons": [
+    {
+      "id": "A",
+      "gender": "MALE"
+    },
+    {
+      "id": "B",
+      "gender": "FEMALE"
+    },
+    {
+      "id": "C",
+      "gender": "MALE"
+    },
+    {
+      "id": "D",
+      "gender": "FEMALE"
+    },
+    {
+      "id": "E",
+      "gender": "UNKNOWN"
+    },
+    {
+      "id": "F",
+      "gender": "UNKNOWN"
+    }
+  ],
+  "edges": [
+    [
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "A",
+      "D"
+    ],
+    [
+      "B",
+      "D"
+    ],
+    [
+      "C",
+      "E"
+    ]
+  ],
+  "genderApproval": "User selected A/C MALE; B/D FEMALE; E/F UNKNOWN in this turn",
+  "sources": {
+    "approvedPlan": "Latest G1–G4 in conversation, explicitly approved by user on 2026-10-22",
+    "modelContract": "docs/contracts/model-contract.md"
+  },
+  "businessCriterion": "Kiểm tra hôn nhân cận huyết theo tiêu chí tổ tiên chung trong phạm vi ba đời của project"
+}

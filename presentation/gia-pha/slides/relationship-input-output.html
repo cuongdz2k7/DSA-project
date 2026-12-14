@@ -1,0 +1,30 @@
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-example-slide" data-kahn="true" id="relationship-input-output" data-title="Nhận FamilyGraph và hai ID, trả tổ tiên chung cùng các path."><div class="xw-topline"></div><div class="xw-topbar"><div class="xw-tag"><span class="dot"></span>40 · BÀI TOÁN CON · INPUT / OUTPUT</div><div class="xw-page">FAMILYGRAPH / BFS & EVIDENCE</div></div><h2 class="xw-title-md">Nhận FamilyGraph và hai ID, <span class="xw-grad">trả tổ tiên chung cùng các path.</span></h2><div class="fg-content">
+<div class="bf-picker bf-case-tabs" role="tablist" aria-label="Ví dụ Input/Output">
+ <button id="bf-example-tab-related" role="tab" aria-controls="bf-example-related" aria-selected="true" data-bf-example-tab="related">Có tổ tiên chung trong 3 đời</button>
+ <button id="bf-example-tab-unrelated" role="tab" aria-controls="bf-example-unrelated" aria-selected="false" tabindex="-1" data-bf-example-tab="unrelated">Chưa tìm thấy tổ tiên chung trong 3 đời</button>
+</div>
+<div class="bf-io-cases">
+<section id="bf-example-related" class="bf-io-panel" role="tabpanel" aria-labelledby="bf-example-tab-related" >
+ <div class="bf-stage">
+  <div class="bf-stage-title">FamilyGraph · P05 và P06</div><div class="bf-graph" data-bf-graph="io"></div>
+  <div class="bf-query bf-scope-card"><b><code>MAX_GENERATIONS = 3</code></b><p>Chương trình xét <strong>bản thân → cha mẹ → ông bà</strong>, tối đa hai cạnh từ mỗi source.</p><p>Động cơ: Luật Hôn nhân và gia đình cấm kết hôn giữa người cùng dòng máu trực hệ hoặc có họ trong phạm vi ba đời.</p><small>Luật tính đời từ người cùng gốc sinh ra; cách đếm khác phạm vi BFS của chương trình. · Điều 3 và Điều 5, Luật HN&amp;GĐ</small></div>
+ </div>
+ <aside class="bf-io-output">
+  <div class="bf-card soft-purple"><h3><code>commonAncestorIds = [P01, P02]</code></h3><p>Kết quả giữ 5 path, 6 người và 7 cạnh làm bằng chứng.</p></div>
+  <div class="bf-card soft-blue"><p><b><code>related() = true</code></b> · Có tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.</p></div>
+  <p class="bf-note bf-example-note" data-bf-example-message role="status"></p>
+  <div class="bf-source-legend"><span class="source-a">● Nguồn 1 · P05</span><span class="source-b">● Nguồn 2 · P06</span></div>
+ </aside>
+</section>
+<section id="bf-example-unrelated" class="bf-io-panel" role="tabpanel" aria-labelledby="bf-example-tab-unrelated" hidden>
+ <div class="bf-stage">
+  <div class="bf-stage-title">FamilyGraph · Q09 và Q10</div><div class="bf-graph" data-bf-case="empty" data-bf-graph="io-empty"></div>
+  <div class="bf-query bf-scope-card"><b><code>MAX_GENERATIONS = 3</code></b><p>Chương trình xét <strong>bản thân → cha mẹ → ông bà</strong>, tối đa hai cạnh từ mỗi source.</p><p>Động cơ: Luật Hôn nhân và gia đình cấm kết hôn giữa người cùng dòng máu trực hệ hoặc có họ trong phạm vi ba đời.</p><small>Luật tính đời từ người cùng gốc sinh ra; cách đếm khác phạm vi BFS của chương trình. · Điều 3 và Điều 5, Luật HN&amp;GĐ</small></div>
+ </div>
+ <aside class="bf-io-output">
+  <div class="bf-card soft-purple"><h3><code>commonAncestorIds = []</code></h3><p>Q09 và Q10 có chung cụ ở đời thứ tư.</p></div>
+  <div class="bf-card soft-pink"><p><b><code>related() = false</code></b> · Chưa tìm thấy tổ tiên chung trong phạm vi ba đời trên dữ liệu hiện có.</p></div>
+  <p class="bf-note bf-example-note" data-bf-example-message role="status"></p>
+  <div class="bf-source-legend"><span class="source-a">● Nguồn 1 · Q09</span><span class="source-b">● Nguồn 2 · Q10</span></div>
+ </aside>
+</section></div><div class="v2-controls kx-controls" role="group" aria-label="Điều khiển BFS"><button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button><label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output></div></div><div class="xw-footer"><span>BFS · tổ tiên trong ba đời</span><span>40 / 49</span></div></section>

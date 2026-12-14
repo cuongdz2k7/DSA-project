@@ -1,0 +1,2705 @@
+{
+  "inventory": [
+    {
+      "id": "fg-motivation",
+      "nodes": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P01 · Nam · MALEP01Nam"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P02 · Hoa · FEMALEP02Nữ"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P03 · Bình · MALEP03Nam"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P04 · Lan · FEMALEP04Nữ"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P05 · Mai · FEMALEP05Nữ"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node is-active",
+            "label": "P06 · Minh · MALEP06NamMinh"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node is-active",
+            "label": "P07 · An · FEMALEP07NữAn"
+          },
+          {
+            "tag": "g",
+            "cls": "fg-node",
+            "label": "P08 · Bảo · UNKNOWNP08Chưa rõ"
+          }
+        ]
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-multihop",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-input",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-family-query",
+      "nodes": {
+        "total": 1,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-common-query",
+      "nodes": {
+        "total": 5,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-graph-model",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-model",
+      "nodes": {
+        "total": 1,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-direction",
+      "nodes": {
+        "total": 2,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-dag",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-not-tree",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-adjacency",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "fg-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-memory",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 2,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-ready",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-input-validation",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-pipeline-overview",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-parse-structure",
+      "nodes": {
+        "total": 13,
+        "missing": [
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "PARSE · đọc cấu trúc"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "1. Số lượng"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "2. ID không trùng"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "3. Token giới tính"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "4. ID tham chiếu"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "5. Cạnh không trùng"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "6. Không self-parent"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "7. Không chu trình"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "8. Giới tính phụ huynh"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "9. Điều kiện query"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "NORMALIZE · chuyển kiểu"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "SUCCESS"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gate",
+            "label": "FAIL"
+          }
+        ]
+      },
+      "edges": {
+        "total": 13,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "v2-gate-wire",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "nodes": {
+        "total": 3,
+        "missing": [
+          {
+            "tag": "g",
+            "cls": "v2-gender-node parent-a",
+            "label": "P01MALE"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gender-node parent-b",
+            "label": "P02FEMALE"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-gender-node child",
+            "label": "P03UNKNOWN"
+          }
+        ]
+      },
+      "edges": {
+        "total": 2,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "v2-gender-inspector",
+            "label": "Phụ huynh đầu tiên của P03Người conMALEFEMALE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "input-normalize-model",
+      "nodes": {
+        "total": 6,
+        "missing": [
+          {
+            "tag": "g",
+            "cls": "v2-node is-on",
+            "label": "ParsedPersongenderToken: \"MALE\" → Gender.MALE"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-node",
+            "label": "ParsedParentChildEdgeP01 → P03, P02 → P03"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-node",
+            "label": "ParsedQuery[\"P03\", \"2\", \"ANCESTORS\"]"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-node",
+            "label": "FamilyGraphPerson[] + ParentChildEdge[]"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-node",
+            "label": "FamilyTreeQuerytargetId: P03 · numberOfGenera"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-node",
+            "label": "NormalizedInputgraph + query"
+          }
+        ]
+      },
+      "edges": {
+        "total": 5,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-three-states",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "nodes": {
+        "total": 9,
+        "missing": [
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "A"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "B"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "C"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "D"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "E"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "F"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "G"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "H"
+          },
+          {
+            "tag": "g",
+            "cls": "v2-dfs-node UNVISITED",
+            "label": "I"
+          }
+        ]
+      },
+      "edges": {
+        "total": 11,
+        "missing": []
+      },
+      "cards": {
+        "total": 10,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "AChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "BChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "CChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "DChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "EChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "FChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "GChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "HChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-state UNVISITED",
+            "label": "IChưa vào"
+          },
+          {
+            "tag": "DIV",
+            "cls": "v2-rule",
+            "label": "INITBắt đầu tại ATất cả đỉnh chưa được khám p"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapter-kahn",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-motivation",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 2,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "kx-rule",
+            "label": "Một người, một nodeNgười có nhiều mức quan hệ"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-rule blue",
+            "label": "Ba phần cùng tạo bố cụcThứ tự topo giữ cha mẹ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "topo-definition",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge is-active",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 1,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "kx-order-band",
+            "label": "topoOrderP01NamP02NữP03NamP04NữP05NamP06NữP07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahn-preparation",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 2,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-mini-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-mini-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 4,
+        "missing": [
+          {
+            "tag": "ARTICLE",
+            "cls": "",
+            "label": "indeg(v)Số cạnh đi vào còn lạiv là một người."
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "",
+            "label": "QHàng đợi FIFONgười vào trước được lấy ra trư"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "",
+            "label": "topoOrderDanh sách kết quảMỗi ID được thêm kh"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-order-band",
+            "label": "Q · đầu → cuốiP01NamP02NữP03NamP04NữKhởi tạo "
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahn-explainer",
+      "nodes": {
+        "total": 2,
+        "missing": []
+      },
+      "edges": {
+        "total": 1,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-mini-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 5,
+        "missing": [
+          {
+            "tag": "LI",
+            "cls": "is-current",
+            "label": "↗Lấy người đầu Q và thêm vào kết quảNgười đó "
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "→Xét từng cạnh đi ra tới người conVới cạnh v "
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "＋Đưa người con vừa có indeg 0 vào QThêm vào c"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "↻Gỡ node đã xét hết cạnh và tiếp tụcLặp lại t"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahn-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 3,
+        "missing": [
+          {
+            "tag": "ASIDE",
+            "cls": "kx-indeg",
+            "label": "CẠNH ĐI VÀO CÒN LẠIindeg(v)Người vindegTrạng "
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-order-band",
+            "label": "Q · đầu → cuối∅"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-order-band result",
+            "label": "topoOrder∅"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahn-complexity",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": [
+          {
+            "tag": "TR",
+            "cls": "is-current is-counted",
+            "label": "01 Khởi tạo dữ liệu cho đỉnhMột lần cho mỗi n"
+          },
+          {
+            "tag": "TR",
+            "cls": "",
+            "label": "02 Lập adjacency và indegQuét mỗi cạnh một lầ"
+          },
+          {
+            "tag": "TR",
+            "cls": "",
+            "label": "03 Đưa vào / lấy khỏi QMỗi người nhiều nhất m"
+          },
+          {
+            "tag": "TR",
+            "cls": "",
+            "label": "04 Xét các cạnh đi raMỗi cạnh đúng một lần tr"
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "kx-sum-proof",
+            "label": "CỘNG CÁC PHẦN VIỆCO(|V|)+ O(|E|)+ O(|V|)+ O(|"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-memory-ledger",
+            "label": "Bộ nhớ phụindeg O(|V|)adjacency O(|V| + |E|)Q"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapter-family-tree",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-pipeline-overview",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 4,
+        "missing": [
+          {
+            "tag": "LI",
+            "cls": "is-current",
+            "label": "01TopologicalSorterSắp toàn bộ người theo ràn"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "02FamilyTreeBuilderTừ target, duyệt đúng hướn"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "03LabelFamilyGraphĐổi từng mức thành nhãn dựa"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "04Bố trí hiển thịChọn một tầng cho mỗi người,"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-builder-method",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 7,
+        "missing": [
+          {
+            "tag": "LI",
+            "cls": "is-current",
+            "label": "◎Khởi tạo target và giới hạnVới k đời, đặt D "
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "↕Chọn đúng hướng để mở rộngANCESTORS tra cha/"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "＋Lưu cạnh và mức vừa tìm đượcTừ (v, ℓ), đi tớ"
+          },
+          {
+            "tag": "LI",
+            "cls": "",
+            "label": "⊣Dừng ở biên, rồi tạo graph kết quảTrạng thái"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-rule",
+            "label": "Vì sao cần (ID, level)?P08 ← P05 cho mức +1; "
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-rule blue",
+            "label": "ℓ là level của trạng thái đang xét|ℓ| là số c"
+          },
+          {
+            "tag": "UL",
+            "cls": "",
+            "label": "Lưu cạnh trước khi kiểm tra trạng thái trùng "
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-builder-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 1,
+        "missing": [
+          {
+            "tag": "ASIDE",
+            "cls": "fv-level-panel",
+            "label": "relationLevelsNgườiMức đã ghiP01 Nam—P02 Nữ—P"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-label-rules",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "fv-message",
+            "label": "Không duyệt lại graph. UNKNOWN dùng nhãn trun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-label-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 3,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "",
+            "label": "+2→ÔngGRANDFATHER"
+          },
+          {
+            "tag": "DIV",
+            "cls": "",
+            "label": "+3→Cụ ôngGREAT_GRANDFATHER_1greatDegree = 1"
+          },
+          {
+            "tag": "DIV",
+            "cls": "fv-message",
+            "label": "Chuyển từng người theo topoOrder đã lọc; quer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahn-family-tree",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": [
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          },
+          {
+            "tag": "path",
+            "cls": "kx-edge",
+            "label": ""
+          }
+        ]
+      },
+      "cards": {
+        "total": 2,
+        "missing": [
+          {
+            "tag": "DIV",
+            "cls": "kx-rule",
+            "label": "P05 có mức +1 và +2Đặt một node ở tầng +2. Gi"
+          },
+          {
+            "tag": "DIV",
+            "cls": "kx-rule blue",
+            "label": "P01/P02 có mức +2 và +3Đặt ở +3; vẫn ghi cả n"
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "missing": [
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P01 · Nam · MALEP01Nam"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P02 · Hoa · FEMALEP02Nữ"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P03 · Bình · MALEP03Nam"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P04 · Lan · FEMALEP04Nữ"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P05 · Mai · FEMALEP05Nữ"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node is-active",
+      "label": "P06 · Minh · MALEP06NamMinh"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node is-active",
+      "label": "P07 · An · FEMALEP07NữAn"
+    },
+    {
+      "id": "fg-motivation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "fg-node",
+      "label": "P08 · Bảo · UNKNOWNP08Chưa rõ"
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-family-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-common-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-common-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-common-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-common-query",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-direction",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-not-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "type": "edges",
+      "tag": "path",
+      "cls": "fg-edge",
+      "label": ""
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "PARSE · đọc cấu trúc"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "1. Số lượng"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "2. ID không trùng"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "3. Token giới tính"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "4. ID tham chiếu"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "5. Cạnh không trùng"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "6. Không self-parent"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "7. Không chu trình"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "8. Giới tính phụ huynh"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "9. Điều kiện query"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "NORMALIZE · chuyển kiểu"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "SUCCESS"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gate",
+      "label": "FAIL"
+    },
+    {
+      "id": "input-parse-structure",
+      "type": "edges",
+      "tag": "path",
+      "cls": "v2-gate-wire",
+      "label": ""
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gender-node parent-a",
+      "label": "P01MALE"
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gender-node parent-b",
+      "label": "P02FEMALE"
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-gender-node child",
+      "label": "P03UNKNOWN"
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-gender-inspector",
+      "label": "Phụ huynh đầu tiên của P03Người conMALEFEMALE"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node is-on",
+      "label": "ParsedPersongenderToken: \"MALE\" → Gender.MALE"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node",
+      "label": "ParsedParentChildEdgeP01 → P03, P02 → P03"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node",
+      "label": "ParsedQuery[\"P03\", \"2\", \"ANCESTORS\"]"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node",
+      "label": "FamilyGraphPerson[] + ParentChildEdge[]"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node",
+      "label": "FamilyTreeQuerytargetId: P03 · numberOfGenera"
+    },
+    {
+      "id": "input-normalize-model",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-node",
+      "label": "NormalizedInputgraph + query"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "A"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "B"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "C"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "D"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "E"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "F"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "G"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "H"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "nodes",
+      "tag": "g",
+      "cls": "v2-dfs-node UNVISITED",
+      "label": "I"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "AChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "BChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "CChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "DChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "EChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "FChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "GChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "HChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-state UNVISITED",
+      "label": "IChưa vào"
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "v2-rule",
+      "label": "INITBắt đầu tại ATất cả đỉnh chưa được khám p"
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule",
+      "label": "Một người, một nodeNgười có nhiều mức quan hệ"
+    },
+    {
+      "id": "kahn-motivation",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule blue",
+      "label": "Ba phần cùng tạo bố cụcThứ tự topo giữ cha mẹ"
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge is-active",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "topo-definition",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-order-band",
+      "label": "topoOrderP01NamP02NữP03NamP04NữP05NamP06NữP07"
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-mini-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-mini-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "cards",
+      "tag": "ARTICLE",
+      "cls": "",
+      "label": "indeg(v)Số cạnh đi vào còn lạiv là một người."
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "cards",
+      "tag": "ARTICLE",
+      "cls": "",
+      "label": "QHàng đợi FIFONgười vào trước được lấy ra trư"
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "cards",
+      "tag": "ARTICLE",
+      "cls": "",
+      "label": "topoOrderDanh sách kết quảMỗi ID được thêm kh"
+    },
+    {
+      "id": "kahn-preparation",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-order-band",
+      "label": "Q · đầu → cuốiP01NamP02NữP03NamP04NữKhởi tạo "
+    },
+    {
+      "id": "kahn-explainer",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-mini-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-explainer",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "is-current",
+      "label": "↗Lấy người đầu Q và thêm vào kết quảNgười đó "
+    },
+    {
+      "id": "kahn-explainer",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "→Xét từng cạnh đi ra tới người conVới cạnh v "
+    },
+    {
+      "id": "kahn-explainer",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "＋Đưa người con vừa có indeg 0 vào QThêm vào c"
+    },
+    {
+      "id": "kahn-explainer",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "↻Gỡ node đã xét hết cạnh và tiếp tụcLặp lại t"
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-trace",
+      "type": "cards",
+      "tag": "ASIDE",
+      "cls": "kx-indeg",
+      "label": "CẠNH ĐI VÀO CÒN LẠIindeg(v)Người vindegTrạng "
+    },
+    {
+      "id": "kahn-trace",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-order-band",
+      "label": "Q · đầu → cuối∅"
+    },
+    {
+      "id": "kahn-trace",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-order-band result",
+      "label": "topoOrder∅"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "TR",
+      "cls": "is-current is-counted",
+      "label": "01 Khởi tạo dữ liệu cho đỉnhMột lần cho mỗi n"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "TR",
+      "cls": "",
+      "label": "02 Lập adjacency và indegQuét mỗi cạnh một lầ"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "TR",
+      "cls": "",
+      "label": "03 Đưa vào / lấy khỏi QMỗi người nhiều nhất m"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "TR",
+      "cls": "",
+      "label": "04 Xét các cạnh đi raMỗi cạnh đúng một lần tr"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "ASIDE",
+      "cls": "kx-sum-proof",
+      "label": "CỘNG CÁC PHẦN VIỆCO(|V|)+ O(|E|)+ O(|V|)+ O(|"
+    },
+    {
+      "id": "kahn-complexity",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-memory-ledger",
+      "label": "Bộ nhớ phụindeg O(|V|)adjacency O(|V| + |E|)Q"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "is-current",
+      "label": "01TopologicalSorterSắp toàn bộ người theo ràn"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "02FamilyTreeBuilderTừ target, duyệt đúng hướn"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "03LabelFamilyGraphĐổi từng mức thành nhãn dựa"
+    },
+    {
+      "id": "family-pipeline-overview",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "04Bố trí hiển thịChọn một tầng cho mỗi người,"
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "is-current",
+      "label": "◎Khởi tạo target và giới hạnVới k đời, đặt D "
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "↕Chọn đúng hướng để mở rộngANCESTORS tra cha/"
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "＋Lưu cạnh và mức vừa tìm đượcTừ (v, ℓ), đi tớ"
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "LI",
+      "cls": "",
+      "label": "⊣Dừng ở biên, rồi tạo graph kết quảTrạng thái"
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule",
+      "label": "Vì sao cần (ID, level)?P08 ← P05 cho mức +1; "
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule blue",
+      "label": "ℓ là level của trạng thái đang xét|ℓ| là số c"
+    },
+    {
+      "id": "family-builder-method",
+      "type": "cards",
+      "tag": "UL",
+      "cls": "",
+      "label": "Lưu cạnh trước khi kiểm tra trạng thái trùng "
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-builder-trace",
+      "type": "cards",
+      "tag": "ASIDE",
+      "cls": "fv-level-panel",
+      "label": "relationLevelsNgườiMức đã ghiP01 Nam—P02 Nữ—P"
+    },
+    {
+      "id": "family-label-rules",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "fv-message",
+      "label": "Không duyệt lại graph. UNKNOWN dùng nhãn trun"
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "family-label-trace",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "",
+      "label": "+2→ÔngGRANDFATHER"
+    },
+    {
+      "id": "family-label-trace",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "",
+      "label": "+3→Cụ ôngGREAT_GRANDFATHER_1greatDegree = 1"
+    },
+    {
+      "id": "family-label-trace",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "fv-message",
+      "label": "Chuyển từng người theo topoOrder đã lọc; quer"
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "edges",
+      "tag": "path",
+      "cls": "kx-edge",
+      "label": ""
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule",
+      "label": "P05 có mức +1 và +2Đặt một node ở tầng +2. Gi"
+    },
+    {
+      "id": "kahn-family-tree",
+      "type": "cards",
+      "tag": "DIV",
+      "cls": "kx-rule blue",
+      "label": "P01/P02 có mức +2 và +3Đặt ở +3; vẫn ghi cả n"
+    }
+  ]
+}

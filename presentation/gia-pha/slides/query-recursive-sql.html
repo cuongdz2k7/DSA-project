@@ -1,0 +1,78 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-recursive-sql" data-db-lesson data-title="Kỹ thuật truy vấn Recursive CTE">
+  <h2 class="xw-title-md">Kỹ thuật truy vấn <span class="xw-grad">Recursive CTE</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Ví dụ PostgreSQL · Tìm tổ tiên của <code>A</code> trong tối đa <code>k = 2</code> cạnh.</p>
+    <div class="fg-db-columns fg-db-cte">
+      <pre class="fg-db-sql"><code>WITH RECURSIVE
+<mark data-db-step="0">params(root_id, max_depth) AS (
+    VALUES ('A'::text, 2)
+),</mark>
+reached(person_id, depth) AS (
+    <mark data-db-step="0">SELECT p.id, 0
+    FROM person AS p JOIN params AS cfg ON p.id = cfg.root_id</mark>
+    <mark data-db-step="3">UNION</mark>
+    <mark data-db-step="1 2">SELECT e.parent_id, r.depth + 1
+    FROM reached AS r
+    JOIN parent_child AS e ON e.child_id = r.person_id</mark>
+    CROSS JOIN params AS cfg
+    <mark data-db-step="4">WHERE r.depth &lt; cfg.max_depth</mark>
+)
+<mark data-db-step="5">SELECT DISTINCT e.parent_id, e.child_id
+FROM reached AS r
+JOIN parent_child AS e ON e.child_id = r.person_id
+CROSS JOIN params AS cfg
+WHERE r.depth &lt; cfg.max_depth;</mark></code></pre>
+      <div class="fg-db-query-visual">
+        <article class="fg-db-panel fg-db-query-result">
+          <div>
+            <h3>Đồ thị tổ tiên của A</h3>
+            <div data-db-graph-copy></div>
+          </div>
+          <div class="fg-db-result-table">
+            <h3>Kết quả truy vấn</h3>
+            <p data-db-result-wait>Bảng cạnh sẽ hiện sau khi các vòng lặp kết thúc.</p>
+            <table class="fg-db-table" data-db-query-rows hidden>
+              <thead><tr><th>parent_id</th><th>child_id</th></tr></thead>
+              <tbody>
+                <tr data-db-result-edge="BA"><td>B</td><td>A</td></tr>
+                <tr data-db-result-edge="CA"><td>C</td><td>A</td></tr>
+                <tr data-db-result-edge="DB"><td>D</td><td>B</td></tr>
+                <tr data-db-result-edge="EB"><td>E</td><td>B</td></tr>
+                <tr data-db-result-edge="EC"><td>E</td><td>C</td></tr>
+                <tr data-db-result-edge="FC"><td>F</td><td>C</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <div class="fg-db-explain fg-db-walkthrough fg-db-current-step">
+        <article class="fg-db-panel" data-db-step="0">
+          <h3>Khởi tạo · Lớp 0</h3>
+          <p>Đặt <code>k = 2</code>. Bảng làm việc bắt đầu với <code>(A, 0)</code>.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="1">
+          <h3>Vòng 1 · Từ A lên B và C</h3>
+          <p><code>JOIN</code> tra <code>child_id = A</code>. Hai trạng thái <code>(B, 1)</code> và <code>(C, 1)</code> trở thành đầu vào vòng 2.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="2">
+          <h3>Vòng 2 · Các dòng do JOIN sinh ra</h3>
+          <p>Từ B có <code>(D, 2)</code>, <code>(E, 2)</code>. Từ C có <code>(E, 2)</code>, <code>(F, 2)</code>. Có 4 dòng trước khi gộp.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="3">
+          <h3>Vòng 2 · UNION hai tập kết quả</h3>
+          <div class="fg-db-merge"><span><small>Qua B</small><code>{(D, 2), (E, 2)}</code></span><span>∪</span><span><small>Qua C</small><code>{(E, 2), (F, 2)}</code></span></div>
+          <p data-db-merge-result><strong>Sau UNION</strong> <code>{(D, 2), (E, 2), (F, 2)}</code></p>
+        </article>
+        <article class="fg-db-panel" data-db-step="4">
+          <h3>Vòng 3 · Không còn dòng để mở rộng</h3>
+          <p>Ba trạng thái ở lớp 2 đều không thỏa <code>depth &lt; 2</code>. Vòng 3 trả tập rỗng và CTE dừng.</p>
+        </article>
+        <article class="fg-db-panel" data-db-step="5">
+          <h3>Kết quả · Đọc lại 6 cạnh từ bảng gốc</h3>
+          <p>Tra các cạnh vào A, B và C. <code>DISTINCT</code> gộp theo cặp cha/mẹ – con, nên giữ cả hai cạnh của E.</p>
+        </article>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>47 / 50</span></div>
+</section>

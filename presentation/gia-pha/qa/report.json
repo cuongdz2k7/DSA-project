@@ -1,0 +1,651 @@
+{
+  "date": "2026-10-23",
+  "browser": "156.0.8078.48",
+  "offline": true,
+  "baselineSlides": 51,
+  "interactionStates": 55,
+  "assertions": [
+    "Fixture: 8 người, 8 cạnh hợp lệ, không trùng ID/cạnh, không chu trình",
+    "Mỗi cạnh xuất hiện đúng một lần trong từng chỉ mục",
+    "Tổ tiên chung và 4 đường bằng chứng đúng giới hạn",
+    "Các công thức KaTeX có HTML và MathML trong toàn deck",
+    "ID duy nhất cả slide gốc và overview",
+    "Khung/nội dung hiển thị: fg-motivation",
+    "Khung/nội dung hiển thị: fg-multihop",
+    "Khung/nội dung hiển thị: fg-input",
+    "Khung/nội dung hiển thị: fg-family-query",
+    "Khung/nội dung hiển thị: fg-common-query",
+    "Khung/nội dung hiển thị: chapter-graph-model",
+    "Khung/nội dung hiển thị: fg-model",
+    "Khung/nội dung hiển thị: fg-direction",
+    "Khung/nội dung hiển thị: fg-dag",
+    "Khung/nội dung hiển thị: fg-not-tree",
+    "Khung/nội dung hiển thị: fg-adjacency",
+    "Khung/nội dung hiển thị: fg-reverse-adjacency",
+    "Khung/nội dung hiển thị: fg-memory",
+    "Khung/nội dung hiển thị: fg-ready",
+    "Khung/nội dung hiển thị: chapter-input-validation",
+    "Khung/nội dung hiển thị: input-pipeline-overview",
+    "Khung/nội dung hiển thị: input-parse-structure",
+    "Khung/nội dung hiển thị: input-parent-gender-validation",
+    "Khung/nội dung hiển thị: input-normalize-model",
+    "Khung/nội dung hiển thị: chapter-cycle-detection",
+    "Khung/nội dung hiển thị: dfs-three-states",
+    "Khung/nội dung hiển thị: dfs-trace-cycle",
+    "Khung/nội dung hiển thị: dfs-visited-proof",
+    "Khung/nội dung hiển thị: dfs-cycle-witness",
+    "Khung/nội dung hiển thị: dfs-complexity",
+    "Khung/nội dung hiển thị: chapter-kahn",
+    "Khung/nội dung hiển thị: kahn-motivation",
+    "Khung/nội dung hiển thị: topo-definition",
+    "Khung/nội dung hiển thị: kahn-preparation",
+    "Khung/nội dung hiển thị: kahn-explainer",
+    "Khung/nội dung hiển thị: kahn-trace",
+    "Khung/nội dung hiển thị: kahn-complexity",
+    "Khung/nội dung hiển thị: chapter-family-tree",
+    "Khung/nội dung hiển thị: family-pipeline-overview",
+    "Khung/nội dung hiển thị: family-builder-method",
+    "Khung/nội dung hiển thị: family-dp-order",
+    "Khung/nội dung hiển thị: family-builder-trace",
+    "Khung/nội dung hiển thị: family-label-rules",
+    "Khung/nội dung hiển thị: family-label-trace",
+    "Khung/nội dung hiển thị: kahn-family-tree",
+    "Khung/nội dung hiển thị: chapter-relationship-bfs",
+    "Khung/nội dung hiển thị: relationship-problem-io",
+    "Khung/nội dung hiển thị: relationship-path-idea",
+    "Khung/nội dung hiển thị: relationship-project-flow",
+    "Khung/nội dung hiển thị: relationship-bfs-method",
+    "Khung/nội dung hiển thị: relationship-bfs-trace",
+    "Khung/nội dung hiển thị: relationship-common-evidence",
+    "Khung/nội dung hiển thị: relationship-evidence-trace",
+    "Khung/nội dung hiển thị: relationship-path-count",
+    "Khung/nội dung hiển thị: relationship-complexity",
+    "Khung/nội dung hiển thị: relationship-memory",
+    "Cạnh không bị ẩn khi giảm chuyển động",
+    "Các thẻ kết luận không bị ẩn khi giảm chuyển động",
+    "Mắt xích 0",
+    "Mắt xích 1",
+    "Mắt xích 2",
+    "Mắt xích 3",
+    "Đặt lại mắt xích",
+    "9 phạm vi gia phả đúng; tọa độ node ổn định",
+    "Phím mũi tên của range không đổi slide",
+    "Phần giao nhấn mạnh đúng 2 node",
+    "Bản ghi người → node P01",
+    "Bản ghi người → node P02",
+    "Bản ghi người → node P03",
+    "Bản ghi người → node P04",
+    "Bản ghi người → node P05",
+    "Bản ghi người → node P06",
+    "Bản ghi người → node P07",
+    "Bản ghi người → node P08",
+    "Node SVG hỗ trợ Enter",
+    "Bản ghi quan hệ → cạnh 0",
+    "Bản ghi quan hệ → cạnh 1",
+    "Bản ghi quan hệ → cạnh 2",
+    "Bản ghi quan hệ → cạnh 3",
+    "Bản ghi quan hệ → cạnh 4",
+    "Bản ghi quan hệ → cạnh 5",
+    "Bản ghi quan hệ → cạnh 6",
+    "Bản ghi quan hệ → cạnh 7",
+    "Đi xuôi và truy cập ngược có tập láng giềng đúng",
+    "Cạnh phản ví dụ hiển thị riêng",
+    "Bỏ cạnh phản ví dụ",
+    "Phản ví dụ không sửa fixture gốc",
+    "Không nhân bản người ở trạng thái parents",
+    "Không nhân bản người ở trạng thái shared",
+    "Chỉ mục children[P01] khớp SVG",
+    "Chỉ mục children[P02] khớp SVG",
+    "Chỉ mục children[P03] khớp SVG",
+    "Chỉ mục children[P04] khớp SVG",
+    "Chỉ mục children[P05] khớp SVG",
+    "Chỉ mục children[P06] khớp SVG",
+    "Chỉ mục children[P07] khớp SVG",
+    "Chỉ mục children[P08] khớp SVG",
+    "Chỉ mục parents[P01] khớp SVG",
+    "Chỉ mục parents[P02] khớp SVG",
+    "Chỉ mục parents[P03] khớp SVG",
+    "Chỉ mục parents[P04] khớp SVG",
+    "Chỉ mục parents[P05] khớp SVG",
+    "Chỉ mục parents[P06] khớp SVG",
+    "Chỉ mục parents[P07] khớp SVG",
+    "Chỉ mục parents[P08] khớp SVG",
+    "Giữ cả đường ngắn và dài tới cùng tổ tiên trong giới hạn",
+    "Level xa nhất, đường 0 cạnh, ranh giới và phản ví dụ có kết quả đúng",
+    "Home, End và phím chuyển slide",
+    "Overview mở",
+    "Không mở notes; nội dung đã nằm trên slide",
+    "Không mở ghi chú riêng; giải thích đã tích hợp vào slide",
+    "Mở trực tiếp bằng ID ổn định",
+    "Canvas fit viewport 1366×768",
+    "Canvas fit viewport 1440×900",
+    "Không lỗi JavaScript, request ngoài hay thiếu asset khi offline"
+  ],
+  "layouts": [
+    {
+      "id": "fg-motivation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-multihop",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-input",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-family-query",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-common-query",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-graph-model",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-model",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-direction",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-dag",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-not-tree",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-adjacency",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-memory",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-ready",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-input-validation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "input-pipeline-overview",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "input-parse-structure",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "input-normalize-model",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "dfs-three-states",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "dfs-visited-proof",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "dfs-complexity",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-kahn",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-motivation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "topo-definition",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-preparation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-explainer",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-trace",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-complexity",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-family-tree",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-pipeline-overview",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-builder-method",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-dp-order",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-builder-trace",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-label-rules",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "family-label-trace",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "kahn-family-tree",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-problem-io",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-path-idea",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-project-flow",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-bfs-method",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-common-evidence",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-path-count",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-complexity",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "relationship-memory",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    }
+  ],
+  "screenshots": [
+    "renders/01-fg-motivation.png",
+    "renders/02-fg-multihop.png",
+    "renders/03-fg-input.png",
+    "renders/04-fg-family-query.png",
+    "renders/05-fg-common-query.png",
+    "renders/06-chapter-graph-model.png",
+    "renders/07-fg-model.png",
+    "renders/08-fg-direction.png",
+    "renders/09-fg-dag.png",
+    "renders/10-fg-not-tree.png",
+    "renders/11-fg-adjacency.png",
+    "renders/12-fg-reverse-adjacency.png",
+    "renders/13-fg-memory.png",
+    "renders/14-fg-ready.png",
+    "renders/15-chapter-input-validation.png",
+    "renders/16-input-pipeline-overview.png",
+    "renders/17-input-parse-structure.png",
+    "renders/18-input-parent-gender-validation.png",
+    "renders/19-input-normalize-model.png",
+    "renders/20-chapter-cycle-detection.png",
+    "renders/21-dfs-three-states.png",
+    "renders/22-dfs-trace-cycle.png",
+    "renders/23-dfs-visited-proof.png",
+    "renders/24-dfs-cycle-witness.png",
+    "renders/25-dfs-complexity.png",
+    "renders/26-chapter-kahn.png",
+    "renders/27-kahn-motivation.png",
+    "renders/28-topo-definition.png",
+    "renders/29-kahn-preparation.png",
+    "renders/30-kahn-explainer.png",
+    "renders/31-kahn-trace.png",
+    "renders/32-kahn-complexity.png",
+    "renders/33-chapter-family-tree.png",
+    "renders/34-family-pipeline-overview.png",
+    "renders/35-family-builder-method.png",
+    "renders/36-family-dp-order.png",
+    "renders/37-family-builder-trace.png",
+    "renders/38-family-label-rules.png",
+    "renders/39-family-label-trace.png",
+    "renders/40-kahn-family-tree.png",
+    "renders/41-chapter-relationship-bfs.png",
+    "renders/42-relationship-problem-io.png",
+    "renders/43-relationship-path-idea.png",
+    "renders/44-relationship-project-flow.png",
+    "renders/45-relationship-bfs-method.png",
+    "renders/46-relationship-bfs-trace.png",
+    "renders/47-relationship-common-evidence.png",
+    "renders/48-relationship-evidence-trace.png",
+    "renders/49-relationship-path-count.png",
+    "renders/50-relationship-complexity.png",
+    "renders/51-relationship-memory.png",
+    "renders/state-family-both-2.png",
+    "renders/state-model-people.png",
+    "renders/state-model-edge.png",
+    "renders/state-invalid-cycle.png",
+    "renders/state-shared-ancestors.png",
+    "renders/state-children-empty-or-final.png",
+    "renders/state-parents-empty-or-final.png",
+    "renders/viewport-1366x768.png",
+    "renders/viewport-1440x900.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "passed": true
+}

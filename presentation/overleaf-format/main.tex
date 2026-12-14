@@ -1,0 +1,920 @@
+% !TeX program = xelatex
+% Overleaf: Menu > Compiler > XeLaTeX. Main document: main.tex.
+% All six diagrams were rendered from the editable Mermaid files in diagrams/.
+% PDF figures are bundled so Overleaf requires no Mermaid installation or shell escape.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=21mm,bottom=22mm,headheight=23pt,headsep=7mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{NotoSerif}[Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{NotoSans}[Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setmonofont{DejaVuSansMono}[Path=fonts/,Extension=.ttf,UprightFont=*,BoldFont=*-Bold,ItalicFont=*-Oblique,BoldItalicFont=*-BoldOblique,Scale=0.87]
+\usepackage{amsmath,amssymb}
+\usepackage[table]{xcolor}
+\definecolor{Navy}{HTML}{17364D}
+\definecolor{Teal}{HTML}{187F86}
+\definecolor{Ink}{HTML}{263743}
+\definecolor{Muted}{HTML}{627584}
+\definecolor{PaleBlue}{HTML}{F0F5F9}
+\definecolor{Line}{HTML}{D3DFE8}
+\definecolor{Active}{HTML}{24704B}
+\definecolor{Pending}{HTML}{92701E}
+\definecolor{Alert}{HTML}{B34D48}
+\usepackage{graphicx,array,booktabs,longtable,calc}
+\usepackage{enumitem,setspace,titlesec,needspace}
+
+\usepackage{hyperref}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=black,urlcolor=black,pdftitle={Gia phả bằng đồ thị có hướng},pdfauthor={}}
+\usepackage{bookmark}
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt minus 1pt}
+\setstretch{1.13}
+\setlength{\emergencystretch}{2.5em}
+\widowpenalty=10000
+\clubpenalty=10000
+\setlist[itemize]{leftmargin=1.5em,label=\textcolor{black}{\small\textbullet},topsep=3pt,itemsep=3pt,parsep=1pt}
+\setlist[enumerate]{leftmargin=1.8em,topsep=3pt,itemsep=4pt,parsep=1pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{2}
+\titleformat{\section}{\centering\sffamily\bfseries\Large\color{black}}{}{0pt}{}
+\titleformat{\subsection}{\centering\sffamily\bfseries\large\color{black}}{}{0pt}{}
+\titleformat{\subsubsection}{\centering\sffamily\bfseries\normalsize\color{black}}{}{0pt}{}
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\color{black}}{}{0pt}{}[.]
+\titlespacing*{\section}{0pt}{20pt}{10pt}
+\titlespacing*{\subsection}{0pt}{14pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{11pt}{5pt}
+\pagestyle{empty}
+\renewcommand{\contentsname}{Mục lục}
+\newcommand{\mermaidfigure}[2]{%
+ \par\addvspace{7pt}\begin{center}
+ \includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{#1}%
+ \if\relax\detokenize{#2}\relax\else
+ \par\vspace{4pt}{\sffamily\fontsize{9}{12}\selectfont\color{black}#2}\fi
+ \end{center}\addvspace{5pt}}
+\AtBeginEnvironment{longtable}{\setlength{\LTpre}{8pt}\setlength{\LTpost}{8pt}}
+\begin{document}
+\color{black}
+\thispagestyle{empty}
+{\centering\sffamily\bfseries\fontsize{27}{34}\selectfont\color{black}Gia phả bằng\\đồ thị có hướng\par}
+\vspace{10pt}
+\vspace{8pt}
+\tableofcontents
+\clearpage
+
+\section{Bài toán đặt ra}
+
+Trong thực tế, dữ liệu gia phả thường xuyên được cập nhật khi có thêm thành viên mới hoặc bổ sung thông tin về các thành viên hiện có.
+
+Nếu lưu trữ trực tiếp tất cả các quan hệ họ hàng như ông bà, anh chị em, cô dì, chú bác,... thì mỗi khi dữ liệu thay đổi, nhiều mối quan hệ liên quan cũng phải được cập nhật theo. Điều này làm tăng khối lượng dữ liệu lưu trữ và gây khó khăn trong việc duy trì tính nhất quán.
+
+Thay vào đó, cơ sở dữ liệu chỉ lưu trữ các \textbf{quan hệ cha mẹ -- con trực tiếp}, còn các quan hệ gián tiếp sẽ được \textbf{xác định thông qua thuật toán} khi có yêu cầu truy vấn.
+
+Tuy nhiên, cách lưu trữ này đặt ra một số vấn đề:
+
+\begin{itemize}
+\item
+  Làm thế nào để tìm được toàn bộ tổ tiên hoặc hậu duệ của một người khi dữ liệu chỉ ghi nhận quan hệ giữa hai thế hệ liên tiếp?
+\item
+  Làm thế nào để xác định quan hệ huyết thống giữa hai người khi họ thuộc các nhánh gia đình khác nhau?
+\item
+  Làm thế nào để truy vết và giải thích kết quả, đồng thời xử lý hiệu quả khi số lượng thành viên ngày càng lớn?
+\end{itemize}
+
+Để giải quyết những vấn đề trên, nhóm sử dụng \textbf{đồ thị có hướng để biểu diễn dữ liệu gia phả}, kết hợp với các thuật toán trên đồ thị nhằm giải quyết hai bài toán chính:
+
+\begin{itemize}
+\item
+  \textbf{Dựng gia phả:} Xác định tổ tiên, hậu duệ hoặc cả hai của một người trong phạm vi số đời được yêu cầu.
+\item
+  \textbf{Kiểm tra hôn nhân cận huyết:} Kiểm tra quan hệ huyết thống trực hệ và quan hệ họ hàng trong phạm vi ba đời giữa hai người, đồng thời truy vết các mối quan hệ huyết thống làm căn cứ giải thích kết quả.
+\end{itemize}
+
+\section{Biểu diễn gia phả bằng đồ thị có hướng}
+
+\subsection{Dữ liệu đầu vào}
+
+\begin{itemize}
+\item
+  \textbf{Danh sách thành viên:} Mỗi người có một ID duy nhất, tên và giới tính (\texttt{MALE}, \texttt{FEMALE} hoặc \texttt{UNKNOWN}). Giới tính được sử dụng để xác định tên gọi của các quan hệ họ hàng.
+\item
+  \textbf{Danh sách quan hệ:} Mỗi bản ghi biểu diễn một quan hệ cha mẹ -- con trực tiếp. Các quan hệ chưa được ghi nhận được xem là dữ liệu chưa đầy đủ.
+\item
+  \textbf{Danh sách truy vấn:} Xác định loại truy vấn, đối tượng cần xét và phạm vi thế hệ.
+\end{itemize}
+
+\subsection{Mô hình hóa đồ thị}
+
+Gia phả được biểu diễn dưới dạng đồ thị có hướng \(G = (V,E)\), trong đó:
+
+\begin{itemize}
+\item
+  \(V\): Tập các đỉnh, mỗi đỉnh đại diện cho một người.
+\item
+  \(E\): Tập các cạnh có hướng, mỗi cạnh biểu diễn quan hệ từ cha hoặc mẹ đến con.
+\end{itemize}
+
+Gọi \(\operatorname{Parents}(c)\) là tập cha mẹ trực tiếp đã được ghi nhận của người \(c\). Khi đó:
+
+\[(p,c)\in E \iff p\in\operatorname{Parents}(c)\]
+
+
+
+\mermaidfigure{figures/01-mo-hinh.pdf}{Minh và An có chung cha mẹ là Lan và Nam. Hòa là tổ tiên của cả Minh và An.}
+
+
+
+Tùy thuộc vào mục đích truy vấn, chương trình có thể duyệt đồ thị theo hai hướng:
+
+\begin{itemize}
+\item
+  \textbf{Tìm hậu duệ:} Duyệt xuôi chiều cạnh, từ cha mẹ đến con.
+\item
+  \textbf{Tìm tổ tiên:} Duyệt ngược chiều cạnh, từ con đến cha mẹ.
+\end{itemize}
+
+\section{Tính chất của đồ thị gia phả}
+
+\subsection{Đồ thị có hướng không chu trình (DAG)}
+
+Do mỗi cạnh biểu diễn quan hệ từ cha mẹ đến con, các cạnh luôn có hướng từ thế hệ trước đến thế hệ sau.
+
+Giả sử tồn tại một chu trình có hướng:
+
+\[v_{0} \rightarrow v_{1} \rightarrow \cdots \rightarrow v_{k} = v_{0},k \geq 1\]
+
+Khi đó, \(v_{0}\) là tổ tiên của chính mình, điều này mâu thuẫn với bản chất của quan hệ gia phả.
+
+Vì vậy, đồ thị gia phả hợp lệ phải là \textbf{đồ thị có hướng không chu trình (Directed Acyclic Graph -- DAG)}. Tính chất này được sử dụng để kiểm tra tính hợp lệ của dữ liệu khi thêm hoặc cập nhật các quan hệ cha mẹ -- con.
+
+\subsection{Quan hệ huyết thống gián tiếp được biểu diễn thông qua đường đi}
+
+Mặc dù mỗi cạnh trong đồ thị chỉ biểu diễn một quan hệ cha mẹ -- con trực tiếp, việc kết hợp nhiều cạnh liên tiếp cho phép xác định các quan hệ huyết thống gián tiếp.
+
+Nếu tồn tại một đường đi có hướng:
+
+\[u = v_{0} \rightarrow v_{1} \rightarrow \cdots \rightarrow v_{k} = v,k \geq 1\]
+
+thì:
+
+\begin{itemize}
+\item
+  \(u\) là tổ tiên của \(v\).
+\item
+  \(v\) là hậu duệ của \(u\).
+\item
+  Độ dài \(k\) của đường đi biểu thị số thế hệ cách nhau theo nhánh quan hệ tương ứng.
+\end{itemize}
+
+
+
+Ví dụ, xét đồ thị gia phả sau:\par
+\mermaidfigure{figures/02-quan-he-gian-tiep.pdf}{}
+
+Mặc dù cơ sở dữ liệu chỉ lưu trữ bốn quan hệ cha mẹ -- con trực tiếp, từ đồ thị trên có thể suy ra:
+
+\begin{itemize}
+\item
+  \textbf{Quan hệ tổ tiên -- hậu duệ:} Đường đi Hùng \(\rightarrow\) Lan \(\rightarrow\) Minh có độ dài 2, cho thấy ông Hùng là ông ngoại của Minh.
+\item
+  \textbf{Quan hệ giữa các nhánh gia đình:} Lan và Nam có chung cha là Hùng, do đó họ có quan hệ anh chị em.
+\item
+  \textbf{Quan hệ tổ tiên chung:} Minh và An đều có đường đi từ Hùng đến mình với độ dài 2. Từ đó, có thể xác định Minh và An có quan hệ anh chị em họ.
+\end{itemize}
+
+\subsection{Đồ thị không nhất thiết liên thông}
+
+Cơ sở dữ liệu có thể chứa nhiều gia đình khác nhau hoặc chưa có đầy đủ thông tin về mối quan hệ giữa các thành viên. Vì vậy, đồ thị gia phả có thể bao gồm nhiều thành phần liên thông yếu.
+
+\section{Truy vấn}
+
+\subsection{Truy vấn dựng gia phả theo số đời}
+
+\subsubsection{1. Yêu cầu bài toán}
+
+Truy vấn \texttt{FAMILY\_TREE} cho phép xây dựng gia phả của một người dựa trên ba thông tin đầu vào:
+
+\begin{itemize}
+\item
+  \textbf{Người trung tâm} \(t\)\textbf{:} Người được chọn làm mốc để xác định các quan hệ gia đình.
+\item
+  \textbf{Số đời} \(k\)\textbf{:} Phạm vi thế hệ cần tìm, tính cả đời của người trung tâm.
+\item
+  \textbf{Hướng truy vấn:} Xác định cần tìm tổ tiên, hậu duệ hay cả hai.
+\end{itemize}
+
+\subsubsection{2. Quy ước về số đời và mức thế hệ}
+
+Nhóm quy ước người trung tâm là đời thứ nhất, mỗi lần chuyển sang cha mẹ hoặc con tương ứng với một đời tiếp theo.
+
+Ví dụ, truy vấn tổ tiên trong ba đời sẽ bao gồm bản thân người trung tâm, cha mẹ và ông bà.
+
+Để phân biệt tổ tiên và hậu duệ, mỗi người được xác định mức thế hệ tương đối so với người trung tâm:
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.270\linewidth-1.0000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.730\linewidth-1.0000\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Mức thế hệ} & \color{black}\bfseries \textbf{Quan hệ} \\
+\endhead
+\rowcolor{PaleBlue} +k & Tổ tiên thứ K \\
+\rowcolor{white} +2 & Ông, bà \\
+\rowcolor{PaleBlue} +1 & Cha, mẹ \\
+\rowcolor{white} 0 & Người trung tâm \\
+\rowcolor{PaleBlue} \( - \)1 & Con \\
+\rowcolor{white} \( - \)2 & Cháu \\
+\end{longtable}\endgroup
+
+Một người có thể thuộc nhiều mức thế hệ do có nhiều mối quan hệ huyết thống với người trung tâm. Vì vậy, chương trình lưu lại tất cả các mức thế hệ hợp lệ của người đó.
+
+\subsubsection{3. Xác định phạm vi truy vấn}
+
+Với số đời yêu cầu là \(k\), chương trình thực hiện tìm kiếm theo ba hướng:
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.260\linewidth-1.0000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.740\linewidth-1.0000\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Hướng truy vấn} & \color{black}\bfseries \textbf{Phạm vi tìm kiếm} \\
+\endhead
+\rowcolor{PaleBlue} \texttt{ANCESTORS} & Tìm tổ tiên đến mức \(+ (k - 1)\). \\
+\rowcolor{white} \texttt{DESCENDANTS} & Tìm hậu duệ đến mức \(- (k - 1)\). \\
+\rowcolor{PaleBlue} \texttt{BOTH} & Kết hợp kết quả tìm tổ tiên và hậu duệ. \\
+\end{longtable}\endgroup
+
+Đối với \texttt{BOTH}, việc tìm tổ tiên và hậu duệ được thực hiện độc lập để tránh đưa các quan hệ ngoài phạm vi yêu cầu, chẳng hạn như anh chị em hoặc cô dì, chú bác, vào kết quả.
+
+\subsection{Truy vấn kiểm tra hôn nhân cận huyết}
+
+\subsubsection{1. Yêu cầu bài toán}
+
+Truy vấn \texttt{CHECK\_RELATIONSHIP} nhận hai người cần kiểm tra quan hệ huyết thống.
+
+Mục tiêu của truy vấn là xác định mối quan hệ huyết thống giữa hai người trong phạm vi ba đời, đồng thời cung cấp các đường quan hệ làm bằng chứng cho kết quả kiểm tra.
+
+\subsubsection{2. Xác định tổ tiên chung}
+
+Ý tưởng của bài toán là tìm những người xuất hiện trong gia phả tổ tiên của cả hai đối tượng.
+
+Từ mỗi người, chương trình lần ngược theo các cạnh cha mẹ -- con để xác định tập hợp những người thuộc phạm vi ba đời, bao gồm:
+
+\begin{itemize}
+\item
+  Đời thứ nhất: Bản thân người được kiểm tra.
+\item
+  Đời thứ hai: Cha, mẹ.
+\item
+  Đời thứ ba: Ông, bà.
+\end{itemize}
+
+Gọi \(A_{2}(s)\) là tập hợp những người tìm được khi duyệt ngược tối đa hai cạnh từ người \(s\).
+
+Khi đó, tập tổ tiên chung của hai người \(s_{1}\) và \(s_{2}\) được xác định bằng phép giao:
+
+\[C = A_{2}(s_{1}) \cap A_{2}(s_{2})\]
+
+Việc đưa bản thân mỗi người vào tập tìm kiếm giúp chương trình phát hiện cả trường hợp hai người có quan hệ tổ tiên -- hậu duệ trực tiếp trong phạm vi đang xét.
+
+\subsubsection{3. Truy vết quan hệ huyết thống}
+
+Việc xác định tổ tiên chung mới chỉ cho biết hai người có mối liên hệ huyết thống trong phạm vi truy vấn. Để giải thích kết quả, chương trình cần tìm thêm các đường đi từ mỗi người đến những tổ tiên chung đó.
+
+Nếu tồn tại nhiều đường đi hợp lệ đến cùng một tổ tiên, tất cả các đường đi đều được giữ lại để thể hiện đầy đủ những nhánh quan hệ huyết thống.
+
+Các đỉnh và cạnh xuất hiện trên những đường đi này được sử dụng để xây dựng sơ đồ minh họa kết quả kiểm tra.
+
+\subsubsection{4. Kết quả truy vấn}
+
+\begin{itemize}
+\item
+  \textbf{Có tổ tiên chung:} Trả về danh sách tổ tiên chung, các đường quan hệ huyết thống và sơ đồ minh họa.
+\item
+  \textbf{Không tìm thấy tổ tiên chung:} Kết luận chưa phát hiện quan hệ huyết thống trong phạm vi ba đời trên dữ liệu hiện có.
+\end{itemize}
+
+Do dữ liệu gia phả có thể chưa đầy đủ, việc không tìm thấy tổ tiên chung không đồng nghĩa với việc hai người hoàn toàn không có quan hệ huyết thống. Truy vấn này là công cụ hỗ trợ kiểm tra, không thay thế việc xác minh đầy đủ các điều kiện kết hôn.
+
+\section{1. Kiểm tra dữ liệu đầu vào và phát hiện chu trình bằng DFS}
+
+\subsection{1.1. Phân tích dữ liệu đầu vào (Input Parsing)}
+
+Trước khi thực hiện các thuật toán trên đồ thị, hệ thống cần đọc, kiểm tra và chuẩn hóa dữ liệu đầu vào.
+
+Quá trình này bao gồm:
+
+\begin{itemize}
+\item
+  Kiểm tra cú pháp và số lượng bản ghi được khai báo.
+\item
+  Kiểm tra tính duy nhất của ID và giá trị giới tính của từng thành viên.
+\item
+  Kiểm tra các ID được sử dụng trong quan hệ và truy vấn.
+\item
+  Kiểm tra cạnh trùng lặp, cạnh tự nối và các ràng buộc về phụ huynh.
+\item
+  Kiểm tra và chuẩn hóa các tham số truy vấn.
+\end{itemize}
+
+Từ dữ liệu thành viên và quan hệ cha mẹ -- con, hệ thống xây dựng danh sách kề để biểu diễn đồ thị có hướng.
+
+Tuy nhiên, việc kiểm tra từng bản ghi riêng lẻ chưa đủ để đảm bảo tính hợp lệ của toàn bộ đồ thị. Các quan hệ có thể đều hợp lệ khi xét riêng nhưng lại tạo thành chu trình khi kết hợp với nhau. Do đó, hệ thống cần sử dụng thêm thuật toán phát hiện chu trình.
+
+\subsection{1.2. Bài toán phát hiện chu trình}
+
+Như đã phân tích, đồ thị gia phả hợp lệ phải là đồ thị có hướng không chu trình (DAG).
+
+\begin{itemize}
+\item
+  \textbf{Đầu vào:} Đồ thị có hướng \(G = (V,E)\).
+\item
+  \textbf{Đầu ra:}
+
+  \begin{itemize}
+  \item
+    Nếu tồn tại chu trình, trả về danh sách các đỉnh tạo thành chu trình đó.
+  \item
+    Nếu không tồn tại chu trình, xác nhận đồ thị thỏa mãn tính chất DAG.
+  \end{itemize}
+\end{itemize}
+
+Nhóm sử dụng thuật toán \textbf{Depth-First Search (DFS)} để giải quyết bài toán này.
+
+\subsection{1.3. Ý tưởng thuật toán}
+
+DFS là thuật toán duyệt đồ thị theo chiều sâu. Từ một đỉnh ban đầu, thuật toán tiếp tục mở rộng sang các đỉnh kề cho đến khi không thể đi tiếp, sau đó quay lui để xét các nhánh còn lại.
+
+Để phát hiện chu trình, mỗi đỉnh được gán một trong ba trạng thái:
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.240\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.130\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.630\linewidth-1.3333\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Trạng thái} & \color{black}\bfseries \textbf{Giá trị} & \color{black}\bfseries \textbf{Ý nghĩa} \\
+\endhead
+\rowcolor{PaleBlue} \color{black}\texttt{UNVISITED} & 0 & Đỉnh chưa được thăm. \\
+\rowcolor{white} \color{black}\texttt{VISITING} & 1 & Đỉnh đang nằm trên đường duyệt DFS hiện tại. \\
+\rowcolor{PaleBlue} \color{black}\texttt{VISITED} & 2 & Đỉnh đã được xử lý hoàn tất. \\
+\end{longtable}\endgroup
+
+Khi DFS đang xét đỉnh \(u\) và gặp cạnh \(u \rightarrow v\), thuật toán xử lý ba trường hợp:
+
+\begin{itemize}
+\item
+  \texttt{UNVISITED}\textbf{:} Tiếp tục thực hiện DFS từ \(v\).
+\item
+  \texttt{VISITING}\textbf{:} Phát hiện chu trình do \(v\) đang nằm trên đường duyệt hiện tại.
+\item
+  \texttt{VISITED}\textbf{:} Bỏ qua vì đỉnh \(v\) đã được duyệt và kiểm tra hoàn tất trước đó.
+\end{itemize}
+
+Việc phân biệt \texttt{VISITING} và \texttt{VISITED} giúp thuật toán nhận biết khi nào việc gặp lại một đỉnh thực sự tạo thành chu trình.
+
+\subsection{1.4. Quy trình thực hiện thuật toán}
+
+\subsection{Quy trình thực hiện thuật toán}
+
+Ban đầu, gán trạng thái \texttt{UNVISITED} cho tất cả các đỉnh. Duy trì một stack lưu các đỉnh trên đường duyệt DFS hiện tại và một mảng pos lưu vị trí của từng đỉnh trong stack để phục vụ truy vết chu trình.
+
+Khi thực hiện DFS(u), đánh dấu \(u\) là \texttt{VISITING} và đưa \(u\) vào stack.
+
+Xét lần lượt các cạnh \(u \rightarrow v\). Dựa vào trạng thái của \(v\), ta có ba trường hợp:
+
+\texttt{UNVISITED}\textbf{:} Gọi DFS(v) để tiếp tục mở rộng quá trình tìm kiếm.
+
+\texttt{VISITING}\textbf{:} Đỉnh \(v\) đang nằm trên stack, tức là tồn tại đường đi từ \(v\) đến \(u\). Kết hợp với cạnh \(u \rightarrow v\), ta thu được một chu trình. Trích xuất các đỉnh từ vị trí pos{[}v{]} đến cuối stack, sau đó thêm \(v\) vào cuối để khép kín chu trình.
+
+\texttt{VISITED}\textbf{:} Bỏ qua vì toàn bộ các nhánh xuất phát từ \(v\) đã được kiểm tra trước đó.
+
+Sau khi xét hết các cạnh đi ra từ \(u\) mà không phát hiện chu trình, đánh dấu \(u\) là \texttt{VISITED}, đồng thời loại \(u\) khỏi stack và quay lui.
+
+Do không thể đảm bảo mọi đỉnh đều có thể được tiếp cận từ một đỉnh xuất phát duy nhất, ta lần lượt xét tất cả các đỉnh của đồ thị. Với mỗi đỉnh còn ở trạng thái \texttt{UNVISITED}, gọi DFS từ đỉnh đó.
+
+Thuật toán kết thúc trong hai trường hợp:
+
+\textbf{Phát hiện chu trình:} Trả về danh sách các đỉnh tạo thành chu trình.
+
+\textbf{Duyệt hết đồ thị:} Kết luận đồ thị là DAG.
+
+\subsection{Chứng minh tính đúng đắn}
+
+\textbf{1. Nếu thuật toán phát hiện chu trình thì đồ thị tồn tại chu trình.}
+
+Khi xét cạnh \(u \rightarrow v\) mà \(v\) có trạng thái \texttt{VISITING}, tồn tại đường đi từ \(v\) đến \(u\) trên stack DFS. Kết hợp với cạnh \(u \rightarrow v\), ta thu được chu trình:
+
+\[v \rightarrow \cdots \rightarrow u \rightarrow v\]
+
+\textbf{2. Nếu đồ thị tồn tại chu trình thì thuật toán chắc chắn phát hiện được.}
+
+Xét một chu trình và gọi \(v\) là đỉnh đầu tiên thuộc chu trình được DFS thăm.
+
+Trước khi kết thúc DFS(v), thuật toán sẽ duyệt các đỉnh còn lại trên chu trình và gặp cạnh quay trở lại \(v\). Khi đó, \(v\) vẫn có trạng thái \texttt{VISITING}, nên chu trình được phát hiện.
+
+Từ hai tính chất trên, suy ra thuật toán đúng đắn.
+
+\subsection{Tại sao không cần duyệt lại đỉnh \texttt{VISITED}?}
+
+Một đỉnh \(v\) chỉ được đánh dấu \texttt{VISITED} khi toàn bộ các nhánh có thể tiếp cận từ \(v\) đã được kiểm tra mà không phát hiện chu trình. Do đó, việc duyệt lại từ \(v\) không cung cấp thêm thông tin.
+
+Nếu không bỏ qua các đỉnh \texttt{VISITED}, một đỉnh có thể bị duyệt lại nhiều lần qua các đường đi khác nhau, khiến độ phức tạp trong trường hợp xấu nhất tăng theo cấp số nhân.
+
+Việc sử dụng trạng thái \texttt{VISITED} đảm bảo mỗi đỉnh chỉ được xử lý một lần và mỗi cạnh chỉ được xét tối đa một lần, từ đó đạt độ phức tạp \(O(V + E)\).
+
+\subsection{1.7. Độ phức tạp thuật toán}
+
+Gọi \(V\) là số đỉnh và \(E\) là số cạnh của đồ thị.
+
+\subsubsection{Độ phức tạp thời gian}
+
+\begin{itemize}
+\item
+  \textbf{Duyệt đỉnh:} Mỗi đỉnh chỉ được gọi DFS một lần nhờ cơ chế đánh dấu trạng thái, tốn \(O(V)\).
+\item
+  \textbf{Duyệt cạnh:} Danh sách kề của mỗi đỉnh chỉ được xét một lần, do đó mỗi cạnh được xét tối đa một lần, tốn \(O(E)\).
+\item
+  \textbf{Truy vết chu trình:} Stack chứa tối đa \(V\) đỉnh và việc truy vết chỉ thực hiện một lần, tốn \(O(V)\).
+\end{itemize}
+
+Tổng độ phức tạp thời gian:
+
+\[\boxed{O(V+E)}\]
+
+Trong trường hợp đồ thị không có chu trình, thuật toán phải duyệt toàn bộ đỉnh và cạnh nên đạt \(\Theta(V + E)\).
+
+\subsubsection{Độ phức tạp không gian}
+
+\begin{itemize}
+\item
+  \textbf{Danh sách kề:} \(O(V + E)\).
+\item
+  \textbf{Mảng trạng thái, mảng vị trí và stack DFS:} \(O(V)\).
+\end{itemize}
+
+Do đó, thuật toán sử dụng \(O(V)\) \textbf{bộ nhớ phụ trợ} và \(O(V + E)\) \textbf{tổng bộ nhớ} nếu tính cả đồ thị.
+
+\section{2. Sắp xếp topo bằng thuật toán Kahn và gán nhãn}
+
+\subsection{2.1. Bài toán đặt ra}
+
+Sau khi kiểm tra tính hợp lệ của dữ liệu, ta thu được một đồ thị có hướng không chu trình (DAG) biểu diễn các quan hệ cha mẹ -- con.
+
+Tuy nhiên, thứ tự các đỉnh trong dữ liệu ban đầu là tùy ý, các thành viên thuộc nhiều thế hệ có thể xuất hiện xen kẽ nhau. Bên cạnh đó, mỗi đỉnh mới chỉ được biểu diễn bằng ID, khiến người dùng khó hình dung mối quan hệ giữa các thành viên.
+
+Để trực quan hóa gia phả, nhóm cần giải quyết hai vấn đề:
+
+\begin{itemize}
+\item
+  \textbf{Sắp xếp thứ tự các đỉnh:} Đảm bảo cha mẹ luôn được xử lý trước con, tạo cơ sở để xác định vị trí của các thành viên trong sơ đồ.
+\item
+  \textbf{Gắn nhãn quan hệ:} Xác định mức thế hệ và tên gọi của từng thành viên so với người trung tâm, chẳng hạn như cha, mẹ, ông, bà hoặc con, cháu.
+\end{itemize}
+
+
+
+\mermaidfigure{figures/03-do-thi-ban-dau.pdf}{}
+
+
+
+\mermaidfigure{figures/04-phan-tang.pdf}{Đích hiển thị · tầng quan hệ so với P08}
+
+
+
+Để giải quyết hai vấn đề trên, nhóm kết hợp \textbf{sắp xếp topo (Topological Sort)} và \textbf{quy hoạch động trên DAG (Dynamic Programming on DAG)}.
+
+Trong đó, sắp xếp topo xác định thứ tự xử lý các đỉnh, còn quy hoạch động xác định các mức thế hệ phục vụ việc phân tầng và gắn nhãn quan hệ.
+
+\subsection{2.2. Ý tưởng thuật toán Kahn}
+
+Một thứ tự topo của đồ thị có hướng là một thứ tự các đỉnh sao cho với mọi cạnh \(u \rightarrow v\), đỉnh \(u\) luôn đứng trước đỉnh \(v\).
+
+Trong đồ thị gia phả, điều này tương ứng với việc cha mẹ luôn xuất hiện trước con.
+
+Trong đồ thị gia phả, các đỉnh có bậc vào bằng 0 là những người không có cha mẹ được ghi nhận trong dữ liệu. Do không phụ thuộc vào bất kỳ đỉnh nào khác, họ chắc chắn được đặt đầu tiên trong thứ tự topo.
+
+Sau khi đưa một đỉnh vào kết quả, ta loại bỏ đỉnh đó cùng tất cả các cạnh đi ra. Khi đó, bậc vào của những đỉnh con tương ứng giảm đi 1, từ đó có thể xuất hiện các đỉnh mới có bậc vào bằng 0.
+
+Vì đồ thị ban đầu là DAG nên phần đồ thị còn lại sau mỗi lần loại bỏ vẫn là DAG. Do đó, nếu vẫn còn đỉnh chưa được xử lý thì luôn tồn tại ít nhất một đỉnh có bậc vào bằng 0
+
+\mermaidfigure{figures/05-kahn.pdf}{Các đỉnh màu xanh có bậc vào bằng 0 tại mỗi bước.}
+
+
+
+Lặp lại quá trình trên cho đến khi tất cả các đỉnh được loại bỏ, ta thu được một thứ tự topo hợp lệ. Trong ví dụ trên, thứ tự thu được là \textbf{A, B, C, D}.
+
+Để tránh phải tìm lại các đỉnh có bậc vào bằng 0 sau mỗi lần loại bỏ, thuật toán Kahn sử dụng \textbf{hàng đợi (queue)} để lưu các đỉnh đủ điều kiện xử lý.
+
+\subsection{2.3. Quy trình thực hiện thuật toán}
+
+Ban đầu, tính bậc vào deg{[}u{]} của tất cả các đỉnh và đưa những đỉnh có bậc vào bằng 0 vào hàng đợi Q theo thứ tự xuất hiện trong dữ liệu đầu vào.
+
+Trong khi hàng đợi chưa rỗng:
+
+\begin{itemize}
+\item
+  Lấy đỉnh \(u\) ở đầu hàng đợi và thêm vào thứ tự topo.
+\item
+  Xét lần lượt các cạnh \(u \rightarrow v\).
+\item
+  Giảm deg{[}v{]} đi 1, tương ứng với việc một đỉnh phụ thuộc của \(v\) đã được xử lý.
+\item
+  Nếu deg{[}v{]} trở về 0, đưa \(v\) vào hàng đợi.
+\end{itemize}
+
+Khi hàng đợi rỗng, do đồ thị ban đầu là DAG, kết quả thu được chứa toàn bộ các đỉnh theo một thứ tự topo hợp lệ.
+
+\subsection{2.4. Chứng minh tính đúng đắn}
+
+\textbf{Thứ tự thu được luôn là thứ tự topo hợp lệ.}
+
+Một đỉnh \(v\) chỉ được đưa vào hàng đợi khi bậc vào còn lại bằng 0. Điều này đảm bảo mọi đỉnh \(u\) có cạnh \(u \rightarrow v\) đều đã được đưa vào kết quả trước \(v\).
+
+Do đó, thứ tự thu được thỏa mãn định nghĩa của thứ tự topo.
+
+\textbf{Thuật toán luôn xử lý được toàn bộ các đỉnh của DAG.}
+
+Mọi DAG khác rỗng đều tồn tại ít nhất một đỉnh có bậc vào bằng 0. Nếu không, ta có thể liên tục lần ngược theo các cạnh đi vào và cuối cùng gặp lại một đỉnh, tạo thành chu trình, mâu thuẫn với giả thiết DAG.
+
+Sau mỗi lần loại bỏ một đỉnh, phần đồ thị còn lại vẫn là DAG. Vì vậy, thuật toán luôn có thể tiếp tục cho đến khi xử lý hết toàn bộ các đỉnh.
+
+\subsection{2.5. Độ phức tạp thuật toán}
+
+Gọi \(V\) là số đỉnh và \(E\) là số cạnh của đồ thị.
+
+\begin{itemize}
+\item
+  \textbf{Tính bậc vào:} Duyệt toàn bộ các cạnh, tốn \(O(V + E)\).
+\item
+  \textbf{Xử lý đỉnh:} Mỗi đỉnh được đưa vào và lấy ra khỏi hàng đợi đúng một lần, tốn \(O(V)\).
+\item
+  \textbf{Cập nhật bậc vào:} Mỗi cạnh được xét đúng một lần, tốn \(O(E)\).
+\end{itemize}
+
+Do đó, độ phức tạp thời gian là:
+
+\[\boxed{\Theta(V+E)}\]
+
+Mảng bậc vào, hàng đợi và danh sách thứ tự topo sử dụng \(O(V)\) bộ nhớ phụ trợ.
+
+\textbf{Lưu ý:} Thứ tự topo chỉ đảm bảo cha mẹ đứng trước con, chưa xác định chính xác mức thế hệ của mỗi người so với người trung tâm. Đây là nhiệm vụ của thuật toán quy hoạch động trên DAG ở phần tiếp theo.
+
+\section{3. Dựng gia phả bằng quy hoạch động theo thứ tự topo}
+
+Sau khi sắp xếp topo, ta mới chỉ xác định được thứ tự giữa các thành viên, đảm bảo cha mẹ luôn đứng trước con. Tuy nhiên, thứ tự này chưa cho biết mỗi người cách người trung tâm bao nhiêu thế hệ và có quan hệ cụ thể như thế nào.
+
+Để trực quan hóa gia phả, ta cần xác định \textbf{mức thế hệ} của từng người so với người trung tâm. Từ mức thế hệ và giới tính, ta có thể xác định \textbf{nhãn quan hệ} tương ứng:
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.190\linewidth-1.5000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.270\linewidth-1.5000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.270\linewidth-1.5000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.270\linewidth-1.5000\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Mức thế hệ \(\ell\)} & \color{black}\bfseries \textbf{\texttt{MALE}} & \color{black}\bfseries \textbf{\texttt{FEMALE}} & \color{black}\bfseries \textbf{\texttt{UNKNOWN}} \\
+\endhead
+\rowcolor{PaleBlue} \(\ell\geq 3\) & Tổ tiên bậc \(\ell-2\) & Tổ tiên bậc \(\ell-2\) & Tổ tiên bậc \(\ell-2\) \\
+\rowcolor{white} +2 & Ông & Bà & Ông/bà \\
+\rowcolor{PaleBlue} +1 & Cha & Mẹ & Cha/mẹ \\
+\rowcolor{white} 0 & Bản thân & Bản thân & Bản thân \\
+\rowcolor{PaleBlue} \( - \)1 & Con trai & Con gái & Con \\
+\rowcolor{white} \( - \)2 & Cháu trai & Cháu gái & Cháu \\
+\rowcolor{PaleBlue} \(\ell\leq -3\) & Hậu duệ bậc \(|\ell|-2\) & Hậu duệ bậc \(|\ell|-2\) & Hậu duệ bậc \(|\ell|-2\) \\
+\end{longtable}\endgroup
+
+Đối với các thế hệ xa hơn ông bà hoặc cháu, nhóm sử dụng nhãn tổng quát \textbf{tổ tiên bậc} \(n\) và \textbf{hậu duệ bậc} \(n\) để hỗ trợ truy vấn với số đời tùy ý mà không cần định nghĩa riêng tên gọi cho từng thế hệ.
+
+Việc xác định mức thế hệ phục vụ hai mục đích:
+
+\begin{itemize}
+\item
+  \textbf{Phân tầng:} Xác định vị trí của mỗi người trên sơ đồ gia phả.
+\item
+  \textbf{Gắn nhãn:} Hiển thị quan hệ của mỗi người với người trung tâm, thay vì chỉ hiển thị ID.
+\end{itemize}
+
+Thay vì liệt kê tất cả các đường đi giữa người trung tâm và từng thành viên, ta nhận thấy mức thế hệ của một người có thể được suy ra từ mức thế hệ của cha mẹ hoặc con của họ.
+
+Đây chính là cơ sở để áp dụng \textbf{quy hoạch động trên DAG}.
+
+\subsection{3.2. Tại sao cần sử dụng thứ tự topo?}
+
+Trong quy hoạch động, để tính được trạng thái hiện tại, ta cần đảm bảo các trạng thái mà nó phụ thuộc đã được tính đầy đủ trước đó.
+
+Xét bài toán xác định mức thế hệ:
+
+\begin{itemize}
+\item
+  Khi tìm tổ tiên, mức thế hệ của một người phụ thuộc vào mức thế hệ của những người con.
+\item
+  Khi tìm hậu duệ, mức thế hệ của một người phụ thuộc vào mức thế hệ của cha mẹ.
+\end{itemize}
+
+Do đồ thị gia phả là DAG, các quan hệ phụ thuộc này không tạo thành chu trình. Vì vậy, ta luôn có thể tìm được một thứ tự xử lý sao cho mọi trạng thái phụ thuộc đều được tính trước trạng thái hiện tại.
+
+Thứ tự đó chính là thứ tự topo hoặc thứ tự topo ngược, tùy thuộc vào hướng truy vấn.
+
+\subsection{3.3. Xác định trạng thái quy hoạch động}
+
+Gọi \(\mathtt{level}\lbrack u\rbrack\) là tập hợp các mức thế hệ của người \(u\) so với người trung tâm \(t\).
+
+Do giữa hai đỉnh có thể tồn tại nhiều đường đi với độ dài khác nhau, một người có thể thuộc nhiều mức thế hệ. Vì vậy, \(\mathtt{level}\lbrack u\rbrack\) phải là một tập hợp thay vì một giá trị duy nhất.
+
+Khởi tạo:
+
+\[\mathtt{level}\lbrack t\rbrack = \{ 0\}\]
+
+\[\mathtt{level}[u]=\varnothing,\quad u\ne t\]
+
+Với truy vấn \(k\) đời, chỉ xét các mức có giá trị tuyệt đối không vượt quá \(k - 1\).
+
+\subsection{3.4. Công thức chuyển trạng thái}
+
+\subsubsection{Tìm tổ tiên}
+
+Xét một cạnh \(u \rightarrow v\), trong đó \(u\) là cha hoặc mẹ của \(v\).
+
+Nếu người con \(v\) thuộc mức thế hệ \(\ell\), thì người cha hoặc mẹ \(u\) thuộc mức \(\ell+1\).
+
+Từ đó, ta có công thức chuyển trạng thái:
+
+\[\mathtt{level}[u]\gets \mathtt{level}[u]\cup \{\ell+1\mid \ell\in \mathtt{level}[v]\}\]
+
+Như vậy, để xác định đầy đủ \(\mathtt{level}\lbrack u\rbrack\), ta cần biết trước tập mức của \textbf{tất cả các đỉnh con của} \(u\).
+
+Do thứ tự topo đảm bảo cha mẹ đứng trước con, ta cần \textbf{duyệt theo thứ tự topo ngược} để các đỉnh con được xử lý trước đỉnh cha.
+
+\subsubsection{Tìm hậu duệ}
+
+Tương tự, nếu người cha hoặc mẹ \(u\) thuộc mức thế hệ \(\ell\), thì người con \(v\) thuộc mức \(\ell-1\).
+
+Công thức chuyển trạng thái:
+
+\[\mathtt{level}[v]\gets \mathtt{level}[v]\cup \{\ell-1\mid \ell\in \mathtt{level}[u]\}\]
+
+Trong trường hợp này, trạng thái của một đỉnh phụ thuộc vào tất cả các đỉnh cha. Vì vậy, ta cần \textbf{duyệt theo thứ tự topo thuận}.
+
+\subsubsection{Giới hạn chuyển trạng thái}
+
+Ở cả hai hướng truy vấn, chỉ thực hiện chuyển trạng thái khi:
+
+\[|\ell|<k-1\]
+
+Điều này đảm bảo các mức thế hệ được sinh ra không vượt quá phạm vi số đời yêu cầu.
+
+\subsection{3.5. Vai trò của thứ tự topo trong quá trình quy hoạch động}
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.260\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.410\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.330\linewidth-1.3333\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Hướng truy vấn} & \color{black}\bfseries \textbf{Trạng thái phụ thuộc} & \color{black}\bfseries \textbf{Thứ tự xử lý} \\
+\endhead
+\rowcolor{PaleBlue} \texttt{ANCESTORS} & Các đỉnh con & Topo ngược \\
+\rowcolor{white} \texttt{DESCENDANTS} & Các đỉnh cha & Topo thuận \\
+\rowcolor{PaleBlue} \texttt{BOTH} & Xét hai hướng độc lập & Cả hai thứ tự \\
+\end{longtable}\endgroup
+
+Nếu duyệt theo thứ tự tùy ý, một đỉnh có thể được xử lý khi chưa nhận đủ các mức thế hệ từ những đỉnh mà nó phụ thuộc. Những mức được bổ sung sau đó sẽ không được truyền tiếp, dẫn đến kết quả thiếu hoặc phải xử lý lại nhiều lần.
+
+\textbf{Nhờ thứ tự topo, tại thời điểm xử lý một đỉnh, tập mức của đỉnh đó đã được xác định đầy đủ.} Do đó, ta chỉ cần xử lý mỗi đỉnh một lần.
+
+\subsection{3.6. Chứng minh tính đúng đắn}
+
+Ta chứng minh bằng quy nạp theo thứ tự duyệt topo.
+
+\begin{itemize}
+\item
+  \textbf{Cơ sở quy nạp:} Người trung tâm được khởi tạo với mức 0, các đỉnh còn lại có tập mức rỗng.
+\item
+  \textbf{Bước quy nạp:} Giả sử trạng thái của các đỉnh đã xử lý đều chính xác. Nhờ thứ tự topo, mọi trạng thái mà đỉnh hiện tại phụ thuộc đều đã được tính đầy đủ. Công thức chuyển trạng thái tổng hợp tất cả các mức hợp lệ từ những đỉnh này, do đó trạng thái của đỉnh hiện tại cũng chính xác.
+\end{itemize}
+
+Theo nguyên lý quy nạp, tập mức thế hệ của mọi đỉnh đều chính xác sau khi thuật toán kết thúc.
+
+\subsection{3.7. Dựng kết quả hiển thị}
+
+Sau khi hoàn tất quy hoạch động:
+
+\begin{itemize}
+\item
+  Lấy các đỉnh có tập mức khác rỗng theo thứ tự topo.
+\item
+  Giữ lại các cạnh tham gia ít nhất một lần chuyển trạng thái hợp lệ.
+\item
+  Gắn nhãn quan hệ dựa trên mức thế hệ và giới tính.
+\item
+  Phân tầng mỗi người theo mức xa người trung tâm nhất, đồng thời giữ lại tất cả các nhãn quan hệ.
+\end{itemize}
+
+\subsection{3.8. Độ phức tạp thuật toán}
+
+Gọi \(V\) là số đỉnh, \(E\) là số cạnh và \(k\) là số đời cần truy vấn.
+
+\begin{itemize}
+\item
+  Mỗi đỉnh được xử lý một lần theo thứ tự topo.
+\item
+  Mỗi cạnh có thể truyền tối đa \(k\) mức thế hệ.
+\item
+  Mỗi đỉnh lưu tối đa \(k\) mức thế hệ trong mỗi hướng truy vấn.
+\end{itemize}
+
+Với thao tác trên tập hợp có chi phí kỳ vọng \(O(1)\), ta có:
+
+\begin{itemize}
+\item
+  \textbf{Thời gian:} \(O(V + kE)\).
+\item
+  \textbf{Không gian:} \(O(kV + E)\).
+\end{itemize}
+
+Nếu \(k\) là một hằng số, cả hai độ phức tạp đều được rút gọn thành \(O(V + E)\).
+
+\section{4. Kiểm tra hôn nhân cận huyết bằng BFS}
+
+\subsection{4.2. Ý tưởng thuật toán}
+
+Nhóm sử dụng thuật toán \textbf{Breadth-First Search (BFS)} để tìm tổ tiên của từng người.
+
+BFS duyệt đồ thị theo từng lớp, tương ứng với từng thế hệ trong gia phả. Bắt đầu từ người cần kiểm tra, thuật toán lần lượt tìm cha mẹ, sau đó tìm ông bà và dừng lại khi đạt giới hạn ba đời.
+
+Gọi \(A(s)\) là tập hợp những người tìm được khi duyệt BFS từ người \(s\) trong phạm vi trên.
+
+Tập tổ tiên chung của hai người được xác định bằng phép giao:
+
+\[C = A(s_{1}) \cap A(s_{2})\]
+
+Trong đó, bản thân \(s\) cũng được đưa vào tập \(A(s)\) để phát hiện trường hợp một người là tổ tiên trực hệ của người còn lại trong phạm vi truy vấn.
+
+\subsection{4.3. Tại sao cần lưu đường đi thay vì chỉ lưu đỉnh?}
+
+Trong BFS thông thường, mỗi đỉnh được đánh dấu \texttt{VISITED} để tránh duyệt lại nhiều lần.
+
+Tuy nhiên, đối với bài toán này, giữa một người và tổ tiên của họ có thể tồn tại nhiều đường quan hệ khác nhau. Nếu chỉ lưu đỉnh và bỏ qua những đỉnh đã được thăm, chương trình có thể bỏ sót các đường quan hệ cần thiết để giải thích kết quả.
+
+Do đó, thay vì lưu một đỉnh trong hàng đợi, ta lưu \textbf{toàn bộ đường đi từ người nguồn đến đỉnh hiện tại}.
+
+Hai đường đi kết thúc tại cùng một đỉnh vẫn được xem là hai trạng thái khác nhau và đều được giữ lại làm bằng chứng.
+
+Việc lưu toàn bộ đường đi không gây chi phí quá lớn trong bài toán này vì phạm vi tìm kiếm chỉ giới hạn trong ba đời, tức mỗi đường chứa tối đa ba đỉnh.
+
+\subsection{4.4. Quy trình thực hiện thuật toán}
+
+\subsubsection{Tìm tổ tiên của từng người}
+
+Với mỗi người nguồn \(s\), khởi tạo hàng đợi Q chứa đường đi chỉ gồm đỉnh \(s\).
+
+Trong khi hàng đợi chưa rỗng:
+
+\begin{itemize}
+\item
+  Lấy đường đi \(P\) ở đầu hàng đợi, gọi \(u\) là đỉnh cuối cùng của \(P\).
+\item
+  Lưu \(P\) vào danh sách các đường đi từ \(s\) đến \(u\).
+\item
+  Nếu đường đi đã đạt giới hạn ba đời, dừng mở rộng.
+\item
+  Ngược lại, với mỗi phụ huynh \(v\) của \(u\), tạo đường đi mới bằng cách nối \(v\) vào cuối \(P\), sau đó đưa vào hàng đợi.
+\end{itemize}
+
+Sau khi BFS kết thúc, ta thu được tập tổ tiên của \(s\) cùng toàn bộ các đường quan hệ tương ứng.
+
+\subsubsection{Xác định tổ tiên chung và dựng bằng chứng}
+
+Thực hiện BFS độc lập từ hai nguồn \(s_{1}\) và \(s_{2}\), sau đó lấy giao hai tập kết quả.
+
+Với mỗi tổ tiên chung, truy xuất tất cả các đường đi từ hai nguồn đến tổ tiên đó.
+
+Hợp các đỉnh và cạnh xuất hiện trên những đường đi này để xây dựng đồ thị bằng chứng. Các cạnh trên đồ thị vẫn được biểu diễn theo chiều cha mẹ \(\rightarrow\) con như dữ liệu ban đầu.
+
+Nếu không tìm được tổ tiên chung, chương trình kết luận \textbf{chưa phát hiện quan hệ huyết thống trong phạm vi ba đời trên dữ liệu hiện có}.
+
+\subsection{4.5. Chứng minh tính đúng đắn}
+
+\textbf{BFS tìm được đầy đủ các đường quan hệ hợp lệ.}
+
+Ban đầu, đường đi chỉ chứa người nguồn, tương ứng với đời thứ nhất.
+
+Mỗi lần mở rộng, thuật toán xét tất cả phụ huynh của đỉnh cuối cùng. Do đó, mọi đường đi hợp lệ ở đời tiếp theo đều được tạo ra từ một đường đi ở đời trước.
+
+Vì thuật toán không loại bỏ các đường đi có chung đỉnh kết thúc, mọi đường quan hệ trong phạm vi ba đời đều được tìm thấy.
+
+\textbf{Phép giao xác định chính xác tập tổ tiên chung.}
+
+Một người \(u\) là tổ tiên chung trong phạm vi truy vấn khi và chỉ khi \(u\) xuất hiện trong cả hai tập \(A(s_{1})\) và \(A(s_{2})\).
+
+Do đó:
+
+\[u\in C\iff u\in A(s_1)\land u\in A(s_2)\]
+
+Vì hai tập kết quả BFS đều đầy đủ, phép giao không bỏ sót bất kỳ tổ tiên chung nào trong phạm vi yêu cầu.
+
+
+
+\mermaidfigure{figures/06-bang-chung.pdf}{}
+
+
+
+Thực hiện BFS từ hai nguồn, ta thu được:
+
+\[A(P05) = \{ P05,P03,P02,P01\}\]
+
+\[A(P06) = \{ P06,P04,P01,P02\}\]
+
+Tập tổ tiên chung là:
+
+\[C = \{ P01,P02\}\]
+
+Các đường quan hệ được tìm thấy:
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.220\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.420\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.360\linewidth-1.3333\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Tổ tiên chung} & \color{black}\bfseries \textbf{Đường từ P05} & \color{black}\bfseries \textbf{Đường từ P06} \\
+\endhead
+\rowcolor{PaleBlue} P01 & P05 \(\rightarrow\) P03 \(\rightarrow\) P01 & P06 \(\rightarrow\) P04 \(\rightarrow\) P01 \\
+\rowcolor{white} P02 & P05 \(\rightarrow\) P02; P05 \(\rightarrow\) P03 \(\rightarrow\) P02 & P06 \(\rightarrow\) P04 \(\rightarrow\) P02 \\
+\end{longtable}\endgroup
+
+Kết quả gồm hai tổ tiên chung và năm đường quan hệ huyết thống. Đặc biệt, cả hai đường từ P05 đến P02 đều được giữ lại để dựng đồ thị bằng chứng.
+
+\subsection{4.7. Độ phức tạp thuật toán}
+
+Gọi \(V\) là số đỉnh, \(E\) là số cạnh và \(C\) là số tổ tiên chung tìm được.
+
+\subsubsection{Độ phức tạp thời gian}
+
+Do phạm vi truy vấn chỉ giới hạn trong ba đời, mỗi đường đi chứa tối đa hai cạnh.
+
+Với mỗi nguồn \(s\), số đường đi được tạo ra là:
+
+\[P_{s} = 1 + \deg^{-}(s) + \sum_{p \in Parents(s)}^{}\deg^{-}(p)\]
+
+Trong đó, \(\deg^{-}(u)\) là số phụ huynh được ghi nhận của \(u\).
+
+Do không có cạnh trùng lặp và cạnh tự nối, các nhóm cạnh đi vào \(s\) và từng phụ huynh của \(s\) không trùng nhau. Vì vậy:
+
+\[P_{s} \leq 1 + E\]
+
+Từ đó, chi phí của từng bước là:
+
+\begin{itemize}
+\item
+  \textbf{Xây dựng danh sách phụ huynh:} \(O(V + E)\).
+\item
+  \textbf{Thực hiện hai lượt BFS:} \(O(E + 1)\).
+\item
+  \textbf{Lấy giao và dựng đồ thị bằng chứng:} \(O(V + E)\), với các thao tác bảng băm có chi phí kỳ vọng hằng số.
+\item
+  \textbf{Sắp xếp ID tổ tiên chung:} \(O(C\log(C + 1))\).
+\end{itemize}
+
+Tổng độ phức tạp thời gian kỳ vọng:
+
+\[\boxed{O(V+E+C\log(C+1))}\]
+
+\subsubsection{Độ phức tạp không gian}
+
+\begin{itemize}
+\item
+  Danh sách phụ huynh chiếm \(O(V + E)\).
+\item
+  Hàng đợi và danh sách các đường đi chiếm \(O(E + 1)\), do mỗi đường chứa tối đa ba đỉnh.
+\item
+  Đồ thị bằng chứng chiếm \(O(V + E)\).
+\end{itemize}
+
+Tổng độ phức tạp không gian:
+
+\[\boxed{O(V+E)}\]
+
+Lưu ý rằng cận độ phức tạp trên có được nhờ giới hạn ba đời. Nếu mở rộng phạm vi truy vấn, số đường đi cần lưu có thể tăng theo cấp số nhân.
+
+\section{6.1. Hạn chế hiện tại}
+
+\textbf{Chưa tối ưu việc truy xuất dữ liệu từ cơ sở dữ liệu}
+
+Các thuật toán hiện tại nhận toàn bộ tập đỉnh và tập cạnh làm đầu vào, trong khi mỗi truy vấn thường chỉ liên quan đến một phần nhỏ của đồ thị gia phả.
+
+Do đó, ngay cả khi chỉ truy vấn gia phả trong vài đời, hệ thống vẫn phải tải toàn bộ dữ liệu, xây dựng danh sách kề và thực hiện các bước tiền xử lý với chi phí \(O(V + E)\).
+
+Khi cơ sở dữ liệu mở rộng đến hàng triệu thành viên, việc tải và xử lý toàn bộ đồ thị sẽ gây lãng phí thời gian, bộ nhớ và chi phí truyền tải dữ liệu.
+
+\section{6.2. Hướng phát triển}
+
+\textbf{Truy xuất và xử lý đồ thị con theo phạm vi truy vấn}
+
+Thay vì tải toàn bộ đồ thị vào bộ nhớ, hệ thống có thể tận dụng cơ sở dữ liệu để truy xuất những đỉnh và cạnh thực sự liên quan đến truy vấn.
+
+\begin{itemize}
+\item
+  Xây dựng chỉ mục trên ID cha mẹ và ID con để hỗ trợ truy xuất theo cả hai chiều.
+\item
+  Sử dụng truy vấn đệ quy (Recursive CTE) hoặc truy xuất theo từng lớp thế hệ để xác định đồ thị con cần thiết.
+\item
+  Chỉ thực hiện sắp xếp topo và quy hoạch động trên đồ thị con thu được.
+\item
+  Chuyển việc kiểm tra tính hợp lệ của đồ thị sang thời điểm cập nhật dữ liệu, thay vì kiểm tra lại toàn bộ đồ thị trước mỗi truy vấn.
+\end{itemize}
+
+Gọi \(V'\) và \(E'\) lần lượt là số đỉnh và số cạnh thuộc phạm vi truy vấn. Khi đó, chi phí xử lý thuật toán sẽ phụ thuộc vào \(V'\) và \(E'\) thay vì kích thước toàn bộ đồ thị \(V\) và \(E\).
+
+\begingroup\small\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.42}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.340\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.330\linewidth-1.3333\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.330\linewidth-1.3333\tabcolsep\relax}@{}}
+\rowcolor{white} \color{black}\bfseries \textbf{Tiêu chí} & \color{black}\bfseries \textbf{Hiện tại} & \color{black}\bfseries \textbf{Sau cải tiến} \\
+\endhead
+\rowcolor{PaleBlue} Dữ liệu đầu vào & Toàn bộ đồ thị & Đồ thị con liên quan \\
+\rowcolor{white} Sắp xếp topo & \(O(V + E)\) & \(O(V' + E')\) \\
+\rowcolor{PaleBlue} Quy hoạch động & \(O(V + kE)\) & \(O(V' + kE')\) \\
+\rowcolor{white} Bộ nhớ & \(O(kV + E)\) & \(O(kV' + E')\) \\
+\end{longtable}\endgroup
+
+Các độ phức tạp sau cải tiến chưa bao gồm chi phí truy xuất dữ liệu từ cơ sở dữ liệu.
+
+\textbf{Mục tiêu của hướng phát triển này là làm cho chi phí xử lý phụ thuộc chủ yếu vào phạm vi truy vấn, thay vì quy mô toàn bộ cơ sở dữ liệu.} Đây là yếu tố quan trọng để đưa hệ thống từ mô hình thử nghiệm sang ứng dụng thực tế.
+
+\end{document}

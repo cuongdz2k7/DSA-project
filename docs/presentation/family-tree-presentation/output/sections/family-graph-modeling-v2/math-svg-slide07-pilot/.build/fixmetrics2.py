@@ -1,0 +1,4 @@
+p='docs/presentation/family-tree-presentation/output/sections/family-graph-modeling-v2/math-svg-slide07-pilot/.build/math-renderer/render.mjs';s=open(p,encoding='utf-8-sig').read()
+s=s.replace(" svg=svg.replace(/currentColor/g,'#000000').replace(/style=\"[^\"]*\"/g,'');\n svg=svg.replace(/width=\"[0-9.]+ex\"/,`width=\"${(widthPt/72*96).toFixed(4)}px\"`).replace(/height=\"[0-9.]+ex\"/,`height=\"${(heightPt/72*96).toFixed(4)}px\"`);", " svg=svg.replace(/currentColor/g,'#000000').replace(/style=\"[^\"]*\"/g,'');")
+s=s.replace(" const scale=f.pt*0.5; const widthPt=wEx*scale,heightPt=hEx*scale;", " const scale=f.pt*0.5; const widthPt=wEx*scale,heightPt=hEx*scale;\n svg=svg.replace(/width=\"[0-9.]+ex\"/,`width=\"${(widthPt/72*96).toFixed(4)}px\"`).replace(/height=\"[0-9.]+ex\"/,`height=\"${(heightPt/72*96).toFixed(4)}px\``);")
+open(p,'w',encoding='utf-8').write(s)

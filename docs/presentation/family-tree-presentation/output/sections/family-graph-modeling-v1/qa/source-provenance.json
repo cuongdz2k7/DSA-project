@@ -1,0 +1,81 @@
+[
+  {
+    "kind": "sectionPlan",
+    "path": "C:\\Users\\Cuong\\.codex\\plans\\01a15f3d-0b30-7c62-b217-b0d6fca39e32\\01a1600d-1199-7cb2-9c3a-de0994213a57\\PLAN.md",
+    "snapshot": ".build\\sources\\SECTION_PLAN.md",
+    "sha256": "ead96a60d02c19364204d693705dc105733329ce12f9fa6673df0e59381bd2cc"
+  },
+  {
+    "kind": "storyboard",
+    "path": "C:\\Users\\Cuong\\.codex\\plans\\01a15f3d-0b30-7c62-b217-b0d6fca39e32\\01a16015-a1bb-7313-bd20-4a3e9ad3ca3e\\PLAN.md",
+    "snapshot": ".build\\sources\\VISUAL_STORYBOARD.md",
+    "sha256": "0f7fb33331bbeb6cb5290f386ed6aa2aacb7149651c22a0d09e1b56ab6037a3a"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\AGENTS.md",
+    "sha256": "8cea98a5f4585fd96e3a5e314f5f6a8890e17af78b5bed2dbc970e120267f951",
+    "buildInputSha256": "761df1897ddcefa537e8ef01a6e47fdcfa8601d68667158d6368b71b038050e6",
+    "note": "Workflow status updated after section delivery; user authorization and product paths recorded. Content/design source rules unchanged."
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\rules\\DESIGN_RULES.md",
+    "sha256": "d1d9e45f7a4aff2f2ef6ecbd3efa6a16dc0019a0eade4b892c3fbc01f56dd151"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\rules\\VISUAL_RULES.md",
+    "sha256": "de2ecadfc9a9196ae5b7af884e0816fd57de55dde0ac813c4ecf5b5704c8a9f9"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\rules\\EDITING_RULES.md",
+    "sha256": "aaee515297030fb1901bed1e91ebfb7d4789c6e00f6b6310dab1ef3230d2bd8c"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\rules\\CONTENT_RULES.md",
+    "sha256": "cae3041a4a8204da3ec12ce798b29f87e187971c21715e65138c507ff79268d2"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\content\\GLOBAL_NARRATIVE_STRATEGY.md",
+    "sha256": "6943b73d7697bc65b95708868fc21e36f588839078633ace00d22bbe95eac887"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\contracts\\resolved_manifest.json",
+    "sha256": "49d1573f62dff1d69e4071a62bc09b8932518d87aa9bce163c2951540762c236"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\contracts\\design-profile.json",
+    "sha256": "51e6f977150bae0e407c9a05079ccbaa3fddf615862980ef1d9622c5d1646f88"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\contracts\\base_template.pptx",
+    "sha256": "57fdf5c36b5a45ebc1073485283c696fb9d0e9f8c7660824108dda12d1a55102"
+  },
+  {
+    "kind": "project contract",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\templates\\template.pptx",
+    "sha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9"
+  },
+  {
+    "kind": "implementation or model contract; static review only",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\contracts\\model-contract.md",
+    "sha256": "a45102d672431bdfa8d570c7236497af612d1ec0ed04ffb9711fce6c2a3ee1b2"
+  },
+  {
+    "kind": "implementation or model contract; static review only",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\src\\main\\java\\com\\familygraph\\model\\graph\\FamilyGraph.java",
+    "sha256": "9c7ae3a5075193a0be8bdb6727bc85ce86d4e3dd09e6b848003bc1881b25c772"
+  },
+  {
+    "kind": "implementation or model contract; static review only",
+    "path": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\src\\main\\java\\com\\familygraph\\familytree\\FamilyTreeBuilder.java",
+    "sha256": "a64bedfaa82fd4e474e11725cc1b00c7bf9dd7d62314fa6902e4b35bca764b50"
+  }
+]

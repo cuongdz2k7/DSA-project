@@ -1,0 +1,771 @@
+{
+  "inventory": [
+    {
+      "id": "fg-motivation",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-multihop",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-input",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-family-query",
+      "nodes": {
+        "total": 1,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-common-query",
+      "nodes": {
+        "total": 5,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-graph-model",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-model",
+      "nodes": {
+        "total": 1,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-direction",
+      "nodes": {
+        "total": 2,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-dag",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-not-tree",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-adjacency",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-memory",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "fg-ready",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-input-validation",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-pipeline-overview",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-parse-structure",
+      "nodes": {
+        "total": 13,
+        "missing": []
+      },
+      "edges": {
+        "total": 13,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 2,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "input-normalize-model",
+      "nodes": {
+        "total": 6,
+        "missing": []
+      },
+      "edges": {
+        "total": 5,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-three-states",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 10,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "nodes": {
+        "total": 9,
+        "missing": []
+      },
+      "edges": {
+        "total": 11,
+        "missing": []
+      },
+      "cards": {
+        "total": 10,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-visited-proof",
+      "nodes": {
+        "total": 6,
+        "missing": []
+      },
+      "edges": {
+        "total": 6,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "nodes": {
+        "total": 4,
+        "missing": []
+      },
+      "edges": {
+        "total": 4,
+        "missing": []
+      },
+      "cards": {
+        "total": 13,
+        "missing": []
+      }
+    },
+    {
+      "id": "dfs-complexity",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-kahn",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-motivation",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 2,
+        "missing": []
+      }
+    },
+    {
+      "id": "topo-definition",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-preparation",
+      "nodes": {
+        "total": 3,
+        "missing": []
+      },
+      "edges": {
+        "total": 2,
+        "missing": []
+      },
+      "cards": {
+        "total": 4,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-explainer",
+      "nodes": {
+        "total": 2,
+        "missing": []
+      },
+      "edges": {
+        "total": 1,
+        "missing": []
+      },
+      "cards": {
+        "total": 5,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 3,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-complexity",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-family-tree",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-pipeline-overview",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 4,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-builder-method",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-dp-order",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 3,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-builder-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 3,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-label-rules",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 8,
+        "missing": []
+      }
+    },
+    {
+      "id": "family-label-trace",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "kahn-family-tree",
+      "nodes": {
+        "total": 8,
+        "missing": []
+      },
+      "edges": {
+        "total": 8,
+        "missing": []
+      },
+      "cards": {
+        "total": 2,
+        "missing": []
+      }
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-problem-io",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 0,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-path-idea",
+      "nodes": {
+        "total": 6,
+        "missing": []
+      },
+      "edges": {
+        "total": 7,
+        "missing": []
+      },
+      "cards": {
+        "total": 5,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-project-flow",
+      "nodes": {
+        "total": 7,
+        "missing": []
+      },
+      "edges": {
+        "total": 6,
+        "missing": []
+      },
+      "cards": {
+        "total": 4,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-bfs-method",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 8,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "nodes": {
+        "total": 7,
+        "missing": []
+      },
+      "edges": {
+        "total": 7,
+        "missing": []
+      },
+      "cards": {
+        "total": 5,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-common-evidence",
+      "nodes": {
+        "total": 15,
+        "missing": []
+      },
+      "edges": {
+        "total": 14,
+        "missing": []
+      },
+      "cards": {
+        "total": 10,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "nodes": {
+        "total": 6,
+        "missing": []
+      },
+      "edges": {
+        "total": 7,
+        "missing": []
+      },
+      "cards": {
+        "total": 1,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-path-count",
+      "nodes": {
+        "total": 5,
+        "missing": []
+      },
+      "edges": {
+        "total": 4,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-complexity",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 6,
+        "missing": []
+      }
+    },
+    {
+      "id": "relationship-memory",
+      "nodes": {
+        "total": 0,
+        "missing": []
+      },
+      "edges": {
+        "total": 0,
+        "missing": []
+      },
+      "cards": {
+        "total": 5,
+        "missing": []
+      }
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

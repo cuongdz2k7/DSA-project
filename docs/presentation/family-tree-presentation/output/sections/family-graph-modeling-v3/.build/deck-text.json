@@ -1,0 +1,5351 @@
+[
+  {
+    "slide": 1,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s01_title",
+        "text": "Quan h\u1ec7 gi\u00e1n ti\u1ebfp c\u1ea7n \u0111\u01b0\u1ee3c ki\u1ec3m tra",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Quan h\u1ec7 gi\u00e1n ti\u1ebfp c\u1ea7n \u0111\u01b0\u1ee3c ki\u1ec3m tra",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_prompt",
+        "text": "T\u00ecnh hu\u1ed1ng gi\u1ea3 \u0111\u1ecbnh: d\u00f9ng ghi ch\u00e9p gia \u0111\u00ecnh \u0111\u1ec3 tr\u1ea3 l\u1eddi nh\u1eefng c\u00e2u h\u1ecfi qua nhi\u1ec1u th\u1ebf h\u1ec7.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "T\u00ecnh hu\u1ed1ng gi\u1ea3 \u0111\u1ecbnh: d\u00f9ng ghi ch\u00e9p gia \u0111\u00ecnh \u0111\u1ec3 tr\u1ea3 l\u1eddi nh\u1eefng c\u00e2u h\u1ecfi qua nhi\u1ec1u th\u1ebf h\u1ec7.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_source",
+        "text": "Source: Brief project \u0111\u00e3 th\u1ed1ng nh\u1ea5t",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Brief project \u0111\u00e3 th\u1ed1ng nh\u1ea5t",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_page",
+        "text": "01",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "01",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_situation_head",
+        "text": "Hai nhu c\u1ea7u t\u1eeb c\u00f9ng d\u1eef li\u1ec7u gia ph\u1ea3",
+        "geom": [
+          813816,
+          1691640,
+          7498080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Hai nhu c\u1ea7u t\u1eeb c\u00f9ng d\u1eef li\u1ec7u gia ph\u1ea3",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_situation",
+        "text": "M\u1ed9t ng\u01b0\u1eddi mu\u1ed1n xem nh\u00e1nh t\u1ed5 ti\u00ean. M\u1ed9t c\u1eb7p ng\u01b0\u1eddi c\u1ea7n ki\u1ec3m tra h\u00f4n nh\u00e2n c\u1eadn huy\u1ebft.",
+        "geom": [
+          813816,
+          2148840,
+          7498080,
+          320040
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed9t ng\u01b0\u1eddi mu\u1ed1n xem nh\u00e1nh t\u1ed5 ti\u00ean. M\u1ed9t c\u1eb7p ng\u01b0\u1eddi c\u1ea7n ki\u1ec3m tra h\u00f4n nh\u00e2n c\u1eadn huy\u1ebft.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_need_head",
+        "text": "Kh\u00f3 kh\u0103n n\u1eb1m \u1edf quan h\u1ec7 gi\u00e1n ti\u1ebfp",
+        "geom": [
+          813816,
+          2953512,
+          7498080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Kh\u00f3 kh\u0103n n\u1eb1m \u1edf quan h\u1ec7 gi\u00e1n ti\u1ebfp",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_reason",
+        "text": "Ghi ch\u00e9p x\u00e1c nh\u1eadn t\u1eebng quan h\u1ec7 tr\u1ef1c ti\u1ebfp. C\u00e2u tr\u1ea3 l\u1eddi l\u1ea1i ph\u1ee5 thu\u1ed9c nhi\u1ec1u quan h\u1ec7 n\u1ed1i ti\u1ebfp.",
+        "geom": [
+          813816,
+          3474720,
+          7498080,
+          320040
+        ],
+        "runs": [
+          {
+            "t": "Ghi ch\u00e9p x\u00e1c nh\u1eadn t\u1eebng quan h\u1ec7 tr\u1ef1c ti\u1ebfp. C\u00e2u tr\u1ea3 l\u1eddi l\u1ea1i ph\u1ee5 thu\u1ed9c nhi\u1ec1u quan h\u1ec7 n\u1ed1i ti\u1ebfp.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s01_body_conclusion",
+        "text": "C\u1ea7n k\u1ebft h\u1ee3p \u0111\u00fang quan h\u1ec7, gi\u1edbi h\u1ea1n ph\u1ea1m vi v\u00e0 gi\u1eef c\u0103n c\u1ee9 cho k\u1ebft lu\u1eadn.",
+        "geom": [
+          813816,
+          4096512,
+          7498080,
+          320040
+        ],
+        "runs": [
+          {
+            "t": "C\u1ea7n k\u1ebft h\u1ee3p \u0111\u00fang quan h\u1ec7, gi\u1edbi h\u1ea1n ph\u1ea1m vi v\u00e0 gi\u1eef c\u0103n c\u1ee9 cho k\u1ebft lu\u1eadn.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 2,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s02_title",
+        "text": "M\u1ed9t m\u00f4 h\u00ecnh ph\u1ee5c v\u1ee5 hai y\u00eau c\u1ea7u",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed9t m\u00f4 h\u00ecnh ph\u1ee5c v\u1ee5 hai y\u00eau c\u1ea7u",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_prompt",
+        "text": "B\u00e0i to\u00e1n: t\u1eeb records, x\u00e2y d\u1ef1ng m\u00f4 h\u00ecnh quan h\u1ec7 c\u00f3 th\u1ec3 truy xu\u1ea5t theo ph\u1ea1m vi c\u1ee7a project.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "B\u00e0i to\u00e1n: t\u1eeb records, x\u00e2y d\u1ef1ng m\u00f4 h\u00ecnh quan h\u1ec7 c\u00f3 th\u1ec3 truy xu\u1ea5t theo ph\u1ea1m vi c\u1ee7a project.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_source",
+        "text": "Source: Brief project \u0111\u00e3 th\u1ed1ng nh\u1ea5t",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Brief project \u0111\u00e3 th\u1ed1ng nh\u1ea5t",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_page",
+        "text": "02",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "02",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_family_head",
+        "text": "X\u00e2y d\u1ef1ng gia ph\u1ea3",
+        "geom": [
+          813816,
+          1737360,
+          3429000,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "X\u00e2y d\u1ef1ng gia ph\u1ea3",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_family",
+        "text": "X\u00e1c \u0111\u1ecbnh nh\u1eefng ng\u01b0\u1eddi v\u00e0 quan h\u1ec7thu\u1ed9c nh\u00e1nh, h\u01b0\u1edbng v\u00e0 s\u1ed1 \u0111\u1eddi y\u00eau c\u1ea7u.K\u1ebft qu\u1ea3 d\u00f9ng \u0111\u1ec3 tr\u00ecnh b\u00e0y gia ph\u1ea3.",
+        "geom": [
+          813816,
+          2331720,
+          3429000,
+          731520
+        ],
+        "runs": [
+          {
+            "t": "X\u00e1c \u0111\u1ecbnh nh\u1eefng ng\u01b0\u1eddi v\u00e0 quan h\u1ec7",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "thu\u1ed9c nh\u00e1nh, h\u01b0\u1edbng v\u00e0 s\u1ed1 \u0111\u1eddi y\u00eau c\u1ea7u.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "K\u1ebft qu\u1ea3 d\u00f9ng \u0111\u1ec3 tr\u00ecnh b\u00e0y gia ph\u1ea3.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_marriage_head",
+        "text": "Ki\u1ec3m tra h\u00f4n nh\u00e2nc\u1eadn huy\u1ebft",
+        "geom": [
+          4590288,
+          1627632,
+          3749040,
+          621792
+        ],
+        "runs": [
+          {
+            "t": "Ki\u1ec3m tra h\u00f4n nh\u00e2n",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          },
+          {
+            "t": "c\u1eadn huy\u1ebft",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_marriage",
+        "text": "X\u00e9t c\u1eb7p ng\u01b0\u1eddi theo ti\u00eau ch\u00ed t\u1ed5 ti\u00ean chungtrong ba \u0111\u1eddi c\u1ee7a project. K\u1ebft lu\u1eadn c\u1ea7nc\u00e1c \u0111\u01b0\u1eddng quan h\u1ec7 l\u00e0m b\u1eb1ng ch\u1ee9ng.",
+        "geom": [
+          4590288,
+          2331720,
+          3749040,
+          731520
+        ],
+        "runs": [
+          {
+            "t": "X\u00e9t c\u1eb7p ng\u01b0\u1eddi theo ti\u00eau ch\u00ed t\u1ed5 ti\u00ean chung",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "trong ba \u0111\u1eddi c\u1ee7a project. K\u1ebft lu\u1eadn c\u1ea7n",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "c\u00e1c \u0111\u01b0\u1eddng quan h\u1ec7 l\u00e0m b\u1eb1ng ch\u1ee9ng.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_reason",
+        "text": "Hai y\u00eau c\u1ea7u d\u00f9ng c\u00f9ng quan h\u1ec7, nh\u01b0ng c\u1ea7n hai d\u1ea1ng k\u1ebft qu\u1ea3 kh\u00e1c nhau.",
+        "geom": [
+          813816,
+          3621024,
+          7498080,
+          292608
+        ],
+        "runs": [
+          {
+            "t": "Hai y\u00eau c\u1ea7u d\u00f9ng c\u00f9ng quan h\u1ec7, nh\u01b0ng c\u1ea7n hai d\u1ea1ng k\u1ebft qu\u1ea3 kh\u00e1c nhau.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s02_body_conclusion",
+        "text": "Tr\u01b0\u1edbc khi ch\u1ecdn m\u00f4 h\u00ecnh, c\u1ea7n x\u00e1c \u0111\u1ecbnh d\u1eef li\u1ec7u nh\u1eadn v\u00e0o v\u00e0 k\u1ebft qu\u1ea3 ph\u1ea3i tr\u1ea3.",
+        "geom": [
+          813816,
+          4133088,
+          7498080,
+          292608
+        ],
+        "runs": [
+          {
+            "t": "Tr\u01b0\u1edbc khi ch\u1ecdn m\u00f4 h\u00ecnh, c\u1ea7n x\u00e1c \u0111\u1ecbnh d\u1eef li\u1ec7u nh\u1eadn v\u00e0o v\u00e0 k\u1ebft qu\u1ea3 ph\u1ea3i tr\u1ea3.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 3,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s03_title",
+        "text": "Input ghi ng\u01b0\u1eddi v\u00e0 quan h\u1ec7 tr\u1ef1c ti\u1ebfp",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Input ghi ng\u01b0\u1eddi v\u00e0 quan h\u1ec7 tr\u1ef1c ti\u1ebfp",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_prompt",
+        "text": "D\u1eef li\u1ec7u gi\u1ea3 \u0111\u1ecbnh A\u2013F \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean xuy\u00ean su\u1ed1t ph\u1ea7n n\u00e0y.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "D\u1eef li\u1ec7u gi\u1ea3 \u0111\u1ecbnh A\u2013F \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean xuy\u00ean su\u1ed1t ph\u1ea7n n\u00e0y.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_source",
+        "text": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_page",
+        "text": "03",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "03",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_persons_head",
+        "text": "Ng\u01b0\u1eddi",
+        "geom": [
+          813816,
+          1591056,
+          2103120,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Ng\u01b0\u1eddi",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_relations_head",
+        "text": "Quan h\u1ec7",
+        "geom": [
+          3264408,
+          1591056,
+          1783080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Quan h\u1ec7",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_identity_head",
+        "text": "ID n\u1ed1i d\u1eef li\u1ec7u",
+        "geom": [
+          5522976,
+          1737360,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "ID n\u1ed1i d\u1eef li\u1ec7u",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_identity",
+        "text": "ID duy nh\u1ea5t nh\u1eadn di\u1ec7n m\u1ed9t ng\u01b0\u1eddi.",
+        "geom": [
+          5522976,
+          2331720,
+          2834640,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "ID duy nh\u1ea5t nh\u1eadn di\u1ec7n m\u1ed9t ng\u01b0\u1eddi.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_reason",
+        "text": "C\u00f9ng ID n\u1ed1i \u0111\u00fang ng\u01b0\u1eddi gi\u1eefab\u1ea3ng ng\u01b0\u1eddi v\u00e0 b\u1ea3ng quan h\u1ec7.",
+        "geom": [
+          5522976,
+          2761488,
+          2834640,
+          548640
+        ],
+        "runs": [
+          {
+            "t": "C\u00f9ng ID n\u1ed1i \u0111\u00fang ng\u01b0\u1eddi gi\u1eefa",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "b\u1ea3ng ng\u01b0\u1eddi v\u00e0 b\u1ea3ng quan h\u1ec7.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_conclusion",
+        "text": "C l\u00e0 cha/m\u1eb9 c\u1ee7a E; ch\u01b0a ph\u1ea3idanh s\u00e1ch to\u00e0n b\u1ed9 t\u1ed5 ti\u00ean E.",
+        "geom": [
+          5522976,
+          3520440,
+          2834640,
+          548640
+        ],
+        "runs": [
+          {
+            "t": "C l\u00e0 cha/m\u1eb9 c\u1ee7a E; ch\u01b0a ph\u1ea3i",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "danh s\u00e1ch to\u00e0n b\u1ed9 t\u1ed5 ti\u00ean E.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s03_body_isolated",
+        "text": "F c\u00f3 m\u1eb7t, ch\u01b0a c\u00f3 quan h\u1ec7 ghi nh\u1eadn.",
+        "geom": [
+          5522976,
+          4206240,
+          2834640,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "F c\u00f3 m\u1eb7t, ch\u01b0a c\u00f3 quan h\u1ec7 ghi nh\u1eadn.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 4,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s04_title",
+        "text": "Output c\u1ea7n k\u1ebft lu\u1eadn c\u00f9ng b\u1eb1ng ch\u1ee9ng",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Output c\u1ea7n k\u1ebft lu\u1eadn c\u00f9ng b\u1eb1ng ch\u1ee9ng",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_prompt",
+        "text": "Y\u00eau c\u1ea7u truy v\u1ea5n quy\u1ebft \u0111\u1ecbnh ph\u1ea1m vi, d\u1ea1ng k\u1ebft qu\u1ea3 v\u00e0 c\u00e1ch gi\u1ea3i th\u00edch k\u1ebft lu\u1eadn.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "Y\u00eau c\u1ea7u truy v\u1ea5n quy\u1ebft \u0111\u1ecbnh ph\u1ea1m vi, d\u1ea1ng k\u1ebft qu\u1ea3 v\u00e0 c\u00e1ch gi\u1ea3i th\u00edch k\u1ebft lu\u1eadn.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_source",
+        "text": "Source: Model contract v\u00e0 ti\u00eau ch\u00ed project",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Model contract v\u00e0 ti\u00eau ch\u00ed project",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_page",
+        "text": "04",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "04",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_view_head",
+        "text": "Gia ph\u1ea3 theo y\u00eau c\u1ea7u",
+        "geom": [
+          813816,
+          1600200,
+          7498080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Gia ph\u1ea3 theo y\u00eau c\u1ea7u",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_view_in",
+        "text": "Nh\u1eadn: \u0111\u1ed1i t\u01b0\u1ee3ng, h\u01b0\u1edbng truy xu\u1ea5t v\u00e0 s\u1ed1 \u0111\u1eddi.",
+        "geom": [
+          813816,
+          2103120,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "Nh\u1eadn: \u0111\u1ed1i t\u01b0\u1ee3ng, h\u01b0\u1edbng truy xu\u1ea5t v\u00e0 s\u1ed1 \u0111\u1eddi.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_view_out",
+        "text": "Tr\u1ea3: ng\u01b0\u1eddi, c\u1ea1nh v\u00e0 nh\u00e3n thu\u1ed9c ph\u1ea1m vi. S\u1ed1 \u0111\u1eddi t\u00ednh c\u1ea3 \u0111\u1ed1i t\u01b0\u1ee3ng xu\u1ea5t ph\u00e1t.",
+        "geom": [
+          813816,
+          2432304,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "Tr\u1ea3: ng\u01b0\u1eddi, c\u1ea1nh v\u00e0 nh\u00e3n thu\u1ed9c ph\u1ea1m vi. S\u1ed1 \u0111\u1eddi t\u00ednh c\u1ea3 \u0111\u1ed1i t\u01b0\u1ee3ng xu\u1ea5t ph\u00e1t.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_check_head",
+        "text": "Ki\u1ec3m tra c\u1eb7p ng\u01b0\u1eddi",
+        "geom": [
+          813816,
+          2999232,
+          7498080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Ki\u1ec3m tra c\u1eb7p ng\u01b0\u1eddi",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_reason",
+        "text": "\u0110\u01b0\u1eddng quan h\u1ec7 gi\u1ea3i th\u00edch v\u00ec sao k\u1ebft lu\u1eadn ki\u1ec3m tra \u0111\u01b0\u1ee3c \u0111\u01b0a ra.",
+        "geom": [
+          813816,
+          3822192,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u01b0\u1eddng quan h\u1ec7 gi\u1ea3i th\u00edch v\u00ec sao k\u1ebft lu\u1eadn ki\u1ec3m tra \u0111\u01b0\u1ee3c \u0111\u01b0a ra.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_negative",
+        "text": "Kh\u00f4ng t\u00ecm th\u1ea5y: ch\u1ec9 k\u1ebft lu\u1eadn kh\u00f4ng ph\u00e1t hi\u1ec7n trong d\u1eef li\u1ec7u v\u00e0 ph\u1ea1m vi \u0111\u00e3 x\u00e9t.",
+        "geom": [
+          813816,
+          4142232,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "Kh\u00f4ng t\u00ecm th\u1ea5y: ch\u1ec9 k\u1ebft lu\u1eadn kh\u00f4ng ph\u00e1t hi\u1ec7n trong d\u1eef li\u1ec7u v\u00e0 ph\u1ea1m vi \u0111\u00e3 x\u00e9t.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s04_body_criterion__prose_01",
+        "text": "C\u00f3 t\u1ed5 ti\u00ean chung trong ba \u0111\u1eddi ",
+        "geom": [
+          813816,
+          3543300,
+          2025872,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "C\u00f3 t\u1ed5 ti\u00ean chung trong ba \u0111\u1eddi ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s04_body_criterion__math_02",
+        "text": "\u21d2",
+        "geom": [
+          2839688,
+          3543300,
+          190615,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "\u21d2",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s04_body_criterion__prose_03",
+        "text": " th\u1ecfa ti\u00eau ch\u00ed c\u1eadn huy\u1ebft c\u1ee7a project.",
+        "geom": [
+          3030303,
+          3543300,
+          2432399,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " th\u1ecfa ti\u00eau ch\u00ed c\u1eadn huy\u1ebft c\u1ee7a project.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 5,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_title",
+        "text": "N\u1ed1i b\u1ea3n ghi \u0111\u1ec3 suy ra quan h\u1ec7 gi\u00e1n ti\u1ebfp",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "N\u1ed1i b\u1ea3n ghi \u0111\u1ec3 suy ra quan h\u1ec7 gi\u00e1n ti\u1ebfp",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_prompt",
+        "text": "Mu\u1ed1n t\u00ecm \u0111\u1ebfn \u00f4ng/b\u00e0 c\u1ee7a E ph\u1ea3i d\u00f9ng nh\u1eefng quan h\u1ec7 n\u00e0o?",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "Mu\u1ed1n t\u00ecm \u0111\u1ebfn \u00f4ng/b\u00e0 c\u1ee7a E ph\u1ea3i d\u00f9ng nh\u1eefng quan h\u1ec7 n\u00e0o?",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_source",
+        "text": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_page",
+        "text": "05",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "05",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_records_head",
+        "text": "C\u00e1c quan h\u1ec7 \u0111\u00e3 c\u00f3",
+        "geom": [
+          813816,
+          1645920,
+          2560320,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "C\u00e1c quan h\u1ec7 \u0111\u00e3 c\u00f3",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_reason_head",
+        "text": "Qua m\u1ed9t ng\u01b0\u1eddi trung gian",
+        "geom": [
+          3675888,
+          1645920,
+          4572000,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Qua m\u1ed9t ng\u01b0\u1eddi trung gian",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_premise1",
+        "text": "C l\u00e0 cha/m\u1eb9 c\u1ee7a E.",
+        "geom": [
+          3675888,
+          2258568,
+          4645152,
+          292608
+        ],
+        "runs": [
+          {
+            "t": "C l\u00e0 cha/m\u1eb9 c\u1ee7a E.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_premise2",
+        "text": "A v\u00e0 B l\u00e0 cha/m\u1eb9 c\u1ee7a C.K\u1ebft h\u1ee3p qua c\u00f9ng ID C \u0111\u1ec3 n\u1ed1i hai th\u1ebf h\u1ec7.",
+        "geom": [
+          3675888,
+          2761488,
+          4645152,
+          548640
+        ],
+        "runs": [
+          {
+            "t": "A v\u00e0 B l\u00e0 cha/m\u1eb9 c\u1ee7a C.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "K\u1ebft h\u1ee3p qua c\u00f9ng ID C \u0111\u1ec3 n\u1ed1i hai th\u1ebf h\u1ec7.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_bridge",
+        "text": "C\u1ea7n m\u1ed9t m\u00f4 h\u00ecnh di\u1ec5n \u0111\u1ea1t ng\u01b0\u1eddi v\u00e0 chu\u1ed7i quan h\u1ec7.",
+        "geom": [
+          3675888,
+          4251960,
+          4645152,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "C\u1ea7n m\u1ed9t m\u00f4 h\u00ecnh di\u1ec5n \u0111\u1ea1t ng\u01b0\u1eddi v\u00e0 chu\u1ed7i quan h\u1ec7.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_01",
+        "text": "Suy ra: ",
+        "geom": [
+          3675888,
+          3703320,
+          492157,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "Suy ra: ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__data_label_02",
+        "text": "A",
+        "geom": [
+          4168045,
+          3703320,
+          100870,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_03",
+        "text": " v\u00e0 ",
+        "geom": [
+          4268915,
+          3703320,
+          232601,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " v\u00e0 ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__data_label_04",
+        "text": "B",
+        "geom": [
+          4501515,
+          3703320,
+          96393,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_05",
+        "text": " l\u00e0 \u00f4ng/b\u00e0 c\u1ee7a ",
+        "geom": [
+          4597908,
+          3703320,
+          1007269,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " l\u00e0 \u00f4ng/b\u00e0 c\u1ee7a ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__data_label_06",
+        "text": "E",
+        "geom": [
+          5605177,
+          3703320,
+          88011,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_07",
+        "text": ".",
+        "geom": [
+          5693188,
+          3703320,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_08",
+        "text": "Kh\u00f4ng c\u1ea7n t\u1ea1o quan h\u1ec7 tr\u1ef1c ti\u1ebfp m\u1edbi ",
+        "geom": [
+          3675888,
+          3886200,
+          2495740,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "Kh\u00f4ng c\u1ea7n t\u1ea1o quan h\u1ec7 tr\u1ef1c ti\u1ebfp m\u1edbi ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__math_09",
+        "text": "A \u2192 E",
+        "geom": [
+          6171628,
+          3886200,
+          464648,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 E",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s05_body_conclusion__prose_10",
+        "text": ".",
+        "geom": [
+          6636276,
+          3886200,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 6,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s06_title",
+        "text": "C\u00f9ng d\u1eef li\u1ec7u \u0111\u01b0\u1ee3c \u00e1nh x\u1ea1 th\u00e0nh graph",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "C\u00f9ng d\u1eef li\u1ec7u \u0111\u01b0\u1ee3c \u00e1nh x\u1ea1 th\u00e0nh graph",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_prompt",
+        "text": "M\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh; m\u1ed7i quan h\u1ec7 tr\u1ef1c ti\u1ebfp l\u00e0 m\u1ed9t c\u1ea1nh cha/m\u1eb9\u2192con.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh; m\u1ed7i quan h\u1ec7 tr\u1ef1c ti\u1ebfp l\u00e0 m\u1ed9t c\u1ea1nh cha/m\u1eb9\u2192con.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_source",
+        "text": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_page",
+        "text": "06",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "06",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_records_head",
+        "text": "Ngu\u1ed3n quan h\u1ec7",
+        "geom": [
+          813816,
+          1591056,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Ngu\u1ed3n quan h\u1ec7",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_ids",
+        "text": "ID ng\u01b0\u1eddi: A, B, C, D, E, F",
+        "geom": [
+          813816,
+          2011680,
+          2743200,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "ID ng\u01b0\u1eddi: A, B, C, D, E, F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_neutral",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_neutral",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_neutral",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_neutral",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s06_body_mapping",
+        "text": "Graph gi\u1eef nguy\u00ean d\u1eef li\u1ec7u ban \u0111\u1ea7u.",
+        "geom": [
+          813816,
+          4352544,
+          2743200,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "Graph gi\u1eef nguy\u00ean d\u1eef li\u1ec7u ban \u0111\u1ea7u.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 7,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_title",
+        "text": "H\u01b0\u1edbng c\u1ea1nh gi\u1eef \u00fd ngh\u0129a cha/m\u1eb9\u2013con",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "H\u01b0\u1edbng c\u1ea1nh gi\u1eef \u00fd ngh\u0129a cha/m\u1eb9\u2013con",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s07_body_prompt",
+        "text": "M\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh; quan h\u1ec7 tr\u1ef1c ti\u1ebfp \u0111\u01b0\u1ee3c l\u01b0u theo chi\u1ec1u t\u1eeb cha/m\u1eb9 \u0111\u1ebfn con.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh; quan h\u1ec7 tr\u1ef1c ti\u1ebfp \u0111\u01b0\u1ee3c l\u01b0u theo chi\u1ec1u t\u1eeb cha/m\u1eb9 \u0111\u1ebfn con.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_source",
+        "text": "Source: Model contract / Princeton",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Model contract / Princeton",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s07_body_page",
+        "text": "07",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "07",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s07_body_model_head",
+        "text": "M\u00f4 h\u00ecnh \u0111\u1ed3 th\u1ecb",
+        "geom": [
+          813816,
+          1673352,
+          3566160,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "M\u00f4 h\u00ecnh \u0111\u1ed3 th\u1ecb",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_model_equation",
+        "text": "\ud835\udc3a = (\ud835\udc49,\ud835\udc38)",
+        "geom": [
+          813816,
+          2194560,
+          3474720,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc3a = (\ud835\udc49,\ud835\udc38)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_vertex_symbol",
+        "text": "\ud835\udc49",
+        "geom": [
+          813816,
+          2788920,
+          411480,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc49",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_vertex_definition",
+        "text": "T\u1eadp \u0111\u1ec9nh: m\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh,nh\u1eadn di\u1ec7n b\u1eb1ng ID duy nh\u1ea5t.",
+        "geom": [
+          1417320,
+          2788920,
+          3017520,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "T\u1eadp \u0111\u1ec9nh: m\u1ed7i ng\u01b0\u1eddi l\u00e0 m\u1ed9t \u0111\u1ec9nh,",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "nh\u1eadn di\u1ec7n b\u1eb1ng ID duy nh\u1ea5t.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_edge_symbol",
+        "text": "\ud835\udc38",
+        "geom": [
+          813816,
+          3456432,
+          411480,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc38",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_edge_definition",
+        "text": "T\u1eadp c\u1ea1nh ghi nh\u1eefng c\u1eb7p c\u00f3 th\u1ee9 t\u1ef1.",
+        "geom": [
+          1417320,
+          3456432,
+          3017520,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "T\u1eadp c\u1ea1nh ghi nh\u1eefng c\u1eb7p c\u00f3 th\u1ee9 t\u1ef1.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_edge_pair",
+        "text": "(\ud835\udc5d,\ud835\udc50)",
+        "geom": [
+          1417320,
+          3785616,
+          960120,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "(\ud835\udc5d,\ud835\udc50)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_edge_pair_meaning",
+        "text": "cha/m\u1eb9 tr\u01b0\u1edbc, con sau",
+        "geom": [
+          2487168,
+          3831336,
+          2029968,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "cha/m\u1eb9 tr\u01b0\u1edbc, con sau",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_gender_attribute",
+        "text": "Gender l\u00e0 thu\u1ed9c t\u00ednh c\u1ee7a ng\u01b0\u1eddi.",
+        "geom": [
+          813816,
+          4343400,
+          3749040,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "Gender l\u00e0 thu\u1ed9c t\u00ednh c\u1ee7a ng\u01b0\u1eddi.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_direction_head",
+        "text": "\u00dd ngh\u0129a h\u01b0\u1edbng c\u1ea1nh",
+        "geom": [
+          4937760,
+          1673352,
+          3474720,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "\u00dd ngh\u0129a h\u01b0\u1edbng c\u1ea1nh",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_direction_equation",
+        "text": "\ud835\udc5d \u2192 \ud835\udc50",
+        "geom": [
+          4937760,
+          2194560,
+          3337560,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc5d \u2192 \ud835\udc50",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_direction_reason",
+        "text": "Cha/m\u1eb9 \u1edf \u0111\u1ea7u c\u1ea1nh; con \u1edf cu\u1ed1i.\u0110\u1ea3o chi\u1ec1u s\u1ebd \u0111\u1ed5i ngh\u0129a quan h\u1ec7.",
+        "geom": [
+          4937760,
+          2770632,
+          3383280,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "Cha/m\u1eb9 \u1edf \u0111\u1ea7u c\u1ea1nh; con \u1edf cu\u1ed1i.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "\u0110\u1ea3o chi\u1ec1u s\u1ebd \u0111\u1ed5i ngh\u0129a quan h\u1ec7.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_path_equation",
+        "text": "A \u2192 C \u2192 E",
+        "geom": [
+          4937760,
+          3456432,
+          3337560,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 C \u2192 E",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_path_conclusion",
+        "text": "A l\u00e0 t\u1ed5 ti\u00ean c\u1ee7a E qua C.",
+        "geom": [
+          4937760,
+          3950208,
+          3383280,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "A l\u00e0 t\u1ed5 ti\u00ean c\u1ee7a E qua C.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s07_body_upward_conclusion",
+        "text": "\u0110i l\u00ean \u0111\u1ecdc ng\u01b0\u1ee3c chi\u1ec1u c\u1ea1nh l\u01b0u;kh\u00f4ng \u0111\u1ea3o d\u1eef li\u1ec7u.",
+        "geom": [
+          4937760,
+          4297680,
+          3383280,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "\u0110i l\u00ean \u0111\u1ecdc ng\u01b0\u1ee3c chi\u1ec1u c\u1ea1nh l\u01b0u;",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "kh\u00f4ng \u0111\u1ea3o d\u1eef li\u1ec7u.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 8,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_title",
+        "text": "Gia ph\u1ea3 ch\u1ecdn \u0111\u00fang ng\u01b0\u1eddi trong ph\u1ea1m vi",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Gia ph\u1ea3 ch\u1ecdn \u0111\u00fang ng\u01b0\u1eddi trong ph\u1ea1m vi",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_prompt",
+        "text": "Query minh h\u1ecda: t\u1ed5 ti\u00ean E, h\u01b0\u1edbng ANCESTORS, ba \u0111\u1eddi t\u00ednh c\u1ea3 E.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "Query minh h\u1ecda: t\u1ed5 ti\u00ean ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "E",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": ", h\u01b0\u1edbng ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "ANCESTORS",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": ", ba \u0111\u1eddi t\u00ednh c\u1ea3 ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "E",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_source",
+        "text": "Source: Fixture v\u00e0 model contract",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture v\u00e0 model contract",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_page",
+        "text": "08",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "08",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_result_head",
+        "text": "Gia ph\u1ea3 c\u1ee7a E",
+        "geom": [
+          813816,
+          1664208,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Gia ph\u1ea3 c\u1ee7a E",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_result",
+        "text": "K\u1ebft qu\u1ea3: E, C, A, B.",
+        "geom": [
+          813816,
+          2221992,
+          2834640,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "K\u1ebft qu\u1ea3: E, C, A, B.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_reason",
+        "text": "\u0110i l\u00ean t\u1ed1i \u0111a 2 c\u1ea1nh n\u00ean t\u1edbi C, A, B.D l\u00e0 con c\u1ee7a A/B, kh\u00f4ng l\u00e0 t\u1ed5 ti\u00ean E.",
+        "geom": [
+          813816,
+          3026664,
+          2834640,
+          548640
+        ],
+        "runs": [
+          {
+            "t": "\u0110i l\u00ean t\u1ed1i \u0111a 2 c\u1ea1nh n\u00ean t\u1edbi C, A, B.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "D l\u00e0 con c\u1ee7a A/B, kh\u00f4ng l\u00e0 t\u1ed5 ti\u00ean E.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_outside",
+        "text": "F ch\u01b0a c\u00f3 quan h\u1ec7 li\u00ean quan.",
+        "geom": [
+          813816,
+          3730752,
+          2834640,
+          274320
+        ],
+        "runs": [
+          {
+            "t": "F ch\u01b0a c\u00f3 quan h\u1ec7 li\u00ean quan.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_conclusion",
+        "text": "View gi\u1eef ng\u01b0\u1eddi, c\u1ea1nh v\u00e0 nh\u00e3n\u0111\u00fang ph\u1ea1m vi y\u00eau c\u1ea7u.",
+        "geom": [
+          813816,
+          4133088,
+          2834640,
+          438912
+        ],
+        "runs": [
+          {
+            "t": "View gi\u1eef ng\u01b0\u1eddi, c\u1ea1nh v\u00e0 nh\u00e3n",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "\u0111\u00fang ph\u1ea1m vi y\u00eau c\u1ea7u.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_result",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_result",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_result",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_result",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__prose_01",
+        "text": "C\u1ea1nh: ",
+        "geom": [
+          813816,
+          2660904,
+          426339,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "C\u1ea1nh: ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__math_02",
+        "text": "C \u2192 E",
+        "geom": [
+          1240155,
+          2660904,
+          454207,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "C \u2192 E",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__prose_03",
+        "text": ", ",
+        "geom": [
+          1694362,
+          2660904,
+          69247,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ", ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__math_04",
+        "text": "A \u2192 C",
+        "geom": [
+          1763609,
+          2660904,
+          462387,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 C",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__prose_05",
+        "text": ", ",
+        "geom": [
+          2225996,
+          2660904,
+          69247,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ", ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__math_06",
+        "text": "B \u2192 C",
+        "geom": [
+          2295243,
+          2660904,
+          460342,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "B \u2192 C",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s08_body_edges__prose_07",
+        "text": ".",
+        "geom": [
+          2755585,
+          2660904,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 9,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_title",
+        "text": "B\u1eb1ng ch\u1ee9ng d\u1eabn t\u1edbi k\u1ebft lu\u1eadn ki\u1ec3m tra",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "B\u1eb1ng ch\u1ee9ng d\u1eabn t\u1edbi k\u1ebft lu\u1eadn ki\u1ec3m tra",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_prompt",
+        "text": "C\u1eb7p E/D: ki\u1ec3m tra h\u00f4n nh\u00e2n c\u1eadn huy\u1ebft trong ph\u1ea1m vi ba \u0111\u1eddi c\u1ee7a project.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "C\u1eb7p E/D: ki\u1ec3m tra h\u00f4n nh\u00e2n c\u1eadn huy\u1ebft trong ph\u1ea1m vi ba \u0111\u1eddi c\u1ee7a project.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_source",
+        "text": "Source: Fixture v\u00e0 ti\u00eau ch\u00ed project",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture v\u00e0 ti\u00eau ch\u00ed project",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_page",
+        "text": "09",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "09",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_evidence_head",
+        "text": "\u0110\u1ecdc \u0111\u01b0\u1eddng \u0111i l\u00ean",
+        "geom": [
+          813816,
+          1645920,
+          2926080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u1ecdc \u0111\u01b0\u1eddng \u0111i l\u00ean",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_direction",
+        "text": "\u0110\u1ecdc ng\u01b0\u1ee3c chi\u1ec1u c\u1ea1nh l\u01b0u.",
+        "geom": [
+          813816,
+          2834640,
+          2834640,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u1ecdc ng\u01b0\u1ee3c chi\u1ec1u c\u1ea1nh l\u01b0u.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_common",
+        "text": "T\u1ed5 ti\u00ean chung: A v\u00e0 B.",
+        "geom": [
+          813816,
+          3209544,
+          2834640,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "T\u1ed5 ti\u00ean chung: A v\u00e0 B.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_reason",
+        "text": "C\u1ea3 hai c\u00f9ng t\u1edbi A/B trong 2 c\u1ea1nh.B\u1eb1ng ch\u1ee9ng th\u1ecfa ti\u00eau ch\u00ed \u0111\u00e3 \u0111\u1eb7t.",
+        "geom": [
+          813816,
+          3575304,
+          2834640,
+          457200
+        ],
+        "runs": [
+          {
+            "t": "C\u1ea3 hai c\u00f9ng t\u1edbi A/B trong 2 c\u1ea1nh.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "B\u1eb1ng ch\u1ee9ng th\u1ecfa ti\u00eau ch\u00ed \u0111\u00e3 \u0111\u1eb7t.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_conclusion",
+        "text": "Ph\u00e1t hi\u1ec7n theo ti\u00eau ch\u00ed c\u1eadn huy\u1ebfttrong ph\u1ea1m vi project.",
+        "geom": [
+          813816,
+          4160520,
+          2834640,
+          438912
+        ],
+        "runs": [
+          {
+            "t": "Ph\u00e1t hi\u1ec7n theo ti\u00eau ch\u00ed c\u1eadn huy\u1ebft",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          },
+          {
+            "t": "trong ph\u1ea1m vi project.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_result",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_result",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_active",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_active",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_active",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__math_01",
+        "text": "E \u2192 C \u2192 A",
+        "geom": [
+          813816,
+          2286000,
+          781625,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "E \u2192 C \u2192 A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__prose_02",
+        "text": "       ",
+        "geom": [
+          1595441,
+          2286000,
+          266033,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "       ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__math_03",
+        "text": "D \u2192 A",
+        "geom": [
+          1861475,
+          2286000,
+          479501,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "D \u2192 A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__math_04",
+        "text": "E \u2192 C \u2192 B",
+        "geom": [
+          813816,
+          2468880,
+          779580,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "E \u2192 C \u2192 B",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__prose_05",
+        "text": "       ",
+        "geom": [
+          1593396,
+          2468880,
+          266033,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "       ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s09_body_paths__math_06",
+        "text": "D \u2192 B",
+        "geom": [
+          1859430,
+          2468880,
+          477456,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "D \u2192 B",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 10,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s10_title",
+        "text": "Chu tr\u00ecnh c\u00f3 h\u01b0\u1edbng g\u00e2y t\u1ef1 m\u00e2u thu\u1eabn",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Chu tr\u00ecnh c\u00f3 h\u01b0\u1edbng g\u00e2y t\u1ef1 m\u00e2u thu\u1eabn",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_source",
+        "text": "Source: Model contract / Princeton",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Model contract / Princeton",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_page",
+        "text": "10",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "10",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_reason",
+        "text": "M\u1ed9t chu\u1ed7i con ch\u00e1u kh\u00e9p k\u00edn\u0111\u01b0a ng\u01b0\u1eddi xu\u1ea5t ph\u00e1t v\u1ec1 ch\u00ednh m\u00ecnh:ng\u01b0\u1eddi \u0111\u00f3 l\u00e0 t\u1ed5 ti\u00ean c\u1ee7a ch\u00ednh m\u00ecnh.",
+        "geom": [
+          813816,
+          2240280,
+          2834640,
+          758952
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed9t chu\u1ed7i con ch\u00e1u kh\u00e9p k\u00edn",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "\u0111\u01b0a ng\u01b0\u1eddi xu\u1ea5t ph\u00e1t v\u1ec1 ch\u00ednh m\u00ecnh:",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "ng\u01b0\u1eddi \u0111\u00f3 l\u00e0 t\u1ed5 ti\u00ean c\u1ee7a ch\u00ednh m\u00ecnh.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_general",
+        "text": "L\u1eadp lu\u1eadn \u0111\u00fang v\u1edbi m\u1ecdi chu tr\u00ecnhc\u00f3 h\u01b0\u1edbng, kh\u00f4ng ch\u1ec9 v\u00ed d\u1ee5 n\u00e0y.",
+        "geom": [
+          813816,
+          3182112,
+          2834640,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "L\u1eadp lu\u1eadn \u0111\u00fang v\u1edbi m\u1ecdi chu tr\u00ecnh",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "c\u00f3 h\u01b0\u1edbng, kh\u00f4ng ch\u1ec9 v\u00ed d\u1ee5 n\u00e0y.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_definition",
+        "text": "DAG: graph c\u00f3 h\u01b0\u1edbng kh\u00f4ng c\u00f3chu tr\u00ecnh c\u00f3 h\u01b0\u1edbng.",
+        "geom": [
+          813816,
+          3758184,
+          2834640,
+          438912
+        ],
+        "runs": [
+          {
+            "t": "DAG: graph c\u00f3 h\u01b0\u1edbng kh\u00f4ng c\u00f3",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          },
+          {
+            "t": "chu tr\u00ecnh c\u00f3 h\u01b0\u1edbng.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "1"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_conclusion",
+        "text": "DAG l\u00e0 \u0111i\u1ec1u ki\u1ec7n c\u1ea7n, ch\u01b0a thaym\u1ecdi quy t\u1eafc ki\u1ec3m tra h\u1ee3p l\u1ec7 kh\u00e1c.",
+        "geom": [
+          813816,
+          4242816,
+          2834640,
+          393192
+        ],
+        "runs": [
+          {
+            "t": "DAG l\u00e0 \u0111i\u1ec1u ki\u1ec7n c\u1ea7n, ch\u01b0a thay",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "m\u1ecdi quy t\u1eafc ki\u1ec3m tra h\u1ee3p l\u1ec7 kh\u00e1c.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_active",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_neutral",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_active",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_active",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s10_body_prompt__prose_01",
+        "text": "Ph\u1ea3n v\u00ed d\u1ee5 gi\u1ea3 \u0111\u1ecbnh: th\u00eam ",
+        "geom": [
+          813816,
+          1248156,
+          1743837,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "Ph\u1ea3n v\u00ed d\u1ee5 gi\u1ea3 \u0111\u1ecbnh: th\u00eam ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s10_body_prompt__math_02",
+        "text": "E \u2192 A",
+        "geom": [
+          2557653,
+          1248156,
+          464648,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "E \u2192 A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s10_body_prompt__prose_03",
+        "text": ". C\u1ea1nh n\u00e0y kh\u00f4ng thu\u1ed9c d\u1eef li\u1ec7u g\u1ed1c.",
+        "geom": [
+          3022301,
+          1248156,
+          2408396,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ". C\u1ea1nh n\u00e0y kh\u00f4ng thu\u1ed9c d\u1eef li\u1ec7u g\u1ed1c.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s10_body_cycle_head__math_01",
+        "text": "A \u2192 C \u2192 E \u2192 A",
+        "geom": [
+          813816,
+          1694669,
+          1823185,
+          304838
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 C \u2192 E \u2192 A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 11,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_title",
+        "text": "DAG kh\u00f4ng nh\u1ea5t thi\u1ebft l\u00e0 c\u00e2y c\u00f3 g\u1ed1c",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "DAG kh\u00f4ng nh\u1ea5t thi\u1ebft l\u00e0 c\u00e2y c\u00f3 g\u1ed1c",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_source",
+        "text": "Source: Fixture v\u00e0 l\u00fd thuy\u1ebft graph",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture v\u00e0 l\u00fd thuy\u1ebft graph",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_page",
+        "text": "11",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "11",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_compare_head",
+        "text": "\u0110\u1ed1i chi\u1ebfu c\u1ea5u tr\u00fac",
+        "geom": [
+          813816,
+          1664208,
+          2834640,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u1ed1i chi\u1ebfu c\u1ea5u tr\u00fac",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_tree",
+        "text": "Tree: m\u1ed7i \u0111\u1ec9nh kh\u00e1c g\u1ed1c c\u00f3m\u1ed9t c\u1ea1nh v\u00e0o, to\u00e0n c\u00e2y li\u00ean th\u00f4ng.",
+        "geom": [
+          813816,
+          2212848,
+          2834640,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "Tree: m\u1ed7i \u0111\u1ec9nh kh\u00e1c g\u1ed1c c\u00f3",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "m\u1ed9t c\u1ea1nh v\u00e0o, to\u00e0n c\u00e2y li\u00ean th\u00f4ng.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_reason",
+        "text": "C/D c\u00f3 hai c\u1ea1nh v\u00e0o; F t\u00e1ch bi\u1ec7t.Graph n\u00e0y kh\u00f4ng th\u1ecfa c\u1ea5u tr\u00fac tree.",
+        "geom": [
+          813816,
+          2816352,
+          2834640,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "C/D c\u00f3 hai c\u1ea1nh v\u00e0o; F t\u00e1ch bi\u1ec7t.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          },
+          {
+            "t": "Graph n\u00e0y kh\u00f4ng th\u1ecfa c\u1ea5u tr\u00fac tree.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_branches",
+        "text": "Nhi\u1ec1u nh\u00e1nh ri\u00eang n\u00f3 v\u1eabn c\u00f3 th\u1ec3 l\u00e0 tree.",
+        "geom": [
+          813816,
+          4133088,
+          2834640,
+          438912
+        ],
+        "runs": [
+          {
+            "t": "Nhi\u1ec1u nh\u00e1nh ri\u00eang n\u00f3 v\u1eabn c\u00f3 th\u1ec3 l\u00e0 tree.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_neutral",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_neutral",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_active",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_neutral",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_active",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s11_body_prompt__prose_01",
+        "text": "\u0110\u00e3 b\u1ecf ",
+        "geom": [
+          813816,
+          1248156,
+          434626,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u00e3 b\u1ecf ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_body_prompt__math_02",
+        "text": "E \u2192 A",
+        "geom": [
+          1248442,
+          1248156,
+          464648,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "E \u2192 A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_body_prompt__prose_03",
+        "text": ", tr\u1edf l\u1ea1i \u0111\u00fang n\u0103m c\u1ea1nh g\u1ed1c. So s\u00e1nh v\u1edbi c\u00e2y c\u00f3 g\u1ed1c h\u01b0\u1edbng ra.",
+        "geom": [
+          1713089,
+          1248156,
+          4137184,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ", tr\u1edf l\u1ea1i \u0111\u00fang n\u0103m c\u1ea1nh g\u1ed1c. So s\u00e1nh v\u1edbi c\u00e2y c\u00f3 g\u1ed1c h\u01b0\u1edbng ra.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_body_undirected__math_01",
+        "text": "A - C - B - D - A",
+        "geom": [
+          813816,
+          3502152,
+          1100863,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A - C - B - D - A",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_body_undirected__prose_02",
+        "text": " ch\u1ec9 l\u00e0 v\u00f2ng",
+        "geom": [
+          1914679,
+          3502152,
+          765620,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " ch\u1ec9 l\u00e0 v\u00f2ng",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s11_body_undirected__prose_03",
+        "text": "khi b\u1ecf h\u01b0\u1edbng, kh\u00f4ng l\u00e0 directed cycle.",
+        "geom": [
+          813816,
+          3685032,
+          2541080,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "khi b\u1ecf h\u01b0\u1edbng, kh\u00f4ng l\u00e0 directed cycle.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 12,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_title",
+        "text": "M\u00f4 h\u00ecnh v\u00e0 ch\u1ec9 m\u1ee5c c\u00f3 vai tr\u00f2 ri\u00eang",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "M\u00f4 h\u00ecnh v\u00e0 ch\u1ec9 m\u1ee5c c\u00f3 vai tr\u00f2 ri\u00eang",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s12_body_prompt",
+        "text": "C\u00f9ng d\u1eef li\u1ec7u quan h\u1ec7 c\u00f3 th\u1ec3 \u0111\u01b0\u1ee3c t\u1ed5 ch\u1ee9c theo c\u00e1c kh\u00f3a truy c\u1eadp kh\u00e1c nhau.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "C\u00f9ng d\u1eef li\u1ec7u quan h\u1ec7 c\u00f3 th\u1ec3 \u0111\u01b0\u1ee3c t\u1ed5 ch\u1ee9c theo c\u00e1c kh\u00f3a truy c\u1eadp kh\u00e1c nhau.",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s12_body_source",
+        "text": "Source: FamilyGraph / FamilyTreeBuilder",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "FamilyGraph",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": " / ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "FamilyTreeBuilder",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_page",
+        "text": "12",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "12",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s12_body_records",
+        "text": "Records",
+        "geom": [
+          813816,
+          1627632,
+          2148840,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Records",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_records_body",
+        "text": "Ghi ng\u01b0\u1eddi v\u00e0 t\u1eebngquan h\u1ec7 tr\u1ef1c ti\u1ebfp.",
+        "geom": [
+          813816,
+          2057400,
+          2148840,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "Ghi ng\u01b0\u1eddi v\u00e0 t\u1eebng",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "quan h\u1ec7 tr\u1ef1c ti\u1ebfp.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_graph",
+        "text": "Graph",
+        "geom": [
+          3337560,
+          1627632,
+          2148840,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Graph",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_graph_body",
+        "text": "Graph m\u00f4 t\u1ea3 ng\u01b0\u1eddi,quan h\u1ec7 v\u00e0 \u0111\u01b0\u1eddng \u0111i.",
+        "geom": [
+          3337560,
+          2057400,
+          2148840,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "Graph m\u00f4 t\u1ea3 ng\u01b0\u1eddi,",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "quan h\u1ec7 v\u00e0 \u0111\u01b0\u1eddng \u0111i.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_index",
+        "text": "Ch\u1ec9 m\u1ee5c",
+        "geom": [
+          5897880,
+          1627632,
+          2148840,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Ch\u1ec9 m\u1ee5c",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_index_body",
+        "text": "Nh\u00f3m c\u00f9ng t\u1eadp c\u1ea1nh \u0111\u1ec3ph\u1ee5c v\u1ee5 h\u01b0\u1edbng truy c\u1eadp.",
+        "geom": [
+          5897880,
+          2057400,
+          2148840,
+          475488
+        ],
+        "runs": [
+          {
+            "t": "Nh\u00f3m c\u00f9ng t\u1eadp c\u1ea1nh \u0111\u1ec3",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "ph\u1ee5c v\u1ee5 h\u01b0\u1edbng truy c\u1eadp.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_reason",
+        "text": "\u0110\u1ed5i c\u00e1ch nh\u00f3m c\u1ea1nh kh\u00f4ng thay \u0111\u1ed5i nh\u1eefng quan h\u1ec7 \u0111\u00e3 ghi nh\u1eadn.",
+        "geom": [
+          813816,
+          3749040,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "\u0110\u1ed5i c\u00e1ch nh\u00f3m c\u1ea1nh kh\u00f4ng thay \u0111\u1ed5i nh\u1eefng quan h\u1ec7 \u0111\u00e3 ghi nh\u1eadn.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_implementation",
+        "text": "FamilyGraph l\u01b0u persons/edges; builder d\u1ef1ng map ch\u1ee9a edge objects.",
+        "geom": [
+          813816,
+          4087368,
+          7498080,
+          265176
+        ],
+        "runs": [
+          {
+            "t": "FamilyGraph",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": " l\u01b0u ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "persons",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "/",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "edges",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "; builder d\u1ef1ng map ch\u1ee9a edge objects.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_conclusion",
+        "text": "Ch\u1ecdn kh\u00f3a nh\u00f3m theo nhu c\u1ea7u: l\u1ea5y con hay l\u1ea5y cha/m\u1eb9 tr\u1ef1c ti\u1ebfp.",
+        "geom": [
+          813816,
+          4407408,
+          7498080,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "Ch\u1ecdn kh\u00f3a nh\u00f3m theo nhu c\u1ea7u: l\u1ea5y con hay l\u1ea5y cha/m\u1eb9 tr\u1ef1c ti\u1ebfp.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_pseudocode_caption",
+        "text": "Gi\u1ea3 m\u00e3 minh h\u1ecda tr\u00ean ID; code th\u1eadt l\u01b0u edge objects.",
+        "geom": [
+          813816,
+          2587752,
+          7498080,
+          246888
+        ],
+        "runs": [
+          {
+            "t": "Gi\u1ea3 m\u00e3 minh h\u1ecda tr\u00ean ID; code th\u1eadt l\u01b0u edge objects.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s12_body_pseudocode",
+        "text": "for id in personIds:    children[id] = []; parents[id] = []for (p, c) in edges:    children[p].add(c); parents[c].add(p)",
+        "geom": [
+          813816,
+          2898648,
+          7498080,
+          777240
+        ],
+        "runs": [
+          {
+            "t": "for id in personIds:",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "    children[id] = []; parents[id] = []",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "for (p, c) in edges:",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "    children[p].add(c); parents[c].add(p)",
+            "latin": "Consolas",
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 13,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_title",
+        "text": "Danh s\u00e1ch con nh\u00f3m theo cha/m\u1eb9",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Danh s\u00e1ch con nh\u00f3m theo cha/m\u1eb9",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s13_body_source",
+        "text": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s13_body_page",
+        "text": "13",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "13",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s13_body_children_head",
+        "text": "Danh s\u00e1ch con",
+        "geom": [
+          813816,
+          1554480,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Danh s\u00e1ch con",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_neutral",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_neutral",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_neutral",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_neutral",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s13_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s13_body_prompt__math_01",
+        "text": "\ud835\udc5d \u2192 \ud835\udc50",
+        "geom": [
+          813816,
+          1248156,
+          429990,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc5d \u2192 \ud835\udc50",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_prompt__prose_02",
+        "text": ": \u0111\u01b0a c v\u00e0o ",
+        "geom": [
+          1243806,
+          1248156,
+          780098,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ": \u0111\u01b0a c v\u00e0o ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_prompt__code_03",
+        "text": "children[p]",
+        "geom": [
+          2023903,
+          1248156,
+          923163,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "children[p]",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_prompt__prose_04",
+        "text": ".",
+        "geom": [
+          2947066,
+          1248156,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__math_01",
+        "text": "A \u2192 C",
+        "geom": [
+          813816,
+          4293108,
+          462387,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 C",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__prose_02",
+        "text": " v\u00e0 ",
+        "geom": [
+          1276203,
+          4293108,
+          232601,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " v\u00e0 ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__math_03",
+        "text": "A \u2192 D",
+        "geom": [
+          1508804,
+          4293108,
+          479501,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A \u2192 D",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__prose_04",
+        "text": " c\u00f9ng v\u00e0o h\u00e0ng ",
+        "geom": [
+          1988305,
+          4293108,
+          1065276,
+          182880
+        ],
+        "runs": [
+          {
+            "t": " c\u00f9ng v\u00e0o h\u00e0ng ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__data_label_05",
+        "text": "A",
+        "geom": [
+          3053581,
+          4293108,
+          100870,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s13_body_reason__prose_06",
+        "text": ".",
+        "geom": [
+          3154450,
+          4293108,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 14,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_title",
+        "text": "Ch\u1ec9 m\u1ee5c ng\u01b0\u1ee3c h\u1ed7 tr\u1ee3 tra cha/m\u1eb9",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "Ch\u1ec9 m\u1ee5c ng\u01b0\u1ee3c h\u1ed7 tr\u1ee3 tra cha/m\u1eb9",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s14_body_source",
+        "text": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Fixture gi\u1ea3 \u0111\u1ecbnh A\u2013F",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s14_body_page",
+        "text": "14",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "14",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s14_body_parents_head",
+        "text": "Danh s\u00e1ch cha/m\u1eb9",
+        "geom": [
+          813816,
+          1554480,
+          2834640,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Danh s\u00e1ch cha/m\u1eb9",
+            "latin": "Prata",
+            "sz": "2000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_A_state_neutral",
+        "text": "AMALE",
+        "geom": [
+          4192488,
+          1659600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "A",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_B_state_neutral",
+        "text": "BFEMALE",
+        "geom": [
+          6229202,
+          1593194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "B",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_C_state_neutral",
+        "text": "CMALE",
+        "geom": [
+          4192488,
+          2802600,
+          795601,
+          795601
+        ],
+        "runs": [
+          {
+            "t": "C",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "MALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_D_state_neutral",
+        "text": "DFEMALE",
+        "geom": [
+          6229202,
+          2736194,
+          928413,
+          928413
+        ],
+        "runs": [
+          {
+            "t": "D",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "FEMALE",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_E_state_neutral",
+        "text": "EUNK",
+        "geom": [
+          3888883,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "E",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "graph_model_node_F_state_neutral",
+        "text": "FUNK",
+        "geom": [
+          7464187,
+          3888883,
+          726154,
+          726154
+        ],
+        "runs": [
+          {
+            "t": "F",
+            "latin": "Roboto",
+            "sz": "1400",
+            "b": "1"
+          },
+          {
+            "t": "UNK",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s14_body_gender_key",
+        "text": "UNK = UNKNOWN",
+        "geom": [
+          6080760,
+          4663440,
+          1645920,
+          228600
+        ],
+        "runs": [
+          {
+            "t": "UNK = UNKNOWN",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__prose_01",
+        "text": "V\u1edbi ",
+        "geom": [
+          813816,
+          1248156,
+          257175,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "V\u1edbi ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__math_02",
+        "text": "C \u2192 E",
+        "geom": [
+          1070991,
+          1248156,
+          454207,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "C \u2192 E",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__prose_03",
+        "text": ": ",
+        "geom": [
+          1525198,
+          1248156,
+          76105,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ": ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__code_04",
+        "text": "children[C]=[E]",
+        "geom": [
+          1601303,
+          1248156,
+          1258252,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "children[C]=[E]",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__prose_05",
+        "text": ", ",
+        "geom": [
+          2859555,
+          1248156,
+          69247,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ", ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__code_06",
+        "text": "parents[E]=[C]",
+        "geom": [
+          2928802,
+          1248156,
+          1174528,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "parents[E]=[C]",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_prompt__prose_07",
+        "text": ". C\u1ea1nh d\u1eef li\u1ec7u gi\u1eef nguy\u00ean h\u01b0\u1edbng.",
+        "geom": [
+          4103330,
+          1248156,
+          2219897,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ". C\u1ea1nh d\u1eef li\u1ec7u gi\u1eef nguy\u00ean h\u01b0\u1edbng.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_rule__math_01",
+        "text": "\ud835\udc5d \u2192 \ud835\udc50",
+        "geom": [
+          813816,
+          4261104,
+          429990,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc5d \u2192 \ud835\udc50",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_rule__prose_02",
+        "text": ": \u0111\u01b0a p v\u00e0o ",
+        "geom": [
+          1243806,
+          4261104,
+          785908,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ": \u0111\u01b0a p v\u00e0o ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_rule__code_03",
+        "text": "parents[c]",
+        "geom": [
+          2029714,
+          4261104,
+          839343,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "parents[c]",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_rule__prose_04",
+        "text": ".",
+        "geom": [
+          2869057,
+          4261104,
+          41624,
+          182880
+        ],
+        "runs": [
+          {
+            "t": ".",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s14_body_rule__prose_05",
+        "text": "Tra nhi\u1ec1u th\u1ebf h\u1ec7 v\u1eabn ph\u1ea3i n\u1ed1i ti\u1ebfp.",
+        "geom": [
+          813816,
+          4443984,
+          2263140,
+          182880
+        ],
+        "runs": [
+          {
+            "t": "Tra nhi\u1ec1u th\u1ebf h\u1ec7 v\u1eabn ph\u1ea3i n\u1ed1i ti\u1ebfp.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  },
+  {
+    "slide": 15,
+    "shapes": [
+      {
+        "name": "Title 1",
+        "text": " ",
+        "geom": null,
+        "runs": [
+          {
+            "t": " ",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_title",
+        "text": "B\u1ed9 nh\u1edb t\u0103ng theo s\u1ed1 \u0111\u1ec9nh v\u00e0 c\u1ea1nh",
+        "geom": [
+          719999,
+          445038,
+          7704003,
+          572689
+        ],
+        "runs": [
+          {
+            "t": "B\u1ed9 nh\u1edb t\u0103ng theo s\u1ed1 \u0111\u1ec9nh v\u00e0 c\u1ea1nh",
+            "latin": "Prata",
+            "sz": "3000",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s15_body_prompt",
+        "text": "Ch\u1ec9 t\u00ednh c\u1ea5u tr\u00fac graph/ch\u1ec9 m\u1ee5c; kh\u00f4ng \u0111\u1ebfm m\u1ecdi path c\u1ee7a query.",
+        "geom": [
+          813816,
+          1197864,
+          7543800,
+          283464
+        ],
+        "runs": [
+          {
+            "t": "Ch\u1ec9 t\u00ednh c\u1ea5u tr\u00fac graph/ch\u1ec9 m\u1ee5c; kh\u00f4ng \u0111\u1ebfm m\u1ecdi path c\u1ee7a query.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_source",
+        "text": "Source: Ph\u00e9p \u0111\u1ebfm fixture / Princeton",
+        "geom": [
+          813816,
+          4663440,
+          4846320,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "Source: Ph\u00e9p \u0111\u1ebfm fixture / Princeton",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s15_body_page",
+        "text": "15",
+        "geom": [
+          7955280,
+          4663440,
+          393192,
+          237744
+        ],
+        "runs": [
+          {
+            "t": "15",
+            "latin": "Roboto",
+            "sz": "1200",
+            "b": "0"
+          }
+        ]
+      },
+      {
+        "name": "s15_body_sum",
+        "text": "\ud835\udcaa(\ud835\udc5b) + \ud835\udcaa(\ud835\udc5a) = \ud835\udcaa(\ud835\udc5b + \ud835\udc5a)",
+        "geom": [
+          813816,
+          3611880,
+          7498080,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udcaa(\ud835\udc5b) + \ud835\udcaa(\ud835\udc5a) = \ud835\udcaa(\ud835\udc5b + \ud835\udc5a)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_definitions",
+        "text": "\ud835\udc5b = |\ud835\udc49|,\ud835\udc5a = |\ud835\udc38|",
+        "geom": [
+          813816,
+          1691640,
+          4251960,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udc5b = |\ud835\udc49|,\ud835\udc5a = |\ud835\udc38|",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_assumptions",
+        "text": "V\u00ed d\u1ee5: 6 \u0111\u1ec9nh, 5 c\u1ea1nh.ID/tham chi\u1ebfu c\u00f3 k\u00edch th\u01b0\u1edbch\u1eb1ng s\u1ed1.",
+        "geom": [
+          5486400,
+          1618488,
+          2834640,
+          557784
+        ],
+        "runs": [
+          {
+            "t": "V\u00ed d\u1ee5: 6 \u0111\u1ec9nh, 5 c\u1ea1nh.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "ID/tham chi\u1ebfu c\u00f3 k\u00edch th\u01b0\u1edbc",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "h\u1eb1ng s\u1ed1.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_rows_heading",
+        "text": "Qu\u1ea3n l\u00fd danh s\u00e1ch",
+        "geom": [
+          813816,
+          2377440,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "Qu\u1ea3n l\u00fd danh s\u00e1ch",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_rows_explanation",
+        "text": "M\u1ed7i \u0111\u1ec9nh c\u00f3 m\u1ed9t ph\u1ea7nqu\u1ea3n l\u00fd danh s\u00e1ch.",
+        "geom": [
+          3749040,
+          2350008,
+          2880360,
+          493776
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed7i \u0111\u1ec9nh c\u00f3 m\u1ed9t ph\u1ea7n",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "qu\u1ea3n l\u00fd danh s\u00e1ch.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_rows_cost",
+        "text": "\ud835\udcaa(\ud835\udc5b)",
+        "geom": [
+          6995160,
+          2350008,
+          1325880,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udcaa(\ud835\udc5b)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_entries_heading",
+        "text": "L\u01b0u c\u00e1c m\u1ee5c k\u1ec1",
+        "geom": [
+          813816,
+          3035808,
+          2743200,
+          365760
+        ],
+        "runs": [
+          {
+            "t": "L\u01b0u c\u00e1c m\u1ee5c k\u1ec1",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_entries_explanation",
+        "text": "M\u1ed7i c\u1ea1nh g\u00f3p \u0111\u00fang m\u1ed9t m\u1ee5c;t\u1ed5ng m\u1ee5c k\u1ec1 b\u1eb1ng s\u1ed1 c\u1ea1nh.",
+        "geom": [
+          3749040,
+          3008376,
+          2880360,
+          493776
+        ],
+        "runs": [
+          {
+            "t": "M\u1ed7i c\u1ea1nh g\u00f3p \u0111\u00fang m\u1ed9t m\u1ee5c;",
+            "latin": null,
+            "sz": null,
+            "b": null
+          },
+          {
+            "t": "t\u1ed5ng m\u1ee5c k\u1ec1 b\u1eb1ng s\u1ed1 c\u1ea1nh.",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_entries_cost",
+        "text": "\ud835\udcaa(\ud835\udc5a)",
+        "geom": [
+          6995160,
+          3008376,
+          1325880,
+          411480
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udcaa(\ud835\udc5a)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_constant_explanation",
+        "text": "Hai ch\u1ec9 m\u1ee5c ch\u1ec9 l\u00e0m t\u0103ng h\u1eb1ng s\u1ed1:",
+        "geom": [
+          813816,
+          4325112,
+          3566160,
+          256032
+        ],
+        "runs": [
+          {
+            "t": "Hai ch\u1ec9 m\u1ee5c ch\u1ec9 l\u00e0m t\u0103ng h\u1eb1ng s\u1ed1:",
+            "latin": null,
+            "sz": null,
+            "b": null
+          }
+        ]
+      },
+      {
+        "name": "s15_body_constant_equation",
+        "text": "\ud835\udcaa(2\ud835\udc5b + 2\ud835\udc5a) = \ud835\udcaa(\ud835\udc5b + \ud835\udc5a)",
+        "geom": [
+          4663440,
+          4215384,
+          3657600,
+          384048
+        ],
+        "runs": [
+          {
+            "t": "\ud835\udcaa(2\ud835\udc5b + 2\ud835\udc5a) = \ud835\udcaa(\ud835\udc5b + \ud835\udc5a)",
+            "latin": "Cambria Math",
+            "sz": "1200",
+            "b": null
+          }
+        ]
+      }
+    ],
+    "pictures": []
+  }
+]

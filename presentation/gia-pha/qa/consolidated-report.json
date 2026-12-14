@@ -1,0 +1,1494 @@
+{
+  "date": "2026-10-23",
+  "checks": [
+    "Giữ nguyên nguồn fg-motivation",
+    "Giữ nguyên nguồn fg-multihop",
+    "Giữ nguyên nguồn fg-input",
+    "Giữ nguyên nguồn fg-family-query",
+    "Giữ nguyên nguồn fg-common-query",
+    "Giữ nguyên nguồn fg-model",
+    "Giữ nguyên nguồn fg-direction",
+    "Giữ nguyên nguồn fg-dag",
+    "Giữ nguyên nguồn fg-not-tree",
+    "Giữ nguyên nguồn fg-adjacency",
+    "Giữ nguyên nguồn fg-reverse-adjacency",
+    "Giữ nguyên nguồn fg-memory",
+    "Giữ nguyên nguồn fg-ready",
+    "Pipeline valid trả đúng mã",
+    "Pipeline valid kết thúc",
+    "Luồng hợp lệ qua chín gate",
+    "Pipeline syntax trả đúng mã",
+    "Pipeline syntax kết thúc",
+    "Lỗi syntax không Normalize",
+    "Pipeline unknown trả đúng mã",
+    "Pipeline unknown kết thúc",
+    "Lỗi unknown không Normalize",
+    "Pipeline gender trả đúng mã",
+    "Pipeline gender kết thúc",
+    "Lỗi gender không Normalize",
+    "DFS cycle thứ tự khám phá",
+    "Chu trình: trả sớm, không giả hoàn tất",
+    "DFS dag thứ tự khám phá",
+    "DAG: duyệt xong mọi đỉnh trước thành công",
+    "Deck có đúng 51 slide",
+    "DFS có bốn slide giải thích và một mô phỏng",
+    "Sáu chương có slide chuyển tiếp riêng",
+    "Slide mới không có dải lặp hoặc notes ẩn",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Family graph nodes show ID and gender",
+    "Family graph marker enlarged for projector visibility",
+    "Điều khiển mô phỏng nằm trong dock chung: input-pipeline-overview",
+    "Điều khiển mô phỏng nằm trong dock chung: input-parse-structure",
+    "Điều khiển mô phỏng nằm trong dock chung: input-parent-gender-validation",
+    "Điều khiển mô phỏng nằm trong dock chung: input-normalize-model",
+    "Điều khiển mô phỏng nằm trong dock chung: dfs-three-states",
+    "Điều khiển mô phỏng nằm trong dock chung: dfs-trace-cycle",
+    "DFS nodes show ID and source gender status",
+    "DFS marker enlarged for projector visibility",
+    "Điều khiển mô phỏng nằm trong dock chung: dfs-visited-proof",
+    "Điều khiển mô phỏng nằm trong dock chung: dfs-cycle-witness",
+    "Điều khiển mô phỏng nằm trong dock chung: dfs-complexity",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-motivation",
+    "Điều khiển mô phỏng nằm trong dock chung: topo-definition",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-preparation",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-explainer",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-trace",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-complexity",
+    "Điều khiển mô phỏng nằm trong dock chung: family-pipeline-overview",
+    "Điều khiển mô phỏng nằm trong dock chung: family-builder-method",
+    "Điều khiển mô phỏng nằm trong dock chung: family-builder-trace",
+    "Điều khiển mô phỏng nằm trong dock chung: family-label-rules",
+    "Điều khiển mô phỏng nằm trong dock chung: family-label-trace",
+    "Điều khiển mô phỏng nằm trong dock chung: kahn-family-tree",
+    "Gate snapshot valid/0 ổn định",
+    "Gate snapshot valid/1 ổn định",
+    "Gate snapshot valid/2 ổn định",
+    "Gate snapshot valid/3 ổn định",
+    "Gate snapshot valid/4 ổn định",
+    "Gate snapshot valid/5 ổn định",
+    "Gate snapshot valid/6 ổn định",
+    "Gate snapshot valid/7 ổn định",
+    "Gate snapshot valid/8 ổn định",
+    "Gate snapshot valid/9 ổn định",
+    "Gate snapshot valid/10 ổn định",
+    "Gate snapshot valid/11 ổn định",
+    "Gate snapshot valid/12 ổn định",
+    "Gate snapshot valid/13 ổn định",
+    "Gate snapshot valid/14 ổn định",
+    "Gate snapshot valid/15 ổn định",
+    "Gate snapshot valid/16 ổn định",
+    "Gate snapshot valid/17 ổn định",
+    "Gate snapshot valid/18 ổn định",
+    "Gate snapshot valid/19 ổn định",
+    "Gate snapshot valid/20 ổn định",
+    "Gate snapshot valid/21 ổn định",
+    "UI pipeline valid đúng kết quả",
+    "Raw input valid không scrollbar",
+    "Previous pipeline",
+    "Reset pipeline",
+    "Gate snapshot syntax/0 ổn định",
+    "Gate snapshot syntax/1 ổn định",
+    "Gate snapshot syntax/2 ổn định",
+    "Gate snapshot syntax/3 ổn định",
+    "UI pipeline syntax đúng kết quả",
+    "Raw input syntax không scrollbar",
+    "Previous pipeline",
+    "Reset pipeline",
+    "Gate snapshot unknown/0 ổn định",
+    "Gate snapshot unknown/1 ổn định",
+    "Gate snapshot unknown/2 ổn định",
+    "Gate snapshot unknown/3 ổn định",
+    "Gate snapshot unknown/4 ổn định",
+    "Gate snapshot unknown/5 ổn định",
+    "Gate snapshot unknown/6 ổn định",
+    "Gate snapshot unknown/7 ổn định",
+    "Gate snapshot unknown/8 ổn định",
+    "Gate snapshot unknown/9 ổn định",
+    "Gate snapshot unknown/10 ổn định",
+    "Gate snapshot unknown/11 ổn định",
+    "Gate snapshot unknown/12 ổn định",
+    "Gate snapshot unknown/13 ổn định",
+    "UI pipeline unknown đúng kết quả",
+    "Raw input unknown không scrollbar",
+    "Previous pipeline",
+    "Reset pipeline",
+    "Gate snapshot gender/0 ổn định",
+    "Gate snapshot gender/1 ổn định",
+    "Gate snapshot gender/2 ổn định",
+    "Gate snapshot gender/3 ổn định",
+    "Gate snapshot gender/4 ổn định",
+    "Gate snapshot gender/5 ổn định",
+    "Gate snapshot gender/6 ổn định",
+    "Gate snapshot gender/7 ổn định",
+    "Gate snapshot gender/8 ổn định",
+    "Gate snapshot gender/9 ổn định",
+    "Gate snapshot gender/10 ổn định",
+    "Gate snapshot gender/11 ổn định",
+    "Gate snapshot gender/12 ổn định",
+    "Gate snapshot gender/13 ổn định",
+    "Gate snapshot gender/14 ổn định",
+    "Gate snapshot gender/15 ổn định",
+    "Gate snapshot gender/16 ổn định",
+    "Gate snapshot gender/17 ổn định",
+    "UI pipeline gender đúng kết quả",
+    "Raw input gender không scrollbar",
+    "Previous pipeline",
+    "Reset pipeline",
+    "Giữ cùng SVG cho cycle",
+    "Đúng cạnh chu trình màu đỏ cycle",
+    "DFS kết quả cycle",
+    "Giữ cùng SVG cho dag",
+    "Đúng cạnh chu trình màu đỏ dag",
+    "DFS kết quả dag",
+    "Giới tính valid",
+    "Tô đúng hai cạnh xung đột valid",
+    "Giới tính male",
+    "Tô đúng hai cạnh xung đột male",
+    "Giới tính female",
+    "Tô đúng hai cạnh xung đột female",
+    "Giới tính unknown",
+    "Tô đúng hai cạnh xung đột unknown",
+    "Alias input-parsed-model → input-parse-structure",
+    "Alias input-validation-gate → input-parse-structure",
+    "Alias input-pipeline-result → input-parse-structure",
+    "Alias dfs-validation-goal → dfs-three-states",
+    "Alias dfs-cycle-condition → dfs-three-states",
+    "Alias dfs-trace-prefix → dfs-trace-cycle",
+    "Alias dfs-validation-result → dfs-trace-cycle",
+    "DFS visit có hiệu ứng phóng node",
+    "DFS visit scale tại chỗ, không giật tọa độ",
+    "Không confetti trước khi kết thúc DAG",
+    "Confetti khi DAG hoàn tất",
+    "DFS kết thúc với cả node đã thăm màu xanh lá",
+    "Confetti dừng sau 1,5 giây",
+    "Previous không phát lại confetti",
+    "Autoplay tiến trace",
+    "Đổi tình huống hủy timer cũ",
+    "Rời slide hủy autoplay",
+    "Không sót confetti/điểm sáng khi rời slide",
+    "Tìm thấy chu trình không phát confetti",
+    "Pipeline chưa hoàn tất không confetti",
+    "Pipeline success phát confetti",
+    "Reset hủy ngay confetti pipeline",
+    "Gate sau lỗi ghi rõ không thực thi",
+    "Input lỗi không có confetti",
+    "Offline không lỗi JS, request ngoài hoặc thiếu asset"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "layouts": [
+    {
+      "id": "fg-motivation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-multihop",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-input",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-family-query",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-common-query",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-graph-model",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-model",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-direction",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-dag",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-not-tree",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-adjacency",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-memory",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-ready",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-input-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-normalize-model",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-three-states",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-visited-proof",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-complexity",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-kahn",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-motivation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "topo-definition",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-preparation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-explainer",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-trace",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-complexity",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-family-tree",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-builder-method",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-dp-order",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-builder-trace",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-label-rules",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "family-label-trace",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "kahn-family-tree",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-problem-io",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-path-idea",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-project-flow",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-bfs-method",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-common-evidence",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-path-count",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-complexity",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "relationship-memory",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-normalize-model",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "input-normalize-model",
+      "bad": [],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "fg-ready",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "chapter-input-validation",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "input-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "input-normalize-model",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "dfs-three-states",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "dfs-visited-proof",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "dfs-complexity",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "chapter-kahn",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-motivation",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "topo-definition",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-preparation",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-explainer",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-trace",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-complexity",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "chapter-family-tree",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-builder-method",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-dp-order",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-builder-trace",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-label-rules",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "family-label-trace",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "kahn-family-tree",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-problem-io",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-path-idea",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-project-flow",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-bfs-method",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-common-evidence",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-path-count",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-complexity",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "relationship-memory",
+      "bad": [],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "fg-ready",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "chapter-input-validation",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "input-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "input-parse-structure",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "input-parent-gender-validation",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "input-normalize-model",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "chapter-cycle-detection",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "dfs-three-states",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "dfs-trace-cycle",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "dfs-visited-proof",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "dfs-cycle-witness",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "dfs-complexity",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "chapter-kahn",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-motivation",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "topo-definition",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-preparation",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-explainer",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-trace",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-complexity",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "chapter-family-tree",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-pipeline-overview",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-builder-method",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-dp-order",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-builder-trace",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-label-rules",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "family-label-trace",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "kahn-family-tree",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "chapter-relationship-bfs",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-problem-io",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-path-idea",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-project-flow",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-bfs-method",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-bfs-trace",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-common-evidence",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-evidence-trace",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-path-count",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-complexity",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    },
+    {
+      "id": "relationship-memory",
+      "bad": [],
+      "viewport": [
+        1366,
+        768
+      ]
+    }
+  ],
+  "screenshots": [
+    "consolidated-renders/fg-motivation.png",
+    "consolidated-renders/fg-multihop.png",
+    "consolidated-renders/fg-input.png",
+    "consolidated-renders/fg-family-query.png",
+    "consolidated-renders/fg-common-query.png",
+    "consolidated-renders/chapter-graph-model.png",
+    "consolidated-renders/fg-model.png",
+    "consolidated-renders/fg-direction.png",
+    "consolidated-renders/fg-dag.png",
+    "consolidated-renders/fg-not-tree.png",
+    "consolidated-renders/fg-adjacency.png",
+    "consolidated-renders/fg-reverse-adjacency.png",
+    "consolidated-renders/fg-memory.png",
+    "consolidated-renders/fg-ready.png",
+    "consolidated-renders/chapter-input-validation.png",
+    "consolidated-renders/input-pipeline-overview.png",
+    "consolidated-renders/input-parse-structure.png",
+    "consolidated-renders/input-parent-gender-validation.png",
+    "consolidated-renders/input-normalize-model.png",
+    "consolidated-renders/chapter-cycle-detection.png",
+    "consolidated-renders/dfs-three-states.png",
+    "consolidated-renders/dfs-trace-cycle.png",
+    "consolidated-renders/dfs-visited-proof.png",
+    "consolidated-renders/dfs-cycle-witness.png",
+    "consolidated-renders/dfs-complexity.png",
+    "consolidated-renders/chapter-kahn.png",
+    "consolidated-renders/kahn-motivation.png",
+    "consolidated-renders/topo-definition.png",
+    "consolidated-renders/kahn-preparation.png",
+    "consolidated-renders/kahn-explainer.png",
+    "consolidated-renders/kahn-trace.png",
+    "consolidated-renders/kahn-complexity.png",
+    "consolidated-renders/chapter-family-tree.png",
+    "consolidated-renders/family-pipeline-overview.png",
+    "consolidated-renders/family-builder-method.png",
+    "consolidated-renders/family-dp-order.png",
+    "consolidated-renders/family-builder-trace.png",
+    "consolidated-renders/family-label-rules.png",
+    "consolidated-renders/family-label-trace.png",
+    "consolidated-renders/kahn-family-tree.png",
+    "consolidated-renders/chapter-relationship-bfs.png",
+    "consolidated-renders/relationship-problem-io.png",
+    "consolidated-renders/relationship-path-idea.png",
+    "consolidated-renders/relationship-project-flow.png",
+    "consolidated-renders/relationship-bfs-method.png",
+    "consolidated-renders/relationship-bfs-trace.png",
+    "consolidated-renders/relationship-common-evidence.png",
+    "consolidated-renders/relationship-evidence-trace.png",
+    "consolidated-renders/relationship-path-count.png",
+    "consolidated-renders/relationship-complexity.png",
+    "consolidated-renders/relationship-memory.png",
+    "consolidated-renders/pipeline-valid.png",
+    "consolidated-renders/pipeline-syntax.png",
+    "consolidated-renders/pipeline-unknown.png",
+    "consolidated-renders/pipeline-gender.png",
+    "consolidated-renders/dfs-cycle-14.png",
+    "consolidated-renders/dfs-cycle-24.png",
+    "consolidated-renders/dfs-cycle-28.png",
+    "consolidated-renders/dfs-cycle-29.png",
+    "consolidated-renders/dfs-cycle-result.png",
+    "consolidated-renders/dfs-dag-14.png",
+    "consolidated-renders/dfs-dag-24.png",
+    "consolidated-renders/dfs-dag-result.png",
+    "consolidated-renders/gender-valid.png",
+    "consolidated-renders/gender-male.png",
+    "consolidated-renders/gender-female.png",
+    "consolidated-renders/gender-unknown.png",
+    "consolidated-renders/normalize-family.png",
+    "consolidated-renders/normalize-relationship.png",
+    "consolidated-renders/fg-ready-1440.png",
+    "consolidated-renders/chapter-input-validation-1440.png",
+    "consolidated-renders/input-pipeline-overview-1440.png",
+    "consolidated-renders/input-parse-structure-1440.png",
+    "consolidated-renders/input-parent-gender-validation-1440.png",
+    "consolidated-renders/input-normalize-model-1440.png",
+    "consolidated-renders/chapter-cycle-detection-1440.png",
+    "consolidated-renders/dfs-three-states-1440.png",
+    "consolidated-renders/dfs-trace-cycle-1440.png",
+    "consolidated-renders/dfs-visited-proof-1440.png",
+    "consolidated-renders/dfs-cycle-witness-1440.png",
+    "consolidated-renders/dfs-complexity-1440.png",
+    "consolidated-renders/chapter-kahn-1440.png",
+    "consolidated-renders/kahn-motivation-1440.png",
+    "consolidated-renders/topo-definition-1440.png",
+    "consolidated-renders/kahn-preparation-1440.png",
+    "consolidated-renders/kahn-explainer-1440.png",
+    "consolidated-renders/kahn-trace-1440.png",
+    "consolidated-renders/kahn-complexity-1440.png",
+    "consolidated-renders/chapter-family-tree-1440.png",
+    "consolidated-renders/family-pipeline-overview-1440.png",
+    "consolidated-renders/family-builder-method-1440.png",
+    "consolidated-renders/family-dp-order-1440.png",
+    "consolidated-renders/family-builder-trace-1440.png",
+    "consolidated-renders/family-label-rules-1440.png",
+    "consolidated-renders/family-label-trace-1440.png",
+    "consolidated-renders/kahn-family-tree-1440.png",
+    "consolidated-renders/chapter-relationship-bfs-1440.png",
+    "consolidated-renders/relationship-problem-io-1440.png",
+    "consolidated-renders/relationship-path-idea-1440.png",
+    "consolidated-renders/relationship-project-flow-1440.png",
+    "consolidated-renders/relationship-bfs-method-1440.png",
+    "consolidated-renders/relationship-bfs-trace-1440.png",
+    "consolidated-renders/relationship-common-evidence-1440.png",
+    "consolidated-renders/relationship-evidence-trace-1440.png",
+    "consolidated-renders/relationship-path-count-1440.png",
+    "consolidated-renders/relationship-complexity-1440.png",
+    "consolidated-renders/relationship-memory-1440.png",
+    "consolidated-renders/fg-ready-1366.png",
+    "consolidated-renders/chapter-input-validation-1366.png",
+    "consolidated-renders/input-pipeline-overview-1366.png",
+    "consolidated-renders/input-parse-structure-1366.png",
+    "consolidated-renders/input-parent-gender-validation-1366.png",
+    "consolidated-renders/input-normalize-model-1366.png",
+    "consolidated-renders/chapter-cycle-detection-1366.png",
+    "consolidated-renders/dfs-three-states-1366.png",
+    "consolidated-renders/dfs-trace-cycle-1366.png",
+    "consolidated-renders/dfs-visited-proof-1366.png",
+    "consolidated-renders/dfs-cycle-witness-1366.png",
+    "consolidated-renders/dfs-complexity-1366.png",
+    "consolidated-renders/chapter-kahn-1366.png",
+    "consolidated-renders/kahn-motivation-1366.png",
+    "consolidated-renders/topo-definition-1366.png",
+    "consolidated-renders/kahn-preparation-1366.png",
+    "consolidated-renders/kahn-explainer-1366.png",
+    "consolidated-renders/kahn-trace-1366.png",
+    "consolidated-renders/kahn-complexity-1366.png",
+    "consolidated-renders/chapter-family-tree-1366.png",
+    "consolidated-renders/family-pipeline-overview-1366.png",
+    "consolidated-renders/family-builder-method-1366.png",
+    "consolidated-renders/family-dp-order-1366.png",
+    "consolidated-renders/family-builder-trace-1366.png",
+    "consolidated-renders/family-label-rules-1366.png",
+    "consolidated-renders/family-label-trace-1366.png",
+    "consolidated-renders/kahn-family-tree-1366.png",
+    "consolidated-renders/chapter-relationship-bfs-1366.png",
+    "consolidated-renders/relationship-problem-io-1366.png",
+    "consolidated-renders/relationship-path-idea-1366.png",
+    "consolidated-renders/relationship-project-flow-1366.png",
+    "consolidated-renders/relationship-bfs-method-1366.png",
+    "consolidated-renders/relationship-bfs-trace-1366.png",
+    "consolidated-renders/relationship-common-evidence-1366.png",
+    "consolidated-renders/relationship-evidence-trace-1366.png",
+    "consolidated-renders/relationship-path-count-1366.png",
+    "consolidated-renders/relationship-complexity-1366.png",
+    "consolidated-renders/relationship-memory-1366.png"
+  ],
+  "browser": "156.0.8078.48",
+  "layoutIssues": [],
+  "functionalPassed": true,
+  "visualGeometryPassed": true
+}

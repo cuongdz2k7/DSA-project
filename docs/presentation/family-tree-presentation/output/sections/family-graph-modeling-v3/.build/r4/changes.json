@@ -1,0 +1,2043 @@
+{
+  "changes": [
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s04_body_criterion"
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__math_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s04_body_criterion"
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s04_body_criterion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_06",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_07",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_08",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__math_09",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_10",
+      "kind": "shape",
+      "new": true,
+      "owner": "s05_body_conclusion"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_prompt",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_06",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_07",
+      "kind": "shape",
+      "new": true,
+      "owner": "s08_body_edges"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__prose_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__prose_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_06",
+      "kind": "shape",
+      "new": true,
+      "owner": "s09_body_paths"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s10_body_prompt"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__math_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s10_body_prompt"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s10_body_prompt"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s10_body_cycle_head"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_prompt"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__math_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_prompt"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_prompt"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_undirected"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__prose_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_undirected"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s11_body_undirected"
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_source",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_records",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_records_body",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_graph",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_graph_body",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_index",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_index_body",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_reason",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_implementation",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_conclusion",
+      "kind": "shape",
+      "new": false
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_pseudocode_caption",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 12,
+      "name": "s12_body_pseudocode",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_prompt"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__prose_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_prompt"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__code_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_prompt"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__prose_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_prompt"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__data_label_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_06",
+      "kind": "shape",
+      "new": true,
+      "owner": "s13_body_reason"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "kind": "table"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__math_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__code_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__code_06",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_07",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__math_01",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_rule"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_02",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_rule"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__code_03",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_rule"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_04",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_rule"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_05",
+      "kind": "shape",
+      "new": true,
+      "owner": "s14_body_rule"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "kind": "table"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_prompt",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_model_head",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_model_equation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_vertex_symbol",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_vertex_definition",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_symbol",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_definition",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_pair",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_pair_meaning",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_gender_attribute",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_head",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_equation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_reason",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path_equation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path_conclusion",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_upward_conclusion",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_prompt",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_definitions",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_assumptions",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_heading",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_explanation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_cost",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_heading",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_explanation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_cost",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant_explanation",
+      "kind": "shape",
+      "new": true
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant_equation",
+      "kind": "shape",
+      "new": true
+    }
+  ],
+  "maths": [
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__math_02",
+      "owner": "s04_body_criterion",
+      "source": "⇒",
+      "latex": "\\Rightarrow",
+      "compiledLatex": "⇒",
+      "displayText": "⇒"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__math_09",
+      "owner": "s05_body_conclusion",
+      "source": "A→E",
+      "latex": "\\mathrm{A}\\to \\mathrm{E}",
+      "compiledLatex": "\\mathrm{A}\\to \\mathrm{E}",
+      "displayText": "A → E"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_02",
+      "owner": "s08_body_edges",
+      "source": "C→E",
+      "latex": "\\mathrm{C}\\to \\mathrm{E}",
+      "compiledLatex": "\\mathrm{C}\\to \\mathrm{E}",
+      "displayText": "C → E"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_04",
+      "owner": "s08_body_edges",
+      "source": "A→C",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}",
+      "compiledLatex": "\\mathrm{A}\\to \\mathrm{C}",
+      "displayText": "A → C"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_06",
+      "owner": "s08_body_edges",
+      "source": "B→C",
+      "latex": "\\mathrm{B}\\to \\mathrm{C}",
+      "compiledLatex": "\\mathrm{B}\\to \\mathrm{C}",
+      "displayText": "B → C"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_01",
+      "owner": "s09_body_paths",
+      "source": "E → C → A",
+      "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{A}",
+      "compiledLatex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{A}",
+      "displayText": "E → C → A"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_03",
+      "owner": "s09_body_paths",
+      "source": "D → A",
+      "latex": "\\mathrm{D}\\to \\mathrm{A}",
+      "compiledLatex": "\\mathrm{D}\\to \\mathrm{A}",
+      "displayText": "D → A"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_04",
+      "owner": "s09_body_paths",
+      "source": "E → C → B",
+      "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{B}",
+      "compiledLatex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{B}",
+      "displayText": "E → C → B"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_06",
+      "owner": "s09_body_paths",
+      "source": "D → B",
+      "latex": "\\mathrm{D}\\to \\mathrm{B}",
+      "compiledLatex": "\\mathrm{D}\\to \\mathrm{B}",
+      "displayText": "D → B"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__math_02",
+      "owner": "s10_body_prompt",
+      "source": "E→A",
+      "latex": "\\mathrm{E}\\to \\mathrm{A}",
+      "compiledLatex": "\\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "E → A"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head__math_01",
+      "owner": "s10_body_cycle_head",
+      "source": "A → C → E → A",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}\\to \\mathrm{E}\\to \\mathrm{A}",
+      "compiledLatex": "\\mathrm{A}\\to \\mathrm{C}\\to \\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "A → C → E → A"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__math_02",
+      "owner": "s11_body_prompt",
+      "source": "E→A",
+      "latex": "\\mathrm{E}\\to \\mathrm{A}",
+      "compiledLatex": "\\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "E → A"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__math_01",
+      "owner": "s11_body_undirected",
+      "source": "A–C–B–D–A",
+      "latex": "\\mathrm{A}-\\mathrm{C}-\\mathrm{B}-\\mathrm{D}-\\mathrm{A}",
+      "compiledLatex": "\\mathrm{A}-\\mathrm{C}-\\mathrm{B}-\\mathrm{D}-\\mathrm{A}",
+      "displayText": "A - C - B - D - A"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__math_01",
+      "owner": "s13_body_prompt",
+      "source": "p→c",
+      "latex": "p\\to c",
+      "compiledLatex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_01",
+      "owner": "s13_body_reason",
+      "source": "A→C",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}",
+      "compiledLatex": "\\mathrm{A}\\to \\mathrm{C}",
+      "displayText": "A → C"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_03",
+      "owner": "s13_body_reason",
+      "source": "A→D",
+      "latex": "\\mathrm{A}\\to \\mathrm{D}",
+      "compiledLatex": "\\mathrm{A}\\to \\mathrm{D}",
+      "displayText": "A → D"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "owner": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "owner": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "owner": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__math_02",
+      "owner": "s14_body_prompt",
+      "source": "C→E",
+      "latex": "\\mathrm{C}\\to \\mathrm{E}",
+      "compiledLatex": "\\mathrm{C}\\to \\mathrm{E}",
+      "displayText": "C → E"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__math_01",
+      "owner": "s14_body_rule",
+      "source": "p→c",
+      "latex": "p\\to c",
+      "compiledLatex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "owner": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "owner": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "owner": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "compiledLatex": "∅",
+      "displayText": "∅"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_model_equation",
+      "owner": "s07_body_model_equation",
+      "source": "G = (V, E)",
+      "latex": "G=(V,E)",
+      "compiledLatex": "G=(V,E)",
+      "displayText": "G = (V,E)"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_vertex_symbol",
+      "owner": "s07_body_vertex_symbol",
+      "source": "V",
+      "latex": "V",
+      "compiledLatex": "V",
+      "displayText": "V"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_symbol",
+      "owner": "s07_body_edge_symbol",
+      "source": "E",
+      "latex": "E",
+      "compiledLatex": "E",
+      "displayText": "E"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_edge_pair",
+      "owner": "s07_body_edge_pair",
+      "source": "(p, c)",
+      "latex": "(p,c)",
+      "compiledLatex": "(p,c)",
+      "displayText": "(p,c)"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction_equation",
+      "owner": "s07_body_direction_equation",
+      "source": "p → c",
+      "latex": "p\\to c",
+      "compiledLatex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path_equation",
+      "owner": "s07_body_path_equation",
+      "source": "A → C → E",
+      "latex": "\\mathrm{A}\\to\\mathrm{C}\\to\\mathrm{E}",
+      "compiledLatex": "\\mathrm{A}\\to\\mathrm{C}\\to\\mathrm{E}",
+      "displayText": "A → C → E"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_definitions",
+      "owner": "s15_body_definitions",
+      "source": "n = |V|, m = |E|",
+      "latex": "n=\\lvert V\\rvert,\\quad m=\\lvert E\\rvert",
+      "compiledLatex": "n=| V|,  m=| E|",
+      "displayText": "n = |V|,m = |E|"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_cost",
+      "owner": "s15_body_rows_cost",
+      "source": "O(n)",
+      "latex": "\\mathcal{O}(n)",
+      "compiledLatex": "O(n)",
+      "displayText": "O(n)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_cost",
+      "owner": "s15_body_entries_cost",
+      "source": "O(m)",
+      "latex": "\\mathcal{O}(m)",
+      "compiledLatex": "O(m)",
+      "displayText": "O(m)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum",
+      "owner": "s15_body_sum",
+      "source": "O(n) + O(m) = O(n + m)",
+      "latex": "\\mathcal{O}(n)+\\mathcal{O}(m)=\\mathcal{O}(n+m)",
+      "compiledLatex": "O(n)+O(m)=O(n+m)",
+      "displayText": "O(n) + O(m) = O(n + m)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant_equation",
+      "owner": "s15_body_constant_equation",
+      "source": "O(2n + 2m) = O(n + m)",
+      "latex": "\\mathcal{O}(2n+2m)=\\mathcal{O}(n+m)",
+      "compiledLatex": "O(2n+2m)=O(n+m)",
+      "displayText": "O(2n + 2m) = O(n + m)"
+    }
+  ],
+  "fragments": [
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__prose_01",
+      "owner": "s04_body_criterion",
+      "type": "PROSE",
+      "text": "Có tổ tiên chung trong ba đời ",
+      "displayText": "Có tổ tiên chung trong ba đời ",
+      "position": {
+        "x": 85.44,
+        "y": 372,
+        "w": 212.68999328613282,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__math_02",
+      "owner": "s04_body_criterion",
+      "type": "MATH",
+      "text": "⇒",
+      "displayText": "⇒",
+      "position": {
+        "x": 298.12999328613284,
+        "y": 372,
+        "w": 20.012100086212158,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 4,
+      "name": "s04_body_criterion__prose_03",
+      "owner": "s04_body_criterion",
+      "type": "PROSE",
+      "text": " thỏa tiêu chí cận huyết của project.",
+      "displayText": " thỏa tiêu chí cận huyết của project.",
+      "position": {
+        "x": 318.142093372345,
+        "y": 372,
+        "w": 255.37000122070313,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_01",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": "Suy ra: ",
+      "displayText": "Suy ra: ",
+      "position": {
+        "x": 385.92,
+        "y": 388.8,
+        "w": 51.67000045776367,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_02",
+      "owner": "s05_body_conclusion",
+      "type": "DATA_LABEL",
+      "text": "A",
+      "displayText": "A",
+      "position": {
+        "x": 437.59000045776367,
+        "y": 388.8,
+        "w": 10.589999580383301,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_03",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": " và ",
+      "displayText": " và ",
+      "position": {
+        "x": 448.18000003814694,
+        "y": 388.8,
+        "w": 24.42000045776367,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_04",
+      "owner": "s05_body_conclusion",
+      "type": "DATA_LABEL",
+      "text": "B",
+      "displayText": "B",
+      "position": {
+        "x": 472.6000004959106,
+        "y": 388.8,
+        "w": 10.120000267028809,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_05",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": " là ông/bà của ",
+      "displayText": " là ông/bà của ",
+      "position": {
+        "x": 482.7200007629394,
+        "y": 388.8,
+        "w": 105.7499984741211,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__data_label_06",
+      "owner": "s05_body_conclusion",
+      "type": "DATA_LABEL",
+      "text": "E",
+      "displayText": "E",
+      "position": {
+        "x": 588.4699992370605,
+        "y": 388.8,
+        "w": 9.240000152587891,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_07",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 597.7099993896484,
+        "y": 388.8,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_08",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": "Không cần tạo quan hệ trực tiếp mới ",
+      "displayText": "Không cần tạo quan hệ trực tiếp mới ",
+      "position": {
+        "x": 385.92,
+        "y": 408,
+        "w": 262.0199951171875,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__math_09",
+      "owner": "s05_body_conclusion",
+      "type": "MATH",
+      "text": "A→E",
+      "displayText": "A → E",
+      "position": {
+        "x": 647.9399951171874,
+        "y": 408,
+        "w": 48.78190120697021,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion__prose_10",
+      "owner": "s05_body_conclusion",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 696.7218963241577,
+        "y": 408,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_01",
+      "owner": "s08_body_edges",
+      "type": "PROSE",
+      "text": "Cạnh: ",
+      "displayText": "Cạnh: ",
+      "position": {
+        "x": 85.44,
+        "y": 279.36,
+        "w": 44.76000061035156,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_02",
+      "owner": "s08_body_edges",
+      "type": "MATH",
+      "text": "C→E",
+      "displayText": "C → E",
+      "position": {
+        "x": 130.20000061035157,
+        "y": 279.36,
+        "w": 47.68579982757568,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_03",
+      "owner": "s08_body_edges",
+      "type": "PROSE",
+      "text": ", ",
+      "displayText": ", ",
+      "position": {
+        "x": 177.88580043792723,
+        "y": 279.36,
+        "w": 7.269999885559082,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_04",
+      "owner": "s08_body_edges",
+      "type": "MATH",
+      "text": "A→C",
+      "displayText": "A → C",
+      "position": {
+        "x": 185.15580032348632,
+        "y": 279.36,
+        "w": 48.544597930908196,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_05",
+      "owner": "s08_body_edges",
+      "type": "PROSE",
+      "text": ", ",
+      "displayText": ", ",
+      "position": {
+        "x": 233.7003982543945,
+        "y": 279.36,
+        "w": 7.269999885559082,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__math_06",
+      "owner": "s08_body_edges",
+      "type": "MATH",
+      "text": "B→C",
+      "displayText": "B → C",
+      "position": {
+        "x": 240.9703981399536,
+        "y": 279.36,
+        "w": 48.32989948272704,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges__prose_07",
+      "owner": "s08_body_edges",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 289.30029762268066,
+        "y": 279.36,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_01",
+      "owner": "s09_body_paths",
+      "type": "MATH",
+      "text": "E → C → A",
+      "displayText": "E → C → A",
+      "position": {
+        "x": 85.44,
+        "y": 240,
+        "w": 82.0604020690918,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__prose_02",
+      "owner": "s09_body_paths",
+      "type": "PROSE",
+      "text": "       ",
+      "displayText": "       ",
+      "position": {
+        "x": 167.5004020690918,
+        "y": 240,
+        "w": 27.930000686645506,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_03",
+      "owner": "s09_body_paths",
+      "type": "MATH",
+      "text": "D → A",
+      "displayText": "D → A",
+      "position": {
+        "x": 195.4304027557373,
+        "y": 240,
+        "w": 50.34129810333251,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_04",
+      "owner": "s09_body_paths",
+      "type": "MATH",
+      "text": "E → C → B",
+      "displayText": "E → C → B",
+      "position": {
+        "x": 85.44,
+        "y": 259.2,
+        "w": 81.84569931030272,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__prose_05",
+      "owner": "s09_body_paths",
+      "type": "PROSE",
+      "text": "       ",
+      "displayText": "       ",
+      "position": {
+        "x": 167.28569931030273,
+        "y": 259.2,
+        "w": 27.930000686645506,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths__math_06",
+      "owner": "s09_body_paths",
+      "type": "MATH",
+      "text": "D → B",
+      "displayText": "D → B",
+      "position": {
+        "x": 195.21569999694825,
+        "y": 259.2,
+        "w": 50.12659965515136,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__prose_01",
+      "owner": "s10_body_prompt",
+      "type": "PROSE",
+      "text": "Phản ví dụ giả định: thêm ",
+      "displayText": "Phản ví dụ giả định: thêm ",
+      "position": {
+        "x": 85.44,
+        "y": 131.04000000000002,
+        "w": 183.07999267578126,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__math_02",
+      "owner": "s10_body_prompt",
+      "type": "MATH",
+      "text": "E→A",
+      "displayText": "E → A",
+      "position": {
+        "x": 268.5199926757813,
+        "y": 131.04000000000002,
+        "w": 48.78190120697021,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt__prose_03",
+      "owner": "s10_body_prompt",
+      "type": "PROSE",
+      "text": ". Cạnh này không thuộc dữ liệu gốc.",
+      "displayText": ". Cạnh này không thuộc dữ liệu gốc.",
+      "position": {
+        "x": 317.3018938827515,
+        "y": 131.04000000000002,
+        "w": 252.8499969482422,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head__math_01",
+      "owner": "s10_body_cycle_head",
+      "type": "MATH",
+      "text": "A → C → E → A",
+      "displayText": "A → C → E → A",
+      "position": {
+        "x": 85.44,
+        "y": 177.918,
+        "w": 191.41050689697263,
+        "h": 32.004
+      },
+      "font": "Cambria Math",
+      "fontSize": 26.67
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__prose_01",
+      "owner": "s11_body_prompt",
+      "type": "PROSE",
+      "text": "Đã bỏ ",
+      "displayText": "Đã bỏ ",
+      "position": {
+        "x": 85.44,
+        "y": 131.04000000000002,
+        "w": 45.62999954223633,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__math_02",
+      "owner": "s11_body_prompt",
+      "type": "MATH",
+      "text": "E→A",
+      "displayText": "E → A",
+      "position": {
+        "x": 131.06999954223633,
+        "y": 131.04000000000002,
+        "w": 48.78190120697021,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt__prose_03",
+      "owner": "s11_body_prompt",
+      "type": "PROSE",
+      "text": ", trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.",
+      "displayText": ", trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.",
+      "position": {
+        "x": 179.85190074920655,
+        "y": 131.04000000000002,
+        "w": 434.3500122070312,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__math_01",
+      "owner": "s11_body_undirected",
+      "type": "MATH",
+      "text": "A–C–B–D–A",
+      "displayText": "A - C - B - D - A",
+      "position": {
+        "x": 85.44,
+        "y": 367.68,
+        "w": 115.57619758605956,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__prose_02",
+      "owner": "s11_body_undirected",
+      "type": "PROSE",
+      "text": " chỉ là vòng",
+      "displayText": " chỉ là vòng",
+      "position": {
+        "x": 201.01619758605955,
+        "y": 367.68,
+        "w": 80.3800033569336,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected__prose_03",
+      "owner": "s11_body_undirected",
+      "type": "PROSE",
+      "text": "khi bỏ hướng, không là directed cycle.",
+      "displayText": "khi bỏ hướng, không là directed cycle.",
+      "position": {
+        "x": 85.44,
+        "y": 386.88,
+        "w": 266.7800048828125,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__math_01",
+      "owner": "s13_body_prompt",
+      "type": "MATH",
+      "text": "p→c",
+      "displayText": "p → c",
+      "position": {
+        "x": 85.44,
+        "y": 131.04000000000002,
+        "w": 45.14329982757568,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__prose_02",
+      "owner": "s13_body_prompt",
+      "type": "PROSE",
+      "text": ": đưa c vào ",
+      "displayText": ": đưa c vào ",
+      "position": {
+        "x": 130.58329982757567,
+        "y": 131.04000000000002,
+        "w": 81.9,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__code_03",
+      "owner": "s13_body_prompt",
+      "type": "CODE",
+      "text": "children[p]",
+      "displayText": "children[p]",
+      "position": {
+        "x": 212.48329982757568,
+        "y": 131.04000000000002,
+        "w": 96.91999664306641,
+        "h": 19.2
+      },
+      "font": "Consolas",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt__prose_04",
+      "owner": "s13_body_prompt",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 309.4032964706421,
+        "y": 131.04000000000002,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_01",
+      "owner": "s13_body_reason",
+      "type": "MATH",
+      "text": "A→C",
+      "displayText": "A → C",
+      "position": {
+        "x": 85.44,
+        "y": 450.72,
+        "w": 48.544597930908196,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_02",
+      "owner": "s13_body_reason",
+      "type": "PROSE",
+      "text": " và ",
+      "displayText": " và ",
+      "position": {
+        "x": 133.9845979309082,
+        "y": 450.72,
+        "w": 24.42000045776367,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__math_03",
+      "owner": "s13_body_reason",
+      "type": "MATH",
+      "text": "A→D",
+      "displayText": "A → D",
+      "position": {
+        "x": 158.40459838867187,
+        "y": 450.72,
+        "w": 50.34129810333251,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_04",
+      "owner": "s13_body_reason",
+      "type": "PROSE",
+      "text": " cùng vào hàng ",
+      "displayText": " cùng vào hàng ",
+      "position": {
+        "x": 208.7458964920044,
+        "y": 450.72,
+        "w": 111.84000244140626,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__data_label_05",
+      "owner": "s13_body_reason",
+      "type": "DATA_LABEL",
+      "text": "A",
+      "displayText": "A",
+      "position": {
+        "x": 320.58589893341065,
+        "y": 450.72,
+        "w": 10.589999580383301,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason__prose_06",
+      "owner": "s13_body_reason",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 331.1758985137939,
+        "y": 450.72,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_01",
+      "owner": "s14_body_prompt",
+      "type": "PROSE",
+      "text": "Với ",
+      "displayText": "Với ",
+      "position": {
+        "x": 85.44,
+        "y": 131.04000000000002,
+        "w": 27.000000381469725,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__math_02",
+      "owner": "s14_body_prompt",
+      "type": "MATH",
+      "text": "C→E",
+      "displayText": "C → E",
+      "position": {
+        "x": 112.44000038146973,
+        "y": 131.04000000000002,
+        "w": 47.68579982757568,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_03",
+      "owner": "s14_body_prompt",
+      "type": "PROSE",
+      "text": ": ",
+      "displayText": ": ",
+      "position": {
+        "x": 160.1258002090454,
+        "y": 131.04000000000002,
+        "w": 7.990000152587891,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__code_04",
+      "owner": "s14_body_prompt",
+      "type": "CODE",
+      "text": "children[C]=[E]",
+      "displayText": "children[C]=[E]",
+      "position": {
+        "x": 168.1158003616333,
+        "y": 131.04000000000002,
+        "w": 132.0999969482422,
+        "h": 19.2
+      },
+      "font": "Consolas",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_05",
+      "owner": "s14_body_prompt",
+      "type": "PROSE",
+      "text": ", ",
+      "displayText": ", ",
+      "position": {
+        "x": 300.2157973098755,
+        "y": 131.04000000000002,
+        "w": 7.269999885559082,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__code_06",
+      "owner": "s14_body_prompt",
+      "type": "CODE",
+      "text": "parents[E]=[C]",
+      "displayText": "parents[E]=[C]",
+      "position": {
+        "x": 307.48579719543454,
+        "y": 131.04000000000002,
+        "w": 123.31000366210938,
+        "h": 19.2
+      },
+      "font": "Consolas",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt__prose_07",
+      "owner": "s14_body_prompt",
+      "type": "PROSE",
+      "text": ". Cạnh dữ liệu giữ nguyên hướng.",
+      "displayText": ". Cạnh dữ liệu giữ nguyên hướng.",
+      "position": {
+        "x": 430.7958008575439,
+        "y": 131.04000000000002,
+        "w": 233.06000366210938,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__math_01",
+      "owner": "s14_body_rule",
+      "type": "MATH",
+      "text": "p→c",
+      "displayText": "p → c",
+      "position": {
+        "x": 85.44,
+        "y": 447.36,
+        "w": 45.14329982757568,
+        "h": 19.2
+      },
+      "font": "Cambria Math",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_02",
+      "owner": "s14_body_rule",
+      "type": "PROSE",
+      "text": ": đưa p vào ",
+      "displayText": ": đưa p vào ",
+      "position": {
+        "x": 130.58329982757567,
+        "y": 447.36,
+        "w": 82.51000061035157,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__code_03",
+      "owner": "s14_body_rule",
+      "type": "CODE",
+      "text": "parents[c]",
+      "displayText": "parents[c]",
+      "position": {
+        "x": 213.09330043792724,
+        "y": 447.36,
+        "w": 88.12000122070313,
+        "h": 19.2
+      },
+      "font": "Consolas",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_04",
+      "owner": "s14_body_rule",
+      "type": "PROSE",
+      "text": ".",
+      "displayText": ".",
+      "position": {
+        "x": 301.21330165863037,
+        "y": 447.36,
+        "w": 4.369999790191651,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule__prose_05",
+      "owner": "s14_body_rule",
+      "type": "PROSE",
+      "text": "Tra nhiều thế hệ vẫn phải nối tiếp.",
+      "displayText": "Tra nhiều thế hệ vẫn phải nối tiếp.",
+      "position": {
+        "x": 85.44,
+        "y": 466.56,
+        "w": 237.5999969482422,
+        "h": 19.2
+      },
+      "font": "Roboto",
+      "fontSize": 16
+    }
+  ],
+  "removeShapes": [
+    {
+      "slide": 4,
+      "name": "s04_body_criterion"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_prompt"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_definition"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_sets"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_attributes"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_direction"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_reason"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_upward"
+    },
+    {
+      "slide": 7,
+      "name": "s7_rule_definition"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_prompt"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_variables"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_head"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_reason"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_head"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_reason"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_fixture"
+    },
+    {
+      "slide": 12,
+      "name": "s12_rule_records"
+    },
+    {
+      "slide": 12,
+      "name": "s12_rule_graph"
+    }
+  ]
+}

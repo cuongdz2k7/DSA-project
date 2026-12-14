@@ -1,0 +1,21 @@
+{
+  "slidesAudited": 15,
+  "textObjectsAndCells": 273,
+  "affectedSlides": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "mathSpans": 42,
+  "codeSpans": 13,
+  "preBuildClassification": "PASS",
+  "preserved": "all data, business criterion, 15 slide roles, node label fonts/positions, palette, original template"
+}

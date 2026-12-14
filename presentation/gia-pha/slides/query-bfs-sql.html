@@ -1,0 +1,23 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-bfs-sql" data-db-lesson data-title="Một câu SQL, nhiều lớp truy xuất">
+  <h2 class="xw-title-md">Một câu SQL, <span class="xw-grad">nhiều lớp truy xuất</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Tìm tổ tiên của A trong tối đa <code>k = 2</code> cạnh. A ở lớp 0 nên ví dụ gồm 3 đời tính cả bản thân.</p>
+    <div class="fg-db-columns">
+      <article class="fg-db-panel">
+        <h3>Trạng thái của từng lớp</h3>
+        <ol class="fg-db-stages">
+          <li data-db-step="0"><b>Lớp 0</b><code>(A, 0)</code></li>
+          <li data-db-step="1"><b>Lớp 1</b><code>(B, 1) · (C, 1)</code></li>
+          <li data-db-step="2"><b>Lớp 2</b><code>(D, 2) · (E, 2) · (F, 2)</code></li>
+        </ol>
+        <p>Mỗi vòng lấy cha/mẹ của các ID ở lớp hiện tại. Dừng mở rộng khi đạt <code>k</code> hoặc hết ID để xét.</p>
+      </article>
+      <article class="fg-db-panel">
+        <h3>Tra ngược từ con lên cha mẹ</h3>
+        <div data-db-graph-copy></div>
+      </article>
+    </div>
+    <div class="fg-outlook-note"><p data-db-status aria-live="polite">Bắt đầu tại A, độ sâu 0.</p></div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>46 / 50</span></div>
+</section>

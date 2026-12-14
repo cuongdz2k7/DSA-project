@@ -1,0 +1,101 @@
+{
+  "mode": "no-preference",
+  "checks": [
+    "Cả 13 slide có chuyển động nội dung ở chế độ bình thường",
+    "Slider và nhãn khớp phạm vi hai đời mặc định",
+    "Mô hình hóa bắt đầu từ người, chưa hiện kết quả hoàn chỉnh",
+    "Bản ghi được chuyển động tới node tương ứng",
+    "Cạnh được vẽ lại sau thao tác, không chỉ khi vào slide",
+    "Giữ cùng SVG qua các lần đổi trạng thái",
+    "Cạnh đã tạo vẫn hiện khi đang thêm cạnh kế tiếp",
+    "Phát tự động tạo đủ 8 node và 8 cạnh",
+    "Bắt đầu lại đưa mô hình về bước đầu",
+    "Hiện đầy đủ hoàn tất trạng thái và hủy hiệu ứng còn sót",
+    "Timer của lượt phát cũ không ghi đè trạng thái đã hoàn tất",
+    "Rời slide dừng chuỗi phát và không tiếp tục cập nhật slide cũ",
+    "Phía Minh chưa được trình bày thành kết quả chung",
+    "Xét phía An trước khi kết luận",
+    "Kết thúc đúng hai ông bà chung Nam và Hoa",
+    "Nhánh gia phả được vẽ khi mở bản ghi tiếp theo",
+    "Thao tác nhanh chỉ giữ hiệu ứng của lựa chọn mới nhất",
+    "Điểm sáng và token được dọn sau khi kết thúc",
+    "Điểm sáng đi ngược lên phụ huynh, mũi tên gốc vẫn cha/mẹ → con",
+    "Animation phản ví dụ không sửa dữ liệu gốc",
+    "Các mục đỉnh/cạnh được đếm theo chuỗi",
+    "Giảm chuyển động giữ nội dung đầy đủ và tắt animation tùy chỉnh",
+    "Không lỗi JavaScript hoặc request ngoài/thiếu asset khi chạy motion offline"
+  ],
+  "inventory": [
+    {
+      "id": "fg-motivation",
+      "running": 30
+    },
+    {
+      "id": "fg-multihop",
+      "running": 19
+    },
+    {
+      "id": "fg-input",
+      "running": 6
+    },
+    {
+      "id": "fg-family-query",
+      "running": 19
+    },
+    {
+      "id": "fg-common-query",
+      "running": 20
+    },
+    {
+      "id": "chapter-graph-model",
+      "running": 23
+    },
+    {
+      "id": "fg-model",
+      "running": 7
+    },
+    {
+      "id": "fg-direction",
+      "running": 17
+    },
+    {
+      "id": "fg-dag",
+      "running": 22
+    },
+    {
+      "id": "fg-not-tree",
+      "running": 17
+    },
+    {
+      "id": "fg-adjacency",
+      "running": 17
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "running": 17
+    },
+    {
+      "id": "fg-memory",
+      "running": 55
+    }
+  ],
+  "screenshots": [
+    "renders/motion-record-transfer.png",
+    "renders/motion-model-people.png",
+    "renders/motion-model-edges.png",
+    "renders/motion-model-complete.png",
+    "renders/motion-common-second.png",
+    "renders/motion-common-intersection.png",
+    "renders/motion-multihop.png",
+    "renders/motion-reverse-flow.png",
+    "renders/motion-cycle-drawing.png",
+    "renders/motion-memory-counting.png",
+    "renders/motion-memory-complete.png"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "date": "2026-10-23",
+  "browser": "156.0.8078.48",
+  "passed": true
+}

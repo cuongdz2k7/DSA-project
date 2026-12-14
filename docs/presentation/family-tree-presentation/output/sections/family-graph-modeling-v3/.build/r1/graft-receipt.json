@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "changedSlideParts": [
+    "ppt/slides/slide4.xml",
+    "ppt/slides/slide5.xml",
+    "ppt/slides/slide7.xml",
+    "ppt/slides/slide8.xml",
+    "ppt/slides/slide9.xml",
+    "ppt/slides/slide10.xml",
+    "ppt/slides/slide11.xml",
+    "ppt/slides/slide12.xml",
+    "ppt/notesSlides/notesSlide12.xml",
+    "ppt/slides/slide13.xml",
+    "ppt/slides/slide14.xml",
+    "ppt/slides/slide15.xml"
+  ],
+  "nativeMathOwnerCompatibilityWrappers": 25,
+  "unchanged": "All other package parts, master/layout/theme, native graph objects, original IDs and connector refs preserved from input",
+  "fallback": "editable DrawingML text/table; no raster; source native OMML in a14 Choice"
+}

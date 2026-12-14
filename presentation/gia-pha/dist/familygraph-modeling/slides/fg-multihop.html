@@ -1,0 +1,44 @@
+<section class="slide fg-slide  " id="fg-multihop" data-title="Quan hệ xa nằm trong chuỗi quan hệ trực tiếp">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>02 · Từ dữ liệu đến truy vấn</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Quan hệ xa nằm trong <span class="xw-grad">chuỗi quan hệ trực tiếp</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="multihop">
+</div>
+</div>
+<div class="fg-side">
+<div class="xw-card soft-purple">
+<div class="xw-label">Câu hỏi</div>
+<h3>P01 có phải tổ tiên của P08?</h3>
+<p>Mỗi bản ghi chỉ mô tả <strong>một cạnh</strong>. Câu trả lời cần ghép nhiều cạnh liên tiếp.</p>
+</div>
+<div class="fg-trace-line" id="hop-path" aria-live="polite">
+</div>
+<div class="fg-controls">
+<button data-action="hop-prev">← Lùi</button>
+<button data-action="hop-next" class="fg-primary">Thêm một mắt xích →</button>
+<button data-action="hop-reset">Đặt lại</button>
+</div>
+<p id="hop-message" class="fg-note" aria-live="polite">
+</p>
+<div class="fg-takeaway">Cần cấu trúc giúp đi từ một người sang các quan hệ kế tiếp.</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Dùng câu hỏi P01 có phải tổ tiên của P08 để làm rõ khoảng cách giữa cách lưu dữ liệu và cách đặt truy vấn. Khi lần lượt mở các mắt xích, ta thấy P08 có phụ huynh P06, P06 có phụ huynh P03, rồi P03 có phụ huynh P01. Đây là minh họa cách ghép quan hệ theo dữ liệu, không phải trace của một thuật toán Java đã chạy. Đi ngược khi tra tổ tiên không làm thay đổi chiều cạnh gốc. Lưu trực tiếp vẫn đủ về mặt thông tin; bất tiện nằm ở việc phải tự ghép, giới hạn phạm vi và giữ bằng chứng mỗi khi hỏi.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>02 / 13</span>
+</div>
+</section>

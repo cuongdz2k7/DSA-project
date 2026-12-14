@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "Autoplay 40 bước hoàn tất thật, đợi xong cả morph cuối và dọn hiệu ứng",
+    "Pause trong morph cuối giữ tọa độ ổn định",
+    "Resume kết thúc đúng tọa độ, không khởi chạy lại từ đầu",
+    "Di chuyển bố cục 1920: nhãn gấp lại, nhóm tọa độ không bị scale",
+    "Nhãn đầy đủ trở lại khi ổn định 1920",
+    "Di chuyển bố cục 1440: nhãn gấp lại, nhóm tọa độ không bị scale",
+    "Nhãn đầy đủ trở lại khi ổn định 1440",
+    "Di chuyển bố cục 1366: nhãn gấp lại, nhóm tọa độ không bị scale",
+    "Nhãn đầy đủ trở lại khi ổn định 1366",
+    "Không lỗi JS trong autoplay và Pause/Resume thật"
+  ],
+  "errors": [],
+  "samples": [
+    {
+      "width": 1920,
+      "visibleLabels": 0,
+      "outerScaled": false
+    },
+    {
+      "width": 1440,
+      "visibleLabels": 0,
+      "outerScaled": false
+    },
+    {
+      "width": 1366,
+      "visibleLabels": 0,
+      "outerScaled": false
+    }
+  ],
+  "screenshots": [
+    "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\presentation\\gia-pha\\qa\\redesign-renders\\layout-in-motion-1920.png",
+    "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\presentation\\gia-pha\\qa\\redesign-renders\\layout-in-motion-1440.png",
+    "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\presentation\\gia-pha\\qa\\redesign-renders\\layout-in-motion-1366.png"
+  ],
+  "passed": true
+}

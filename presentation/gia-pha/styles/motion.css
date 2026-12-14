@@ -1,0 +1,60 @@
+/* Narrative motion layer. No changes to upstream skill assets. */
+.fg-project .fg-node-visual{transform-box:fill-box;transform-origin:center;will-change:transform,opacity}
+.fg-project .fg-node{transition:opacity .4s ease}
+.fg-project [data-edge]{transition:opacity .38s ease}
+.fg-project .fg-node rect{transition:fill .35s ease,stroke .35s ease,stroke-width .35s ease}
+.fg-project .fg-node-hidden,.fg-project .fg-edge-hidden{opacity:0!important;pointer-events:none}
+.fg-project .fg-edge-base{fill:none;stroke:var(--text-2);stroke-width:3;stroke-linecap:round;opacity:.25}
+.fg-project .fg-flow-dot{fill:var(--accent);stroke:var(--bg);stroke-width:2;pointer-events:none;filter:drop-shadow(0 0 6px var(--accent))}
+.fg-project .fg-record-flight{position:fixed;z-index:80;pointer-events:none;padding:8px 15px;border:2px solid var(--accent-2);background:var(--bg);border-radius:var(--radius-sm);box-shadow:var(--shadow-lg);font:700 19px/1.3 var(--font-mono);color:var(--text-1);white-space:nowrap}
+.fg-project .fg-set{transition:opacity .4s ease,filter .4s ease}
+.fg-project .fg-set.fg-await{opacity:.22;filter:blur(1px)}
+.fg-project .fg-node-badge:empty{display:none}
+.fg-project .fg-nav{gap:5px;box-shadow:var(--shadow);white-space:nowrap;max-width:calc(100vw - 24px)}
+.fg-project.fg-nav-collapsed .fg-nav{display:none}
+.fg-project #fg-nav-toggle{position:fixed;z-index:16;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;padding:8px 15px;background:var(--bg);border:1px solid var(--border);border-radius:999px;box-shadow:var(--shadow);font-size:15px;white-space:nowrap}
+.fg-project #fg-nav-toggle[hidden]{display:none}
+.fg-project #fg-nav-toggle kbd{font:700 12px var(--font-mono);padding:2px 6px;border:1px solid var(--border-strong);border-radius:5px;background:var(--xw-soft-purple)}
+.fg-project #fg-keyboard-hint{position:fixed;z-index:15;left:50%;bottom:62px;transform:translateX(-50%);padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--border);box-shadow:var(--shadow);font-size:11px;color:var(--text-2);white-space:nowrap}
+.fg-project:not(.fg-nav-collapsed) #fg-keyboard-hint{display:none}
+.fg-project:not(.has-step-controls) #fg-keyboard-hint [data-keyhint-step]{display:none}
+.fg-project.has-step-controls #fg-keyboard-hint [data-keyhint-deck]{display:none}
+.fg-project .fg-nav [data-nav-toggle="hide"]{font-size:12px;padding:5px 8px;white-space:nowrap}
+.fg-project .fg-nav [data-motion=play]{background:var(--xw-soft-purple);border-color:var(--accent-2);min-width:142px}
+.fg-project #fg-motion-status{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:12px/1.4 var(--font-sans);background:var(--bg);color:var(--text-2);padding:3px 12px;border-radius:var(--radius-sm);white-space:nowrap}
+.fg-project .xw-card{transition:box-shadow .25s ease,background .25s ease}
+.fg-project .fg-question{transition:border-color .3s ease}
+.fg-project .fg-question:hover{border-color:var(--accent)}
+.fg-project .fg-cover .xw-grad{background-size:200% 100%;animation:fg-spectrum 9s ease-in-out infinite alternate}
+@keyframes fg-spectrum{from{background-position:0% 50%}to{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){.fg-project *{animation:none!important;transition:none!important}.fg-project .fg-record-flight,.fg-project .fg-flow-dot{display:none!important}.fg-project .fg-node-visual{transform:none!important}}
+@media print{.fg-project .fg-record-flight,.fg-project .fg-flow-dot{display:none!important}}
+
+/* Interactive descendants stay hit-testable after animated slide changes. */
+.fg-project .deck>.slide.is-active .fg-records,.fg-project .deck>.slide.is-active button,.fg-project .deck>.slide.is-active input,.fg-project .deck>.slide.is-active select,.fg-project .deck>.slide.is-active .fg-node[data-clickable=true]:not(.fg-node-hidden),.fg-project .deck>.slide.is-active .fg-node[data-clickable=true]:not(.fg-node-hidden) *{pointer-events:auto}
+
+/* One control dock hosts deck navigation plus the active slide's simulation controls. */
+.fg-project .fg-v2-control-slot{display:flex;align-items:center;gap:5px}
+.fg-project .fg-v2-control-slot:empty{display:none}
+.fg-project .fg-nav .v2-controls{display:flex;align-items:center;gap:5px;min-height:0}
+.fg-project .fg-nav .v2-controls button{font-size:14px;padding:7px 9px;min-height:34px}
+.fg-project .fg-nav .v2-controls [data-v2-action="play"]{background:var(--xw-soft-purple);border-color:var(--accent-2);min-width:70px}
+.fg-project .fg-nav .v2-controls label{font-size:12px;margin-left:2px;white-space:nowrap}
+.fg-project .fg-nav .v2-controls select{font:12px var(--font-sans);padding:5px 6px;max-width:74px}
+.fg-project .fg-nav .v2-controls output{font:12px var(--font-mono);margin-left:0;white-space:nowrap}
+.fg-project.has-step-controls .fg-nav [data-motion="play"],.fg-project.has-step-controls .fg-nav [data-motion="replay"]{display:none!important}
+.fg-project.v2-current .fg-nav [data-motion="finish"]{display:inline-flex!important}
+.fg-project.v2-current #fg-motion-status{display:block!important}
+@media(max-width:1400px){.fg-project .fg-nav{gap:3px;padding:4px 6px}.fg-project .fg-nav button{padding:6px 8px}.fg-project .fg-nav .v2-controls{gap:3px}.fg-project .fg-nav .v2-controls button{padding:6px 7px;font-size:13px}}
+@media print{.fg-project #fg-nav-toggle{display:none!important}}
+@keyframes fg-pop-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.fg-project :is(.anim-fade-up,.anim-fade-down,.anim-rise-in,.anim-drop-in,.anim-zoom-pop),
+.fg-project .anim-stagger-list>*{animation-name:fg-pop-in;animation-timing-function:cubic-bezier(.2,.75,.25,1)}
+@media(prefers-reduced-motion:reduce){
+ .fg-project :is(.anim-fade-up,.anim-fade-down,.anim-rise-in,.anim-drop-in,.anim-zoom-pop),
+ .fg-project .anim-stagger-list>*{animation:none;opacity:1}
+}
+.fg-project #fg-model .fg-node-badge rect{display:none}
+.fg-project #fg-model .fg-node-badge text{transform:translateX(40px);text-anchor:middle}
+.fg-project .xw-topbar{display:none}
+.fg-project .xw-footer{justify-content:flex-end}

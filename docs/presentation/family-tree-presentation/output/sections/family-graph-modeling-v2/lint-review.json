@@ -1,0 +1,117 @@
+{
+  "originalWarningCount": 10,
+  "issues": [
+    {
+      "code": "VISUAL_IMBALANCE_RISK",
+      "severity": "warning",
+      "message": "Slide appears visually unbalanced (score=0.76); content weight is concentrated in one region.",
+      "slide_index": 0
+    },
+    {
+      "code": "VISUAL_IMBALANCE_RISK",
+      "severity": "warning",
+      "message": "Slide appears visually unbalanced (score=0.79); content weight is concentrated in one region.",
+      "slide_index": 3
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 5
+    },
+    {
+      "code": "VISUAL_IMBALANCE_RISK",
+      "severity": "warning",
+      "message": "Slide appears visually unbalanced (score=0.79); content weight is concentrated in one region.",
+      "slide_index": 6
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 7
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 8
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 2 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 9
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 10
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 12
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 13
+    }
+  ],
+  "rectanglePairs": [
+    {
+      "slide": 6,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 8,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 9,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 10,
+      "first": "graph_model_edge_E_to_A",
+      "second": "graph_model_node_E_state_active",
+      "boundingBoxRatio": 0.2090505844490526
+    },
+    {
+      "slide": 10,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 11,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 13,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    },
+    {
+      "slide": 14,
+      "first": "graph_model_edge_A_to_D",
+      "second": "graph_model_edge_B_to_C",
+      "boundingBoxRatio": 0.9119798901154519
+    }
+  ],
+  "disposition": "Reviewed, retained with explanation, not silently suppressed. Seven graph-slide warnings are connector bounding rectangles intersecting; slide10 also crosses the E→A bounding rectangle. Lines themselves clear unrelated nodes by separate geometric checks. Three editorial text-slide imbalance warnings (1,4,7) match intended left-to-right reading hierarchy. Render inspection confirms no text occlusion. No decoration added to satisfy a heuristic.",
+  "engineFontMetadataWarning": "Template-embedded Roboto/Open Sans EOT naming/weight mismatch diagnostics retained; slide-owned font policy observes only Prata/Roboto; Microsoft PowerPoint font rendering remains unverified."
+}

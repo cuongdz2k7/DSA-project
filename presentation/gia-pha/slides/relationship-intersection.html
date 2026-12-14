@@ -1,0 +1,32 @@
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-intersection-slide" data-kahn="true" id="relationship-intersection" data-title="Lấy giao để xác định tổ tiên chung">
+  <div class="xw-topline"></div>
+  <div class="xw-topbar"><div class="xw-tag"><span class="dot"></span>45 · KẾT QUẢ · PHÉP GIAO ID</div><div class="xw-page">FAMILYGRAPH / BFS &amp; EVIDENCE</div></div>
+  <h2 class="xw-title-md">Lấy giao để <span class="xw-grad">xác định tổ tiên chung</span></h2>
+  <div class="fg-content">
+    <div class="bf-intersection-layout">
+      <div class="bf-intersection-copy">
+        <section class="bf-set-definition" aria-labelledby="bf-intersection-definition">
+          <h3 id="bf-intersection-definition"><span data-math="C=A(s_1)\cap A(s_2)"></span></h3>
+          <p><strong>Lấy những ID xuất hiện trong cả hai tập.</strong> Mỗi ID trong <span data-math="C"></span> là một tổ tiên chung trong phạm vi ba đời của truy vấn.</p>
+        </section>
+        <div class="bf-compare-rules">
+          <p><span data-math="|C|\ge 1"></span><span><strong>Ít nhất một tổ tiên chung.</strong> Xác định có quan hệ huyết thống trong phạm vi ba đời.</span></p>
+          <p><span data-math="|C|=0"></span><span><strong>Giao rỗng.</strong> Chưa tìm thấy quan hệ huyết thống trong phạm vi truy vấn, trên dữ liệu hiện có.</span></p>
+        </div>
+      </div>
+      <div class="bf-intersection-example">
+        <div class="bf-picker" role="group" aria-label="Ví dụ phép giao">
+          <button type="button" data-bf-intersection-mode="bfs" aria-pressed="true">Tiếp từ BFS · P05 và P06</button>
+          <button type="button" data-bf-intersection-mode="empty" aria-pressed="false">Ví dụ giả định · Giao rỗng</button>
+        </div>
+        <div class="bf-compare-board" data-bf-compare-board></div>
+        <p class="bf-note bf-compare-status" data-bf-compare-status role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển minh họa">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>BFS · tổ tiên trong ba đời</span><span>45 / 50</span></div>
+</section>

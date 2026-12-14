@@ -1,0 +1,70 @@
+{
+  "basis": "User Phase 2 approval, 2026-10-22",
+  "before": {
+    "name": "family-tree",
+    "template_path": "base_template.pptx",
+    "content_layout_catalog_path": "content_layout.json",
+    "archetypes_catalog_path": "archetypes.json",
+    "primary_color_hex": "FFFFFF",
+    "text_color_light": "FFFFFF",
+    "text_color_dark": "000000",
+    "default_font_size_pt": 12,
+    "allowed_fonts": [
+      "Prata",
+      "Roboto"
+    ],
+    "allowed_colors_hex": [
+      "000000",
+      "FFFFFF",
+      "A1A8C0",
+      "E1E5EE"
+    ],
+    "min_font_size_pt": 10,
+    "max_font_size_pt": 80,
+    "default_layout_index": 4,
+    "icon_pack_dir": "icons"
+  },
+  "after": {
+    "name": "family-tree",
+    "template_path": "base_template.pptx",
+    "content_layout_catalog_path": "content_layout.json",
+    "archetypes_catalog_path": "archetypes.json",
+    "primary_color_hex": "000000",
+    "text_color_light": "FFFFFF",
+    "text_color_dark": "000000",
+    "default_font_size_pt": 12,
+    "allowed_fonts": [
+      "Prata",
+      "Roboto",
+      "Consolas"
+    ],
+    "allowed_colors_hex": [
+      "FFFFFF",
+      "000000",
+      "A1A8C0",
+      "E1E5EE",
+      "BFD3FF",
+      "4F7EDC",
+      "F4C1BF",
+      "D46A63",
+      "F2D78C",
+      "C89A2D",
+      "DADDE7",
+      "8C93AA",
+      "C7DFC4",
+      "6FA36A",
+      "5F6980"
+    ],
+    "min_font_size_pt": 12,
+    "max_font_size_pt": 80,
+    "default_layout_index": 4,
+    "icon_pack_dir": "icons"
+  },
+  "notes": [
+    "Primary black is an explicit safe default for new text, not a mutation of template theme accent1.",
+    "Semantic role mapping and font-role checks live in design-system-policy.json; no custom fields added to Agent Slides profile.",
+    "Min font 12 applies newly authored proof content. Phase 1 source objects remain unmodified.",
+    "No graph/trace 14pt exception is authorized in the proof.",
+    "No global no-effects switch: source inherited decorative pictures are preserved; graph/chart effects are checked by object role."
+  ]
+}

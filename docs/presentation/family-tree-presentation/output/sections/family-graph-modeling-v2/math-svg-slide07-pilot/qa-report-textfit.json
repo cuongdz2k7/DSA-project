@@ -1,0 +1,64 @@
+{
+  "schema": "familygraph.slide07-textfit-qa.v1",
+  "source_pilot": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v2\\math-svg-slide07-pilot\\presentation-svg-pilot.pptx",
+  "output": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v2\\math-svg-slide07-pilot\\presentation-svg-pilot-textfit.pptx",
+  "source_sha256": "59350617c4fd13e4c2c34b59e5e091e1f4b315f99ec10be0334c2c4a5f3a9ee0",
+  "output_sha256": "0d0adad061e0111edcbcaafe2dfb863c679f07a5006e1f39ee5b19090ada20ce",
+  "modified_package_parts": [
+    "ppt/slides/slide7.xml"
+  ],
+  "added_package_parts": [],
+  "removed_package_parts": [],
+  "slide_count": 15,
+  "render_engine": "ArtifactTool",
+  "render_scale": 2,
+  "text_boxes": [
+    {
+      "name": "s07_body_reason_fragment_2",
+      "text": " nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+      "x_emu": 1366838,
+      "y_emu": 3566160,
+      "cx_emu": 6945058,
+      "cy_emu": 365760,
+      "width_in": 7.595,
+      "height_in": 0.4,
+      "right_edge_emu": 8311896,
+      "wrap": "none",
+      "no_autofit": true,
+      "shrink_autofit_absent": true
+    },
+    {
+      "name": "s07_body_path_fragment_3",
+      "text": " diễn đạt A là tổ tiên của E qua C.",
+      "x_emu": 2390775,
+      "y_emu": 3968496,
+      "cx_emu": 5921121,
+      "cy_emu": 365760,
+      "width_in": 6.475,
+      "height_in": 0.4,
+      "right_edge_emu": 8311896,
+      "wrap": "none",
+      "no_autofit": true,
+      "shrink_autofit_absent": true
+    }
+  ],
+  "validation": {
+    "pptx_package_parts_same": true,
+    "only_slide7_xml_changed": true,
+    "slide_count_15": true,
+    "reason_box_reaches_safe_content_edge": true,
+    "path_box_reaches_safe_content_edge": true,
+    "text_boxes_are_wide": true,
+    "text_boxes_have_vertical_reserve": true,
+    "no_shrink_to_fit": true,
+    "preserved_source_text": true,
+    "before_after_render_same_engine": true
+  },
+  "box_geometry_diagnostic": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v2\\math-svg-slide07-pilot\\renders\\textfit-box-geometry.png",
+  "overall": "PASS",
+  "limitations": [
+    "Microsoft PowerPoint desktop open/render/save/reopen was not performed in this environment.",
+    "Text-area geometry and ArtifactTool rendering were checked; Office-specific fallback font metrics may differ.",
+    "LaTeX remains available in the existing math-assets/metadata.json; SVG equation objects remain selectable pictures rather than PowerPoint Equation Editor objects."
+  ]
+}

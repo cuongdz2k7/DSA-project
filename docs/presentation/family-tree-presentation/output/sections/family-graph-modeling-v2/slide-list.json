@@ -1,0 +1,2119 @@
+{
+  "sectionComplete": true,
+  "architecture": "content/sections/family-graph-modeling/SLIDE_ARCHITECTURE.json",
+  "animation": "none; distinct cognitive tasks, not reveal frames",
+  "frames": [
+    {
+      "slide": 1,
+      "step": "M",
+      "state": "FGM-MOT",
+      "title": "Quan hệ gián tiếp cần được kiểm tra",
+      "subtitle": "Tình huống giả định: dùng ghi chép gia đình để trả lời những câu hỏi qua nhiều thế hệ.",
+      "goal": "Quan hệ gián tiếp cần được kiểm tra",
+      "speech": "Mở bằng nhu cầu trước ID hoặc graph. Records vẫn có thể truy xuất bằng quét/nối; nhu cầu là tổ chức việc kết hợp quan hệ và phạm vi.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-MOT",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Quan hệ gián tiếp cần được kiểm tra",
+        "knowledge": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+        "reasoning": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+        "conclusion": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận."
+      },
+      "knowledge_ids": [
+        "K01"
+      ],
+      "method": "giải thích nhu cầu",
+      "source_line": "Source: Brief project đã thống nhất"
+    },
+    {
+      "slide": 2,
+      "step": "P",
+      "state": "FGM-PROB",
+      "title": "Một mô hình phục vụ hai yêu cầu",
+      "subtitle": "Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project.",
+      "goal": "Một mô hình phục vụ hai yêu cầu",
+      "speech": "Tổ tiên chung là căn cứ kỹ thuật, mục tiêu thứ hai là kiểm tra hôn nhân cận huyết theo tiêu chí người dùng đã chốt.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-PROB",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Một mô hình phục vụ hai yêu cầu",
+        "knowledge": "Kiểm tra hôn nhân cận huyết",
+        "reasoning": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+        "conclusion": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả."
+      },
+      "knowledge_ids": [
+        "K02"
+      ],
+      "method": "phát biểu bài toán",
+      "source_line": "Source: Brief project đã thống nhất"
+    },
+    {
+      "slide": 3,
+      "step": "N1",
+      "state": "FGM-INPUT",
+      "title": "Input ghi người và quan hệ trực tiếp",
+      "subtitle": "Dữ liệu giả định A–F được giữ nguyên xuyên suốt phần này.",
+      "goal": "Input ghi người và quan hệ trực tiếp",
+      "speech": "Gender là thuộc tính, không mã hóa bằng màu. UNKNOWN chỉ hiển thị UNK. Không thêm tên hoặc quan hệ.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "persons",
+          "values": [
+            [
+              "ID",
+              "Gender"
+            ],
+            [
+              "A",
+              "MALE"
+            ],
+            [
+              "B",
+              "FEMALE"
+            ],
+            [
+              "C",
+              "MALE"
+            ],
+            [
+              "D",
+              "FEMALE"
+            ],
+            [
+              "E",
+              "UNK"
+            ],
+            [
+              "F",
+              "UNK"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.3,
+          "rowH": 0.35,
+          "colW": [
+            0.7,
+            1.6
+          ],
+          "activeRows": []
+        },
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 3.57,
+          "y": 2.16,
+          "w": 1.95,
+          "rowH": 0.35,
+          "colW": [
+            1.15,
+            0.8
+          ],
+          "activeRows": [
+            5
+          ]
+        }
+      ],
+      "slide_id": "FGM-INPUT",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Input ghi người và quan hệ trực tiếp",
+        "knowledge": "ID duy nhất nhận diện một người.",
+        "reasoning": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+        "conclusion": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E."
+      },
+      "knowledge_ids": [
+        "K03"
+      ],
+      "method": "giải thích dữ liệu",
+      "source_line": "Source: Fixture giả định A–F"
+    },
+    {
+      "slide": 4,
+      "step": "N1",
+      "state": "FGM-OUTPUT",
+      "title": "Output cần kết luận cùng bằng chứng",
+      "subtitle": "Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận.",
+      "goal": "Output cần kết luận cùng bằng chứng",
+      "speech": "Ba đời tính cả mỗi source, tối đa hai cạnh đi lên. Kết luận nghiệp vụ là diễn giải theo tiêu chí project do người dùng xác nhận, không tự thêm field vào RelationshipResult. Không đồng nhất với pháp luật/y khoa.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-OUTPUT",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Output cần kết luận cùng bằng chứng",
+        "knowledge": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+        "reasoning": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+        "conclusion": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét."
+      },
+      "knowledge_ids": [
+        "K04",
+        "K05"
+      ],
+      "method": "giải thích contract",
+      "source_line": "Source: Model contract và tiêu chí project"
+    },
+    {
+      "slide": 5,
+      "step": "N2",
+      "state": "FGM-LINK",
+      "title": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "subtitle": "Muốn tìm đến ông/bà của E phải dùng những quan hệ nào?",
+      "goal": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "speech": "Đây là minh họa lập luận trên dữ liệu, không phải execution trace. Records vẫn có thể được quét hoặc nối.",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.3,
+          "w": 2.55,
+          "rowH": 0.35,
+          "colW": [
+            1.5,
+            1.05
+          ],
+          "activeRows": [
+            1,
+            2,
+            5
+          ]
+        }
+      ],
+      "slide_id": "FGM-LINK",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Nối bản ghi để suy ra quan hệ gián tiếp",
+        "knowledge": "C là cha/mẹ của E.",
+        "reasoning": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+        "conclusion": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E."
+      },
+      "knowledge_ids": [
+        "K06"
+      ],
+      "method": "giải thích cơ chế suy luận",
+      "source_line": "Source: Fixture giả định A–F"
+    },
+    {
+      "slide": 6,
+      "step": "N3",
+      "state": "FGM-MAP",
+      "title": "Cùng dữ liệu được ánh xạ thành graph",
+      "subtitle": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+      "goal": "Cùng dữ liệu được ánh xạ thành graph",
+      "speech": "Đối chiếu đủ người, đủ quan hệ. F vẫn là một đỉnh dù không có cạnh. Định nghĩa tổng quát tiếp theo.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "14",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "15",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "16",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "17",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "18",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "19",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "20",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "21",
+          "state": "neutral",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "22",
+          "state": "neutral",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "23",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "24",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [
+        {
+          "key": "relations",
+          "values": [
+            [
+              "Cha/mẹ",
+              "Con"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.52,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            1.7,
+            1.2
+          ],
+          "activeRows": []
+        }
+      ],
+      "slide_id": "FGM-MAP",
+      "slide_type": "VISUALIZATION",
+      "logic": {
+        "message": "Cùng dữ liệu được ánh xạ thành graph",
+        "knowledge": "ID người: A, B, C, D, E, F",
+        "reasoning": "Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ→con.",
+        "conclusion": "Graph giữ nguyên dữ liệu ban đầu."
+      },
+      "knowledge_ids": [
+        "K07"
+      ],
+      "method": "kiểm tra ánh xạ",
+      "source_line": "Source: Fixture giả định A–F"
+    },
+    {
+      "slide": 7,
+      "step": "N3",
+      "state": "FGM-MODEL",
+      "title": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "subtitle": "Graph là mô hình quan hệ; thuộc tính người không thay thế cấu trúc cạnh.",
+      "goal": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "speech": "Phân biệt tập cạnh E với Person ID E qua ngữ cảnh. Định nghĩa giúp diễn đạt những chuỗi quan hệ vừa kết hợp từ records.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-MODEL",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+        "knowledge": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+        "reasoning": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+        "conclusion": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C."
+      },
+      "knowledge_ids": [
+        "K07",
+        "K08"
+      ],
+      "method": "định nghĩa và giải nghĩa",
+      "source_line": "Source: Model contract / Princeton"
+    },
+    {
+      "slide": 8,
+      "step": "N4",
+      "state": "FGM-VIEW",
+      "title": "Gia phả chọn đúng người trong phạm vi",
+      "subtitle": "Query minh họa: tổ tiên E, hướng ANCESTORS, ba đời tính cả E.",
+      "goal": "Gia phả chọn đúng người trong phạm vi",
+      "speech": "Các vai trò theo ví dụ: E bản thân, C cha/mẹ, A/B ông/bà. Tập kết quả là suy luận minh họa theo contract, không Java execution.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "11",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "12",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "13",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "14",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "15",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "16",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "17",
+          "state": "result",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "18",
+          "state": "result",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "19",
+          "state": "neutral",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "20",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "21",
+          "state": "result",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [],
+      "slide_id": "FGM-VIEW",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Gia phả chọn đúng người trong phạm vi",
+        "knowledge": "Kết quả: E, C, A, B.",
+        "reasoning": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+        "conclusion": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu."
+      },
+      "knowledge_ids": [
+        "K04",
+        "K09"
+      ],
+      "method": "áp dụng quy tắc",
+      "source_line": "Source: Fixture và model contract"
+    },
+    {
+      "slide": 9,
+      "step": "N4",
+      "state": "FGM-CHECK",
+      "title": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "subtitle": "Cặp E/D: kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project.",
+      "goal": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "speech": "Không thêm cạnh hôn nhân cho E/D. Đây là cặp được kiểm tra, không phải quan hệ mới trong graph. Không đồng nhất kết luận project với pháp luật hoặc y khoa.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "11",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "12",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "result"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "13",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "14",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "15",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "16",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "17",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "18",
+          "state": "active",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "19",
+          "state": "active",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "20",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "21",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [],
+      "slide_id": "FGM-CHECK",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Bằng chứng dẫn tới kết luận kiểm tra",
+        "knowledge": "Tổ tiên chung: A và B.",
+        "reasoning": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+        "conclusion": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project."
+      },
+      "knowledge_ids": [
+        "K05",
+        "K10"
+      ],
+      "method": "lập luận từ bằng chứng",
+      "source_line": "Source: Fixture và tiêu chí project"
+    },
+    {
+      "slide": 10,
+      "step": "N5",
+      "state": "FGM-DAG",
+      "title": "Chu trình có hướng gây tự mâu thuẫn",
+      "subtitle": "Phản ví dụ giả định: thêm E→A. Cạnh này không thuộc dữ liệu gốc.",
+      "goal": "Chu trình có hướng gây tự mâu thuẫn",
+      "speech": "Đường có độ dài dương; không nhầm path source dài0 với quan hệ tổ tiên tự mâu thuẫn. Tổng quát mọi directed cycle làm một người tự là tổ tiên qua chuỗi cạnh.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "10",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "11",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "12",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "13",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "14",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "15",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "16",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "17",
+          "state": "neutral",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "18",
+          "state": "neutral",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "19",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "20",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "E",
+          "to": "A",
+          "name": "graph_model_edge_E_to_A",
+          "shapeId": "21",
+          "state": "error",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [],
+      "slide_id": "FGM-DAG",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Chu trình có hướng gây tự mâu thuẫn",
+        "knowledge": "DAG: graph có hướng không có\nchu trình có hướng.",
+        "reasoning": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+        "conclusion": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác."
+      },
+      "knowledge_ids": [
+        "K11"
+      ],
+      "method": "lập luận tổng quát và phản ví dụ",
+      "source_line": "Source: Model contract / Princeton"
+    },
+    {
+      "slide": 11,
+      "step": "N6",
+      "state": "FGM-TREE",
+      "title": "DAG không nhất thiết là cây có gốc",
+      "subtitle": "Đã bỏ E→A, trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.",
+      "goal": "DAG không nhất thiết là cây có gốc",
+      "speech": "Không kết luận từ giao cắt cạnh. F chỉ chưa có quan hệ được ghi nhận, không chứng minh không có họ hàng ngoài dữ liệu. Không nhân đôi node để ép tree.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "10",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "11",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "12",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "13",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "14",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "15",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "active"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "16",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "17",
+          "state": "active",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "18",
+          "state": "neutral",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "19",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "20",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [],
+      "slide_id": "FGM-TREE",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "DAG không nhất thiết là cây có gốc",
+        "knowledge": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+        "reasoning": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+        "conclusion": "Nhiều nhánh riêng nó vẫn có thể là tree."
+      },
+      "knowledge_ids": [
+        "K12"
+      ],
+      "method": "so sánh theo tiêu chí",
+      "source_line": "Source: Fixture và lý thuyết graph"
+    },
+    {
+      "slide": 12,
+      "step": "N7-N8",
+      "state": "FGM-STORAGE",
+      "title": "Mô hình và chỉ mục có vai trò riêng",
+      "subtitle": "Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau.",
+      "goal": "Mô hình và chỉ mục có vai trò riêng",
+      "speech": "Đối chiếu tĩnh FamilyGraph.java và FamilyTreeBuilder.java. Bảng ID tiếp theo là biểu diễn dạy học, không khẳng định source lưu list ID y hệt.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-STORAGE",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Mô hình và chỉ mục có vai trò riêng",
+        "knowledge": "Graph mô tả người, quan hệ và đường đi.",
+        "reasoning": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+        "conclusion": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp."
+      },
+      "knowledge_ids": [
+        "K13"
+      ],
+      "method": "phân biệt khái niệm",
+      "source_line": "Source: FamilyGraph / FamilyTreeBuilder"
+    },
+    {
+      "slide": 13,
+      "step": "N7",
+      "state": "FGM-CHILDREN",
+      "title": "Danh sách con nhóm theo cha/mẹ",
+      "subtitle": "p→c: đưa c vào children[p].",
+      "goal": "Danh sách con nhóm theo cha/mẹ",
+      "speech": "Bảng đã hoàn chỉnh, ∅ có nghĩa không có con được ghi nhận; không nhầm hàng chưa điền với rỗng. Mọi cạnh của graph vào đúng một hàng; tổng mục kề bằng m.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "15",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "16",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "17",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "18",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "19",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "20",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "21",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "22",
+          "state": "neutral",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "23",
+          "state": "active",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "24",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "25",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [
+        {
+          "key": "children",
+          "values": [
+            [
+              "ID",
+              "children"
+            ],
+            [
+              "A",
+              "C, D"
+            ],
+            [
+              "B",
+              "C, D"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "D",
+              "∅"
+            ],
+            [
+              "E",
+              "∅"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            0.65,
+            2.25
+          ],
+          "activeRows": [
+            1
+          ]
+        }
+      ],
+      "slide_id": "FGM-CHILDREN",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Danh sách con nhóm theo cha/mẹ",
+        "knowledge": "p→c: đưa c vào children[p].",
+        "reasoning": "A→C và A→D cùng vào hàng A.",
+        "conclusion": "Danh sách con nhóm theo cha/mẹ"
+      },
+      "knowledge_ids": [
+        "K14"
+      ],
+      "method": "giải thích cơ chế",
+      "source_line": "Source: Fixture giả định A–F"
+    },
+    {
+      "slide": 14,
+      "step": "N8",
+      "state": "FGM-PARENTS",
+      "title": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "subtitle": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+      "goal": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "speech": "Có thể quét records để tìm cha/mẹ hoặc tổ chức sẵn chỉ mục ngược. Một lookup lấy cha/mẹ trực tiếp không trả mọi tổ tiên. Không đảo arrowhead trong graph.",
+      "nodes": [
+        {
+          "id": "A",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "15",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 216
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.539999961853027,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "B",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "16",
+          "center": {
+            "x": 702.72,
+            "y": 216
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 11.90999984741211,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "C",
+          "gender": "MALE",
+          "displayGender": "MALE",
+          "shapeId": "17",
+          "center": {
+            "x": 481.91999999999996,
+            "y": 336
+          },
+          "diameter": 83.52763785127048,
+          "idMeasure": {
+            "width": 12.210000038146973,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 1.263021469116211
+          },
+          "genderMeasure": {
+            "width": 42.2599983215332,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 42.2599983215332,
+          "blockH": 38.13333333333334,
+          "paddedW": 58.2599983215332,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "D",
+          "gender": "FEMALE",
+          "displayGender": "FEMALE",
+          "shapeId": "18",
+          "center": {
+            "x": 702.72,
+            "y": 336
+          },
+          "diameter": 97.47116076121956,
+          "idMeasure": {
+            "width": 12.130000114440918,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 60.20000076293945,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "blockW": 60.20000076293945,
+          "blockH": 38.13333333333334,
+          "paddedW": 76.20000076293945,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "E",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "19",
+          "center": {
+            "x": 446.40000000000003,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.5,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        },
+        {
+          "id": "F",
+          "gender": "UNKNOWN",
+          "displayGender": "UNK",
+          "shapeId": "20",
+          "center": {
+            "x": 821.76,
+            "y": 446.40000000000003
+          },
+          "diameter": 76.23660201365718,
+          "idMeasure": {
+            "width": 10.239999771118164,
+            "height": 18.666666666666668,
+            "ascent": 13.736978530883789,
+            "descent": 0.26302146911621094
+          },
+          "genderMeasure": {
+            "width": 31.829999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "blockW": 31.829999923706055,
+          "blockH": 38.13333333333334,
+          "paddedW": 47.829999923706055,
+          "paddedH": 54.13333333333334,
+          "state": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_model_edge_A_to_C",
+          "shapeId": "21",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "name": "graph_model_edge_B_to_C",
+          "shapeId": "22",
+          "state": "neutral",
+          "route": "straight ellipse sites3→7"
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "name": "graph_model_edge_A_to_D",
+          "shapeId": "23",
+          "state": "neutral",
+          "route": "straight ellipse sites5→1"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_model_edge_B_to_D",
+          "shapeId": "24",
+          "state": "neutral",
+          "route": "straight bottom-to-top"
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "name": "graph_model_edge_C_to_E",
+          "shapeId": "25",
+          "state": "active",
+          "route": "straight bottom-to-top"
+        }
+      ],
+      "tables": [
+        {
+          "key": "parents",
+          "values": [
+            [
+              "ID",
+              "parents"
+            ],
+            [
+              "A",
+              "∅"
+            ],
+            [
+              "B",
+              "∅"
+            ],
+            [
+              "C",
+              "A, B"
+            ],
+            [
+              "D",
+              "A, B"
+            ],
+            [
+              "E",
+              "C"
+            ],
+            [
+              "F",
+              "∅"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.16,
+          "w": 2.9,
+          "rowH": 0.35,
+          "colW": [
+            0.65,
+            2.25
+          ],
+          "activeRows": [
+            5
+          ]
+        }
+      ],
+      "slide_id": "FGM-PARENTS",
+      "slide_type": "HYBRID",
+      "logic": {
+        "message": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+        "knowledge": "p→c: đưa p vào parents[c].",
+        "reasoning": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+        "conclusion": "Tra nhiều thế hệ vẫn phải nối tiếp."
+      },
+      "knowledge_ids": [
+        "K15"
+      ],
+      "method": "cơ chế và đối chiếu",
+      "source_line": "Source: Fixture giả định A–F"
+    },
+    {
+      "slide": 15,
+      "step": "N9",
+      "state": "FGM-SPACE",
+      "title": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "subtitle": "Đếm graph/chỉ mục, với ID và tham chiếu có kích thước hằng số.",
+      "goal": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "speech": "Tổng outdegree bằng m vì mỗi cạnh có đúng một đầu cha/mẹ. Hai chỉ mục lưu tham chiếu đến cùng m quan hệ, không tạo 2m quan hệ. Không phải số byte, bộ nhớ mọi thuộc tính người hoặc toàn thuật toán query.",
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "slide_id": "FGM-SPACE",
+      "slide_type": "CONTENT",
+      "logic": {
+        "message": "Bộ nhớ tăng theo số đỉnh và cạnh",
+        "knowledge": "n = |V|, m = |E|",
+        "reasoning": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+        "conclusion": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m)."
+      },
+      "knowledge_ids": [
+        "K16"
+      ],
+      "method": "suy ra độ phức tạp",
+      "source_line": "Source: Phép đếm fixture / Princeton"
+    }
+  ]
+}
