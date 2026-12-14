@@ -1,0 +1,26 @@
+flowchart LR
+ P01["P01
+Nam"] --> P05["P05
+Nam"]
+ P02["P02
+Nữ"] --> P05
+ P03["P03
+Nam"] --> P06["P06
+Nữ"]
+ P04["P04
+Nữ"] --> P06
+ P05 --> P07["P07
+Nữ"]
+ P06 --> P07
+ P05 --> P08["P08
+Chưa rõ"]
+ P07 --> P08
+class P01,P03,P05 base;
+class P02,P04,P06,P07 female;
+class P08 focus;
+
+classDef base fill:#eff6ff,stroke:#6889a8,color:#18334e,stroke-width:1.6px;
+classDef focus fill:#e0f3eb,stroke:#258566,color:#12513f,stroke-width:2.5px;
+classDef female fill:#f3effc,stroke:#9281b6,color:#49356d,stroke-width:1.6px;
+classDef active fill:#ddf5e6,stroke:#388a62,color:#164c32,stroke-width:2px;
+linkStyle default stroke:#577994,stroke-width:1.8px;

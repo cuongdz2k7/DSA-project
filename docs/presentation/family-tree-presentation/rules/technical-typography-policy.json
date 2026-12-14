@@ -1,0 +1,60 @@
+{
+  "version": "technical-typography.v2.0",
+  "classes": [
+    "MATH",
+    "CODE",
+    "PROSE",
+    "DATA_LABEL"
+  ],
+  "math": {
+    "source": "LaTeX",
+    "export": "SVG",
+    "renderer": "MathJax SVG",
+    "inlinePt": 14,
+    "displayDefaultPt": 20,
+    "keyEquationPt": 24,
+    "annotationPt": 12,
+    "measureBeforeLayout": true,
+    "preserveAspectRatio": true,
+    "inlineBaselineAlignment": true,
+    "sourceAndMetadataRetained": true,
+    "powerPointEquationEditorEditable": false,
+    "rasterAllowed": false,
+    "rasterFallbackAllowed": true,
+    "rasterFallbackPolicy": "Compatibility only; vector SVG remains the primary editable visual asset"
+  },
+  "code": {
+    "font": "Consolas",
+    "blockPt": 14,
+    "inlinePt": "inherit hierarchy, body/table12pt"
+  },
+  "prose": {
+    "bodyFont": "Roboto",
+    "titleAndSubhead": "template Prata"
+  },
+  "dataLabel": {
+    "nodeIdFont": "Roboto",
+    "nodeIdPt": 14,
+    "nodeIdBold": true,
+    "nodeGenderFont": "Roboto",
+    "nodeGenderPt": 12
+  },
+  "schemaBoundary": "independent policy, no unsupported design-profile fields",
+  "releasePipeline": [
+    "LaTeX source",
+    "LaTeX-aware SVG renderer",
+    "measured SVG vector asset in PPTX",
+    "same-engine before/after render and QA",
+    "optional Microsoft PowerPoint visual verification"
+  ],
+  "proofGate": {
+    "requiredBeforeFullDeck": false,
+    "nativeEquationEditorTest": false,
+    "nativeSaveReopenTest": false,
+    "nativePowerPointRender": false,
+    "otherRendererCanSatisfyGate": "Automated same-engine pilot verifies pipeline feasibility; PowerPoint inspection is reported separately",
+    "status": "PILOT_REQUIRED",
+    "reason": "User requested SVG-first rule update and isolated slide 15 proof",
+    "source": "User instruction dated 2026-10-22"
+  }
+}

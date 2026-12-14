@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "html-ppt": {
+      "source": "lewislulu/html-ppt-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "d0be8ec313832df66174271b355f79b6d96d6890734ff36cc9c230a59b1ab421"
+    }
+  }
+}

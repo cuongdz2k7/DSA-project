@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FamilyGraph · Bài toán và mô hình hóa đồ thị gia phả</title>
+<meta name="description" content="Presentation HTML tương tác về bài toán, DAG và danh sách kề của đồ thị gia phả."><link rel="stylesheet" href="styles/fonts.css"><link rel="stylesheet" href="assets/base.css"><link rel="stylesheet" href="assets/rainbow-gradient.css" id="theme-link"><link rel="stylesheet" href="assets/animations.css"><link rel="stylesheet" href="assets/template.css"><link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="styles/familygraph.css"><link rel="stylesheet" href="styles/motion.css"></head>
+<body class="tpl-xhs-white-editorial fg-project" data-themes="rainbow-gradient" data-theme-base="assets/">
+<div class="deck" data-w="1920" data-h="1080"><section class="slide fg-slide fg-cover is-active" id="fg-motivation" data-title="Lưu quan hệ trực tiếp. Trả lời câu hỏi nhiều đời.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>01 · Nhu cầu thực tế</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h1 class="xw-title" data-anim="fade-up">Lưu quan hệ trực tiếp. <span class="xw-grad">Trả lời câu hỏi nhiều đời.</span>
+</h1>
+<div class="fg-content">
+<div class="fg-cover-grid">
+<div>
+<p class="fg-lead">Một gia phả hữu ích cần cho biết <strong>ai liên hệ với ai</strong>, trong phạm vi người dùng muốn xem.</p>
+<div class="fg-question">
+<span>Hiển thị</span>Gia phả của Minh gồm những ai?</div>
+<div class="fg-question">
+<span>Tìm tổ tiên chung</span>Minh và An có chung tổ tiên gần không?</div>
+<p class="fg-caption">Ví dụ xuyên suốt: 8 người · 8 quan hệ cha/mẹ–con · dữ liệu giả lập.</p>
+</div>
+<div class="fg-graph-panel">
+<div data-graph="cover">
+</div>
+<div class="fg-graph-legend">Một người = một node · cha/mẹ → con</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Bắt đầu từ nhu cầu quản lý và truy vấn gia phả. Danh sách người và các quan hệ trực tiếp là dữ liệu gốc cần thiết. Người dùng lại hỏi về một vùng gia phả hoặc một mối liên hệ đi qua nhiều người trung gian. Phần này xây mô hình phục vụ hai loại câu hỏi đó; chưa trình bày thuật toán chi tiết. Dữ liệu gồm tám nhân vật giả lập. ID là định danh; tên chỉ giúp kể ví dụ. Khi đọc đồ thị, luôn giữ chiều mũi tên từ phụ huynh đến con. Chuyển tiếp: dữ liệu trực tiếp chứa đủ mắt xích, nhưng muốn trả lời câu hỏi nhiều đời phải nối chúng lại.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>01 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-multihop" data-title="Quan hệ xa nằm trong chuỗi quan hệ trực tiếp">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>02 · Từ dữ liệu đến truy vấn</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Quan hệ xa nằm trong <span class="xw-grad">chuỗi quan hệ trực tiếp</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="multihop">
+</div>
+</div>
+<div class="fg-side">
+<div class="xw-card soft-purple">
+<div class="xw-label">Câu hỏi</div>
+<h3>P01 có phải tổ tiên của P08?</h3>
+<p>Mỗi bản ghi chỉ mô tả <strong>một cạnh</strong>. Câu trả lời cần ghép nhiều cạnh liên tiếp.</p>
+</div>
+<div class="fg-trace-line" id="hop-path" aria-live="polite">
+</div>
+<div class="fg-controls">
+<button data-action="hop-prev">← Lùi</button>
+<button data-action="hop-next" class="fg-primary">Thêm một mắt xích →</button>
+<button data-action="hop-reset">Đặt lại</button>
+</div>
+<p id="hop-message" class="fg-note" aria-live="polite">
+</p>
+<div class="fg-takeaway">Cần cấu trúc giúp đi từ một người sang các quan hệ kế tiếp.</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Dùng câu hỏi P01 có phải tổ tiên của P08 để làm rõ khoảng cách giữa cách lưu dữ liệu và cách đặt truy vấn. Khi lần lượt mở các mắt xích, ta thấy P08 có phụ huynh P06, P06 có phụ huynh P03, rồi P03 có phụ huynh P01. Đây là minh họa cách ghép quan hệ theo dữ liệu, không phải trace của một thuật toán Java đã chạy. Đi ngược khi tra tổ tiên không làm thay đổi chiều cạnh gốc. Lưu trực tiếp vẫn đủ về mặt thông tin; bất tiện nằm ở việc phải tự ghép, giới hạn phạm vi và giữ bằng chứng mỗi khi hỏi.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>02 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-input" data-title="Một lần xử lý: người, quan hệ và một truy vấn">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>03 · Dữ liệu đầu vào</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Một lần xử lý: <span class="xw-grad">người, quan hệ và một truy vấn</span>
+</h2>
+<div class="fg-content">
+<div class="fg-input-grid">
+<div class="xw-card">
+<div class="xw-label">01 / Danh sách người</div>
+<div id="person-table">
+</div>
+<p class="fg-caption">ID duy nhất · tên hiển thị · giới tính là thuộc tính.</p>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">02 / Quan hệ trực tiếp</div>
+<div id="edge-table">
+</div>
+<p class="fg-caption">Mỗi dòng là cha/mẹ → con. Quan hệ vợ chồng không tạo cạnh.</p>
+</div>
+<div class="fg-stack">
+<div class="xw-card soft-purple">
+<div class="xw-label">03 / Yêu cầu truy vấn</div>
+<h3>Hiển thị gia phả</h3>
+<p>Người trung tâm, số đời và hướng cần xem.</p>
+<h3>Tìm tổ tiên chung</h3>
+<p>Hai ID khác nhau, phạm vi ba đời cố định.</p>
+</div>
+<div class="fg-takeaway">Chỉ dữ liệu đã được kiểm tra hợp lệ mới chuyển sang xử lý đồ thị.</div>
+<p class="fg-caption">UNKNOWN là chưa xác định; không suy đoán giới tính.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Tách dữ liệu đầu vào thành ba khối. Mỗi người có ID, tên và giới tính; thuật toán định danh bằng ID, không dùng tên để nối quan hệ. Một cạnh chỉ dùng hai ID đã tồn tại. Mỗi lần chạy có một truy vấn thuộc một trong hai loại được hỗ trợ. Tầng input chịu trách nhiệm kiểm tra và chuẩn hóa trước khi các module thuật toán nhận graph. Không dùng slide này để giảng lại parser hoặc toàn bộ bảng mã lỗi. Nhấn mạnh rằng tên thiếu hay dữ liệu thiếu phụ huynh không đồng nghĩa input sai; thuật toán chỉ được sử dụng những quan hệ thực sự có.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>03 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-family-query" data-title="Chọn người trung tâm. Lấy đúng vùng cần xem.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>04 · Bài toán 1 — Phạm vi gia phả</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Chọn người trung tâm. <span class="xw-grad">Lấy đúng vùng cần xem.</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="family">
+</div>
+<div class="fg-graph-legend">P06 là target · node nhạt nằm ngoài kết quả</div>
+</div>
+<div class="fg-side">
+<div class="fg-controls" role="group" aria-label="Hướng gia phả">
+<button data-family-dir="ANCESTORS">Tổ tiên</button>
+<button data-family-dir="DESCENDANTS">Hậu duệ</button>
+<button data-family-dir="BOTH">Cả hai</button>
+</div>
+<div class="fg-range">
+<label for="generations">Số đời <strong id="generation-value">2</strong>
+</label>
+<input id="generations" type="range" min="1" max="3" value="2" step="1">
+</div>
+<div class="xw-card soft-purple">
+<h3>Số đời tính cả target</h3>
+<p>
+<span data-math="k">
+</span> đời = target và tối đa <span data-math="k-1">
+</span> cạnh theo mỗi hướng.</p>
+<p id="family-output" aria-live="polite">
+</p>
+</div>
+<div class="fg-takeaway">BOTH là hợp của hai hướng; anh chị em, vợ/chồng không tự động được lấy.</div>
+<p class="fg-caption">Thiếu thế hệ vẫn hợp lệ: trả phần tìm được.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Giữ P06 làm người trung tâm rồi đổi hướng và số đời để người xem nhận ra phạm vi thay đổi. Khi k bằng một, chỉ còn target. Khi k bằng hai và BOTH, kết quả gồm P03, P05, P06 và P08; không kéo thêm P07 vì người đó không phải tổ tiên hay hậu duệ của P06. Tối đa k trừ một cạnh áp dụng cho từng hướng, nên BOTH có thể trải trên hai k trừ một hàng. Những node ngoài phạm vi chỉ được làm nhạt để đối chiếu với graph gốc. Chúng không thuộc kết quả thuật toán. Không tạo thêm người giả để lấp một thế hệ thiếu.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>04 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-common-query" data-title="Ba đời: bản thân, cha/mẹ, ông/bà">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>05 · Bài toán 2 — Tổ tiên chung</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Ba đời: <span class="xw-grad">bản thân, cha/mẹ, ông/bà</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="common">
+</div>
+<div class="fg-graph-legend">Cạnh vẫn cha/mẹ → con · tra tổ tiên theo chiều ngược</div>
+</div>
+<div class="fg-side">
+<div class="fg-controls">
+<button data-common="first">Từ P06</button>
+<button data-common="second">Từ P07</button>
+<button data-common="intersection">Phần giao</button>
+</div>
+<div class="fg-set">
+<span>Tập của P06 · Minh</span>
+<div id="set-first">
+</div>
+</div>
+<div class="fg-set">
+<span>Tập của P07 · An</span>
+<div id="set-second">
+</div>
+</div>
+<div class="xw-card soft-purple">
+<div class="xw-label">Theo dõi hai tập tổ tiên</div>
+<h3 id="common-output">Xét từng tập trước khi lấy giao</h3>
+<p>Tối đa <strong>2 cạnh đi ngược</strong> từ mỗi người. Giữ mọi đường hợp lệ làm bằng chứng.</p>
+</div>
+<p class="fg-caption">Không tìm thấy chỉ có nghĩa là chưa phát hiện trong phạm vi ba đời và dữ liệu hiện có.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Project quy ước đời thứ nhất là người đang xét, đời thứ hai là cha mẹ và đời thứ ba là ông bà. Vì vậy khoảng cách tối đa từ mỗi người đến tổ tiên là hai cạnh. Tập xét có chứa chính người đó để cũng nhận ra quan hệ trực hệ gần. Trong dữ liệu này, tập của P06 và P07 giao nhau tại P01, P02. Các đường bằng chứng đi từ người nguồn lên tổ tiên; chiều đọc đường khác chiều lưu cạnh. Kết quả phải giữ tất cả đường trong giới hạn, không chỉ đường ngắn nhất. Phạm vi ba đời là quy ước thuật toán của project, không phải kết luận pháp lý hay kết luận huyết thống tuyệt đối.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>05 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-model" data-title="Ánh xạ dữ liệu thành G = (V, E)">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>06 · Mô hình hóa</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Ánh xạ dữ liệu thành <span class="xw-grad">
+<span data-math="G=(V,E)">
+</span>
+</span>
+</h2>
+<div class="fg-content">
+<div class="fg-controls fg-stage-controls">
+<button data-model-stage="people">1 · Người → đỉnh</button>
+<button data-model-stage="edges">2 · Quan hệ → cạnh</button>
+<button data-model-stage="complete">3 · Đồ thị hoàn chỉnh</button>
+</div>
+<div class="fg-split fg-model-split">
+<div class="fg-graph-panel">
+<div data-graph="model">
+</div>
+</div>
+<div class="fg-side">
+<div id="model-records" class="fg-records">
+</div>
+<div id="model-explanation" class="fg-note" aria-live="polite">
+</div>
+<div class="fg-equation">
+<span class="fg-caption">Quy mô dữ liệu gốc</span><br>
+<span data-math="|V|=8,\quad |E|=8">
+</span>
+</div>
+<p class="fg-caption">ID là nhãn chính. Tên và giới tính thuộc bản ghi của người; không tạo đỉnh mới.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Chuyển từ mô tả dữ liệu sang mô hình toán học bằng một ánh xạ cụ thể. Danh sách người tạo tập đỉnh V, mỗi ID tạo đúng một đỉnh. Danh sách quan hệ tạo tập cạnh E, mỗi bản ghi phụ huynh–con tạo cặp có thứ tự p, c. Nhấn từng bản ghi để thấy nó khớp với node hoặc cạnh nào. Tên và giới tính không quyết định cấu trúc liên kết; chúng là thuộc tính được giữ cùng người đó. Giới tính được dùng ở bước gắn nhãn quan hệ về sau, không cần mã hóa bằng màu hoặc hình của node ở phần mô hình hóa này.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>06 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-direction" data-title="Một cạnh. Hai hướng truy cập khác nhau.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>07 · Ý nghĩa của hướng</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Một cạnh. <span class="xw-grad">Hai hướng truy cập khác nhau.</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="direction">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-equation">
+<span data-math="(p,c)\in E">
+</span>
+<p>p là cha/mẹ của c</p>
+</div>
+<div class="fg-controls">
+<button data-direction="out">Từ P06 đến con</button>
+<button data-direction="in">Từ P06 về phụ huynh</button>
+</div>
+<div id="direction-result" class="xw-card soft-blue" aria-live="polite">
+</div>
+<div class="fg-takeaway">Bỏ hướng sẽ làm mất vai trò cha/mẹ–con của hai đầu cạnh.</div>
+<p class="fg-caption">Tra ngược là đổi cách truy cập; không đổi chiều cạnh trong dữ liệu.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Một cạnh có thứ tự vì vai trò hai người không đối xứng. P03 là phụ huynh của P06 không có nghĩa P06 là phụ huynh của P03. Từ P06 đi xuôi chỉ gặp con P08. Đọc theo chiều ngược gặp hai phụ huynh P03 và P05. Hai thao tác này dùng cùng một đồ thị và cùng dữ liệu cạnh. Khi muốn truy cập ngược hiệu quả, ta xây chỉ mục phụ huynh thay vì biến cạnh thành vô hướng. Chuyển tiếp từ lý do có hướng sang tính chất không chu trình: nếu một vòng có hướng tồn tại thì chính mô hình quan hệ huyết thống bị mâu thuẫn.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>07 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-dag" data-title="Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>08 · Tính chất hợp lệ</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Chu trình có hướng sẽ làm một người <span class="xw-grad">thành tổ tiên của chính mình</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="dag">
+</div>
+</div>
+<div class="fg-side">
+<div class="xw-card">
+<div class="xw-label">Graph gốc</div>
+<h3>Directed Acyclic Graph</h3>
+<p>Có hướng và không có chu trình có hướng — DAG.</p>
+</div>
+<div class="fg-controls">
+<button data-action="cycle-on">Thử thêm P08 → P01</button>
+<button data-action="cycle-off">Bỏ cạnh thử</button>
+</div>
+<div id="cycle-result" class="fg-note" aria-live="polite">
+</div>
+<div class="fg-takeaway">Không chu trình là điều kiện cấu trúc cần thiết; input vẫn cần các kiểm tra ID, cạnh và quy tắc khác.</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Bản dữ liệu chính là DAG. Cạnh P08 đến P01 chỉ là một thử nghiệm phản ví dụ: nó đóng vòng P01 đến P03 đến P06 đến P08 rồi quay về P01. Nếu chấp nhận vòng đó, P01 có đường đi xuống để trở lại chính mình, tức trở thành tổ tiên của chính mình. Vì vậy validator phải từ chối cạnh gây chu trình trước khi gọi thuật toán. Phản ví dụ được hiển thị bằng cạnh đỏ đứt nét và nhãn không hợp lệ; nó không được thêm vào fixture gốc. Không nói rằng mọi DAG đều là gia phả hợp lệ: không chu trình chỉ là một trong các ràng buộc của input.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>08 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-not-tree" data-title="Giữ một người một lần. Giữ mọi liên kết thực sự có.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>09 · DAG không nhất thiết là cây</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Giữ một người một lần. <span class="xw-grad">Giữ mọi liên kết thực sự có.</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="not-tree">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-controls">
+<button data-tree="parents">Hai phụ huynh của P06</button>
+<button data-tree="shared">Hai nhánh cùng tổ tiên</button>
+</div>
+<div id="tree-explanation" class="xw-card soft-purple" aria-live="polite">
+</div>
+<div class="fg-takeaway">Cây có gốc hướng từ gốc xuống: mỗi đỉnh khác gốc có đúng một cạnh vào. Gia phả không buộc có tính chất đó.</div>
+<p class="fg-caption">Vòng nếu bỏ hướng vẫn có thể xuất hiện; điều bị cấm là chu trình có hướng.</p>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Từ cây trong tên gọi đời thường cây gia phả không nên suy ra cấu trúc dữ liệu phải là cây trong lý thuyết đồ thị. P06 có hai cạnh vào từ P03 và P05, trong khi một cây có gốc hướng xuống chỉ cho mỗi đỉnh khác gốc đúng một phụ huynh. Hơn nữa, P01 và P02 cùng liên hệ tới hai nhánh P03, P04. Nếu bỏ hướng, một vòng có thể xuất hiện, nhưng không tạo đường quay ngược theo chiều mũi tên nên graph vẫn là DAG. Không nhân bản P06 hay tổ tiên chung để ép hình ảnh thành cây: điều đó làm sai số người và làm mất việc dùng chung một định danh.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>09 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-adjacency" data-title="Muốn tìm con của p? Đọc children[p].">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>10 · Danh sách kề</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Muốn tìm con của p? <span class="xw-grad">Đọc children[p].</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="adjacency">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-index-title">children[p] — các c có cạnh p → c</div>
+<div class="fg-adj-list" id="children-list">
+</div>
+<p class="fg-caption">Chọn một hàng để đối chiếu cạnh đi ra trên graph.</p>
+<div id="children-detail" class="fg-takeaway" aria-live="polite">
+</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Chuyển tập cạnh thành danh sách kề để không quét lại mọi cạnh mỗi khi hỏi các con của một người. Với mỗi ID, lưu một danh sách các childId xuất hiện ở đầu ra cạnh. P01 có P03, P04; P06 có P08; P08 có danh sách rỗng. Hàng rỗng vẫn tồn tại vì người đó vẫn là một đỉnh, dù không có cạnh đi ra. Trong minh họa này, thứ tự các ID trong mỗi hàng giữ theo thứ tự bản ghi cạnh đầu vào. Bấm các hàng để thấy dữ liệu và mũi tên khớp nhau. Chi phí bộ nhớ sẽ được đếm sau khi bổ sung chỉ mục ngược.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>10 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-reverse-adjacency" data-title="Muốn tìm phụ huynh của c? Đọc parents[c].">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>11 · Danh sách kề ngược</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Muốn tìm phụ huynh của c? <span class="xw-grad">Đọc parents[c].</span>
+</h2>
+<div class="fg-content">
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="reverse">
+</div>
+</div>
+<div class="fg-side">
+<div class="fg-index-title">parents[c] — các p có cạnh p → c</div>
+<div class="fg-adj-list" id="parents-list">
+</div>
+<p class="fg-caption">Chọn một hàng để đối chiếu cạnh đi vào trên graph.</p>
+<div id="parents-detail" class="fg-takeaway" aria-live="polite">
+</div>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Tạo danh sách kề ngược bằng cách đọc cùng mỗi cạnh p, c và đưa p vào parents của c. Ví dụ parents của P06 là P03, P05. Đây là chỉ mục truy cập đi ngược, còn định nghĩa cạnh vẫn là phụ huynh đến con. Không đảo mũi tên trong hình. Hai chỉ mục phục vụ hai kiểu truy vấn: children cho hướng hậu duệ, parents cho hướng tổ tiên. Khi lưu cả hai, mỗi cạnh tạo một tham chiếu trong children và một trong parents; ta chưa nhân đôi số quan hệ gốc về mặt ngữ nghĩa. Đây là điểm dẫn sang cách đếm không gian.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>11 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-memory" data-title="Lưu theo số người và số quan hệ: O(|V| + |E|)">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>12 · Chi phí biểu diễn</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Lưu theo số người và số quan hệ: <span class="xw-grad">
+<span data-math="O(|V|+|E|)">
+</span>
+</span>
+</h2>
+<div class="fg-content">
+<div class="fg-memory-grid">
+<div class="xw-card soft-purple">
+<div class="xw-label">Một danh sách kề</div>
+<div class="fg-big-number">8 + 8</div>
+<p>8 mục cho đỉnh, kể cả hàng rỗng.<br>8 tham chiếu láng giềng — mỗi cạnh một lần.</p>
+<div id="memory-one" class="fg-memory-slots">
+</div>
+<div class="fg-equation">
+<span data-math="\sum_{v\in V}\deg^+(v)=|E|">
+</span>
+</div>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">Cả chiều xuôi và chiều ngược</div>
+<div class="fg-big-number">2 × (8 + 8)</div>
+<p>Mỗi chỉ mục có 8 hàng và 8 tham chiếu.<br>Hệ số 2 không đổi bậc tăng trưởng.</p>
+<div id="memory-two" class="fg-memory-slots">
+</div>
+<div class="fg-equation">
+<span data-math="O(2|V|+2|E|)=O(|V|+|E|)">
+</span>
+</div>
+</div>
+</div>
+<div class="fg-takeaway fg-wide">Đếm mục và tham chiếu, không phải byte. Bảng người có số thuộc tính cố định cần thêm O(|V|); độ dài chuỗi và chi tiết runtime không được coi là phép đo bộ nhớ ở đây.</div>
+</div>
+<div class="notes">
+<p>Không suy từ tám cộng tám thành mười sáu byte. Đây là phép đếm thành phần trong mô hình danh sách kề. Có V mục cho các danh sách của đỉnh và tổng cộng E tham chiếu láng giềng vì mỗi cạnh có hướng chỉ xuất hiện một lần trong chỉ mục xuôi. Nếu thêm chỉ mục ngược, tổng này tăng theo hệ số hai, vẫn cùng bậc V cộng E. Bảng thuộc tính người cần tuyến tính theo V khi số trường cố định và coi mỗi giá trị hoặc tham chiếu có kích thước hằng. Nếu tính nội dung chuỗi dài tùy ý thì cộng tổng độ dài chuỗi. Không gian trả về của truy vấn hay toàn bộ các đường bằng chứng là phần khác, không được gộp vào kết luận chi phí lưu chỉ mục.</p>
+<p>Nguồn đối chiếu: Sedgewick và Wayne, Algorithms 4e, <a href="https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Digraph.java">Digraph.java</a>, mô hình adjacency lists và chi phí Θ(V + E).</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>12 / 13</span>
+</div>
+</section>
+
+<section class="slide fg-slide  " id="fg-ready" data-title="Mô hình thống nhất. Hai hướng truy vấn rõ ràng.">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>13 · Nền tảng cho các phần thuật toán</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Mô hình thống nhất. <span class="xw-grad">Hai hướng truy vấn rõ ràng.</span>
+</h2>
+<div class="fg-content">
+<div class="xw-grid-3 fg-summary">
+<div class="xw-card soft-purple">
+<div class="xw-label">Dữ liệu</div>
+<h3>ID → một người</h3>
+<p>Thuộc tính tách khỏi cấu trúc.<br>Quan hệ chỉ là cha/mẹ → con.</p>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">Cấu trúc</div>
+<h3>DAG, có thể dùng chung node</h3>
+<p>Không chu trình có hướng.<br>Không ép gia phả thành cây.</p>
+</div>
+<div class="xw-card soft-pink">
+<div class="xw-label">Truy cập</div>
+<h3>children và parents</h3>
+<p>Đi xuôi để lấy hậu duệ.<br>Đi ngược để lấy tổ tiên.</p>
+</div>
+</div>
+<div class="xw-hero fg-closing">
+<p class="fg-lead">Bước tiếp theo: dùng phép duyệt trên mô hình này để <strong>xây gia phả theo phạm vi</strong> và <strong>tìm tổ tiên chung</strong>.</p>
+<div class="fg-equation">
+<span data-math="G=(V,E)">
+</span>
+<span> → Hai truy vấn có phạm vi</span>
+</div>
+</div>
+</div>
+<div class="notes">
+<p>Khép lại phần bài toán và mô hình hóa bằng ba quyết định đã được chứng minh qua cùng một ví dụ: ID định danh một người; cạnh có hướng thể hiện phụ huynh đến con và graph hợp lệ không chu trình; hai danh sách kề cho phép truy cập theo đúng hướng truy vấn. Đây là nền tảng cho các phần tiếp theo về sắp xếp topo, lấy đồ thị con, gắn nhãn và tìm tổ tiên chung. Không coi phần mô phỏng giao diện vừa xem là kết quả tích hợp hay thực thi các module Java. Phần này chỉ minh họa đúng quy ước dữ liệu và chuẩn bị cho giải thích thuật toán.</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>13 / 13</span>
+</div>
+</section>
+</div><nav class="fg-nav" aria-label="Trình chiếu và minh họa"><span id="fg-motion-status" role="status" aria-live="polite">Sẵn sàng</span><button data-nav="prev" aria-label="Slide trước">←</button><button data-motion="play">▶ Phát minh họa</button><button data-motion="replay" aria-label="Bắt đầu lại minh họa" title="Bắt đầu lại">↺</button><button data-motion="finish">Hiện đầy đủ</button><button data-nav="overview">Mục lục</button><button data-nav="notes">Ghi chú</button><button data-nav="next" aria-label="Slide sau">→</button></nav><script src="vendor/katex/katex.min.js"></script><script src="family-data.js"></script><script src="presentation.js"></script><script src="motion.js"></script><script src="assets/runtime.js"></script></body>
+</html>

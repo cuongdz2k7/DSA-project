@@ -1,0 +1,199 @@
+.fg-project .fg-outlook .fg-content {
+  flex: 1;
+  gap: 28px;
+}
+
+.fg-outlook-steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.fg-outlook-steps article {
+  padding: 28px;
+  min-height: 212px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--xw-soft-blue);
+}
+
+.fg-outlook-steps article:nth-of-type(2) { background: var(--xw-soft-purple); }
+.fg-outlook-steps article:nth-of-type(3) { background: var(--xw-soft-green); }
+.fg-outlook-steps > span {
+  align-self: center;
+  color: var(--accent-2);
+  font-size: 34px;
+}
+
+.fg-outlook-note {
+  padding: 20px 25px;
+  border-left: 4px solid var(--accent-2);
+  border-radius: 0 14px 14px 0;
+  background: var(--xw-soft-purple);
+}
+
+.fg-outlook-note strong { display: block; font-size: 26px; margin-bottom: 6px; }
+.fg-outlook-table td:last-child { background: var(--xw-soft-green); }
+
+.fg-db-schema,
+.fg-db-columns {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.fg-db-schema {
+  grid-template-columns: minmax(0, 1fr) 170px minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: stretch;
+}
+
+.fg-db-panel {
+  min-width: 0;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--xw-soft-blue);
+}
+
+.fg-db-panel:nth-of-type(2) { background: var(--xw-soft-purple); }
+.fg-db-relation {
+  align-self: center;
+  text-align: center;
+  color: var(--accent-2);
+  font-size: 38px;
+}
+.fg-db-relation small { display: block; font-size: 19px; }
+.fg-db-table { width: 100%; border-collapse: collapse; font-size: 24px; }
+.fg-db-table th, .fg-db-table td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); }
+.fg-db-table tbody tr:last-child td { border-bottom: 0; }
+.fg-db-graph { display: block; width: 100%; height: 320px; }
+.fg-db-nodes rect {
+  x: -48px; y: -25px; width: 96px; height: 50px; rx: 11px;
+  fill: var(--bg); stroke: var(--accent-3); stroke-width: 1.6;
+}
+.fg-db-nodes text { fill: var(--text-1); font-size: 16px; font-weight: 750; dominant-baseline: central; text-anchor: middle; }
+.fg-db-nodes .fg-db-sex { fill: var(--text-2); font-size: 10px; font-weight: 600; }
+.fg-db-nodes .kahn-node-visual { transform-box: fill-box; transform-origin: center; }
+.fg-db-nodes [data-db-person="A"] rect, .fg-db-nodes .is-db-active rect {
+  fill: var(--xw-soft-purple); stroke: var(--accent-2); stroke-width: 2.5;
+}
+.fg-db-edges [data-db-edge] { fill: none; stroke: var(--accent-3); stroke-width: 2; stroke-linecap: round; }
+.fg-db-edges .fg-db-arrow { fill: var(--accent-3); }
+.fg-db-edges .is-db-active { stroke: var(--accent-2); }
+.fg-db-edges .is-db-active + .fg-db-arrow { fill: var(--accent-2); }
+.fg-db-edges .is-db-future + .fg-db-arrow { visibility: hidden; }
+.fg-db-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 1.5; }
+
+.fg-db-sql {
+  margin: 0;
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 23px;
+  line-height: 1.42;
+}
+.fg-project .fg-db-sql code { color: var(--text-1); font-size: inherit; }
+.fg-db-output {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+  gap: 14px 22px;
+  margin-top: 22px;
+  font-size: 24px;
+}
+.fg-db-cte { grid-template-columns: 1.1fr 1fr; }
+.fg-db-explain { display: grid; align-content: start; gap: 12px; }
+
+.fg-db-cte { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.fg-db-cte .fg-db-sql { font-size: 20px; line-height: 1.35; }
+.fg-db-panel > .fg-db-sql { margin: 14px 0; }
+.fg-db-panel[data-db-step], .fg-db-stages li, .fg-db-pipeline b {
+  border: 2px solid var(--border);
+}
+.fg-db-panel.is-db-active, .fg-db-stages .is-db-active, .fg-db-pipeline .is-db-active {
+  border-color: var(--accent-2);
+  background: var(--xw-soft-purple);
+}
+.fg-db-table .is-db-active { background: var(--xw-soft-purple); font-weight: 750; }
+.fg-db-graph path.is-db-active { stroke-width: 4; }
+.fg-db-graph .is-db-future { visibility: hidden; }
+.fg-db-stages {
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+.fg-db-stages li {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 23px;
+}
+.fg-db-cte mark { color: inherit; background: transparent; }
+.fg-db-cte mark.is-db-active { background: var(--xw-soft-purple); color: var(--accent-2); }
+.fg-db-merge { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+.fg-db-merge code { padding: 6px 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
+.fg-db-edge-result { display: flex; gap: 12px; margin: 12px 0; }
+.fg-db-edge-result code { padding: 7px 14px; background: var(--bg); border: 1px solid var(--accent-3); border-radius: 8px; font-size: 23px; }
+.fg-db-walkthrough { gap: 9px; }
+.fg-db-walkthrough .fg-db-panel { padding: 12px 17px; }
+.fg-db-walkthrough h3 { font-size: 25px; margin: 0 0 5px; }
+.fg-db-walkthrough p { font-size: 22px; line-height: 1.33; }
+.fg-db-walkthrough .fg-db-merge { gap: 15px; margin: 8px 0; }
+.fg-db-merge small { display: block; margin-bottom: 4px; color: var(--text-2); font-size: 17px; }
+.fg-db-walkthrough .fg-db-edge-result { margin: 8px 0 0; }
+.fg-db-query-visual { display: grid; grid-template-rows: auto minmax(178px, auto); gap: 14px; min-width: 0; }
+.fg-db-query-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, .63fr);
+  gap: 14px;
+  padding: 15px 17px;
+}
+.fg-db-query-result h3 { font-size: 23px; }
+.fg-db-query-result .fg-db-graph { height: 300px; }
+.fg-db-result-table { padding-left: 12px; border-left: 1px solid var(--border); }
+.fg-db-result-table .fg-db-table { table-layout: fixed; font-size: 19px; }
+.fg-db-result-table .fg-db-table th, .fg-db-result-table .fg-db-table td { padding: 6px 3px; }
+.fg-db-result-table .fg-db-table th { font: 700 16px var(--font-mono); }
+.fg-db-result-table tr[data-db-result-edge^="E"] { background: var(--xw-soft-purple); }
+.fg-db-current-step { display: grid; }
+.fg-db-current-step > article { grid-area: 1 / 1; visibility: hidden; }
+.fg-db-current-step > article.is-db-active { visibility: visible; }
+.fg-db-lane { display: grid; grid-template-columns: 220px 1fr 315px; align-items: center; gap: 20px; font-size: 24px; }
+.fg-db-lane b { padding: 15px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); }
+.fg-db-lane b small { display: block; margin-top: 6px; }
+.fg-db-lane div { display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--accent-2); }
+.fg-db-network .fg-db-panel { padding: 16px 22px; }
+.fg-db-pipeline { display: flex; gap: 15px; align-items: center; font-size: 25px; }
+.fg-db-pipeline b { padding: 12px 18px; border-radius: 10px; }
+
+.fg-sql-editor { min-width: 0; align-self: start; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--bg); }
+.fg-db-panel .fg-sql-editor { margin: 14px 0; }
+.fg-sql-bar {
+  display: flex; align-items: center; gap: 12px;
+  padding: 9px 14px; background: var(--surface-2); border-bottom: 1px solid var(--border);
+}
+.fg-sql-lights { width: 9px; height: 9px; margin-right: 23px; border-radius: 50%; background: #f46b5b; box-shadow: 12px 0 #e9ad31, 24px 0 #27a974; }
+.fg-sql-file, .fg-sql-phase { font: 700 17px var(--font-mono); }
+.fg-sql-phase { margin-left: auto; color: var(--accent-2); }
+.fg-project .fg-sql-bar button { padding: 5px 10px; font-size: 16px; }
+.fg-sql-editor .fg-db-sql { border: 0; border-radius: 0; padding: 10px 0; background: #f8faff; }
+.fg-sql-editor .fg-db-sql code { display: block; white-space: normal; }
+.fg-sql-line { display: block; position: relative; min-height: 1.35em; padding: 0 12px 0 58px; white-space: pre; }
+.fg-sql-line::before {
+  content: attr(data-line); position: absolute; left: 13px; width: 28px;
+  text-align: right; color: #657694; font-weight: 600;
+}
+.fg-sql-line.is-db-active { background: #e9ecff; box-shadow: inset 4px 0 var(--accent-2); }
+.fg-sql-keyword { color: #264bb0; font-weight: 750; }
+.fg-sql-table { color: #8922a1; font-weight: 650; }
+.fg-sql-literal { color: #08744d; }
+.fg-sql-number { color: #a94912; font-weight: 700; }
+.fg-sql-comment { color: #657694; font-style: italic; }

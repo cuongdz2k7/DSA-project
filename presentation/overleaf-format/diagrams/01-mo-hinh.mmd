@@ -1,0 +1,25 @@
+flowchart TB
+subgraph D1["Đời 1"]
+ H["Hòa"]
+end
+subgraph D2["Đời 2"]
+ L["Lan"]
+ N["Nam"]
+end
+subgraph D3["Đời 3"]
+ M["Minh"]
+ A["An"]
+end
+H --> L
+L --> M
+L --> A
+N --> M
+N --> A
+class H,L,N base;
+class M,A focus;
+
+classDef base fill:#eff6ff,stroke:#6889a8,color:#18334e,stroke-width:1.6px;
+classDef focus fill:#e0f3eb,stroke:#258566,color:#12513f,stroke-width:2.5px;
+classDef female fill:#f3effc,stroke:#9281b6,color:#49356d,stroke-width:1.6px;
+classDef active fill:#ddf5e6,stroke:#388a62,color:#164c32,stroke-width:2px;
+linkStyle default stroke:#577994,stroke-width:1.8px;

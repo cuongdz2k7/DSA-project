@@ -1,0 +1,300 @@
+{
+  "ok": true,
+  "checked": 42,
+  "maths": [
+    {
+      "slide": 4,
+      "name": "s04_body_criterion",
+      "source": "⇒",
+      "latex": "\\Rightarrow",
+      "displayText": "Rightarrow"
+    },
+    {
+      "slide": 5,
+      "name": "s05_body_conclusion",
+      "source": "A→E",
+      "latex": "\\mathrm{A}\\to \\mathrm{E}",
+      "displayText": "A → E"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_definition",
+      "source": "G = (V, E)",
+      "latex": "G=(V,E)",
+      "displayText": "G = (V,E)"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_sets",
+      "source": "V",
+      "latex": "V",
+      "displayText": "V"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_sets",
+      "source": "E",
+      "latex": "E",
+      "displayText": "E"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_sets",
+      "source": "(p, c)",
+      "latex": "(p, c)",
+      "displayText": "(p,c)"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_reason",
+      "source": "p→c",
+      "latex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_reason",
+      "source": "p",
+      "latex": "p",
+      "displayText": "p"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_reason",
+      "source": "c",
+      "latex": "c",
+      "displayText": "c"
+    },
+    {
+      "slide": 7,
+      "name": "s07_body_path",
+      "source": "A→C→E",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}\\to \\mathrm{E}",
+      "displayText": "A → C → E"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges",
+      "source": "C→E",
+      "latex": "\\mathrm{C}\\to \\mathrm{E}",
+      "displayText": "C → E"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges",
+      "source": "A→C",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}",
+      "displayText": "A → C"
+    },
+    {
+      "slide": 8,
+      "name": "s08_body_edges",
+      "source": "B→C",
+      "latex": "\\mathrm{B}\\to \\mathrm{C}",
+      "displayText": "B → C"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths",
+      "source": "E → C → A",
+      "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{A}",
+      "displayText": "E → C → A"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths",
+      "source": "D → A",
+      "latex": "\\mathrm{D}\\to \\mathrm{A}",
+      "displayText": "D → A"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths",
+      "source": "E → C → B",
+      "latex": "\\mathrm{E}\\to \\mathrm{C}\\to \\mathrm{B}",
+      "displayText": "E → C → B"
+    },
+    {
+      "slide": 9,
+      "name": "s09_body_paths",
+      "source": "D → B",
+      "latex": "\\mathrm{D}\\to \\mathrm{B}",
+      "displayText": "D → B"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_prompt",
+      "source": "E→A",
+      "latex": "\\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "E → A"
+    },
+    {
+      "slide": 10,
+      "name": "s10_body_cycle_head",
+      "source": "A → C → E → A",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}\\to \\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "A → C → E → A"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_prompt",
+      "source": "E→A",
+      "latex": "\\mathrm{E}\\to \\mathrm{A}",
+      "displayText": "E → A"
+    },
+    {
+      "slide": 11,
+      "name": "s11_body_undirected",
+      "source": "A–C–B–D–A",
+      "latex": "\\mathrm{A}-\\mathrm{C}-\\mathrm{B}-\\mathrm{D}-\\mathrm{A}",
+      "displayText": "A - C - B - D - A"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_prompt",
+      "source": "p→c",
+      "latex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason",
+      "source": "A→C",
+      "latex": "\\mathrm{A}\\to \\mathrm{C}",
+      "displayText": "A → C"
+    },
+    {
+      "slide": 13,
+      "name": "s13_body_reason",
+      "source": "A→D",
+      "latex": "\\mathrm{A}\\to \\mathrm{D}",
+      "displayText": "A → D"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 13,
+      "name": "table_children",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_prompt",
+      "source": "C→E",
+      "latex": "\\mathrm{C}\\to \\mathrm{E}",
+      "displayText": "C → E"
+    },
+    {
+      "slide": 14,
+      "name": "s14_body_rule",
+      "source": "p→c",
+      "latex": "p\\to c",
+      "displayText": "p → c"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 14,
+      "name": "table_parents",
+      "source": "∅",
+      "latex": "\\varnothing",
+      "displayText": "varnothing"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_variables",
+      "source": "n = |V|, m = |E|",
+      "latex": "n=|V|,\\quad m=|E|",
+      "displayText": "n = |V|,quadm = |E|"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_head",
+      "source": "n",
+      "latex": "n",
+      "displayText": "n"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_rows_reason",
+      "source": "O(n)",
+      "latex": "\\mathcal{O}(n)",
+      "displayText": "mathcalO(n)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_head",
+      "source": "m",
+      "latex": "m",
+      "displayText": "m"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_reason",
+      "source": "m",
+      "latex": "m",
+      "displayText": "m"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_entries_reason",
+      "source": "O(m)",
+      "latex": "\\mathcal{O}(m)",
+      "displayText": "mathcalO(m)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_sum",
+      "source": "O(n) + O(m) = O(n + m)",
+      "latex": "\\mathcal{O}(n) + \\mathcal{O}(m) = \\mathcal{O}(n + m)",
+      "displayText": "mathcalO(n) + mathcalO(m) = mathcalO(n + m)"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant",
+      "source": "2n",
+      "latex": "2n",
+      "displayText": "2n"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant",
+      "source": "2m",
+      "latex": "2m",
+      "displayText": "2m"
+    },
+    {
+      "slide": 15,
+      "name": "s15_body_constant",
+      "source": "O(n + m)",
+      "latex": "\\mathcal{O}(n + m)",
+      "displayText": "mathcalO(n + m)"
+    }
+  ]
+}

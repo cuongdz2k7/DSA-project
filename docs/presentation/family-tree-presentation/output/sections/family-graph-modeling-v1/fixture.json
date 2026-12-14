@@ -1,0 +1,56 @@
+{
+  "kind": "synthetic, approved section fixture; not Java execution",
+  "persons": [
+    {
+      "id": "A",
+      "gender": "MALE"
+    },
+    {
+      "id": "B",
+      "gender": "FEMALE"
+    },
+    {
+      "id": "C",
+      "gender": "MALE"
+    },
+    {
+      "id": "D",
+      "gender": "FEMALE"
+    },
+    {
+      "id": "E",
+      "gender": "UNKNOWN"
+    },
+    {
+      "id": "F",
+      "gender": "UNKNOWN"
+    }
+  ],
+  "edges": [
+    [
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "A",
+      "D"
+    ],
+    [
+      "B",
+      "D"
+    ],
+    [
+      "C",
+      "E"
+    ]
+  ],
+  "genderApproval": "User selected A/C MALE; B/D FEMALE; E/F UNKNOWN in this turn",
+  "sources": {
+    "sectionPlan": "C:/Users/Cuong/.codex/plans/01a15f3d-0b30-7c62-b217-b0d6fca39e32/01a1600d-1199-7cb2-9c3a-de0994213a57/PLAN.md",
+    "storyboard": "C:/Users/Cuong/.codex/plans/01a15f3d-0b30-7c62-b217-b0d6fca39e32/01a16015-a1bb-7313-bd20-4a3e9ad3ca3e/PLAN.md"
+  }
+}

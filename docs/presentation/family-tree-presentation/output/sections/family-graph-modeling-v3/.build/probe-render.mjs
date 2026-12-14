@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import * as art from 'file:///C:/Users/Cuong/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const p=await art.PresentationFile.importPptx(await art.FileBlob.load(path.join(root,'probe-native-math.pptx')));
+const s=p.slides.items[6];
+const b=await p.export({slide:s,format:'png',scale:2});await fs.writeFile(path.join(root,'probe-math.png'),new Uint8Array(await b.arrayBuffer()));
+await fs.writeFile(path.join(root,'probe-math.layout.json'),await (await s.export({format:'layout',detail:'full'})).text());
+console.log(JSON.stringify({slideCount:p.slides.items.length,mathExports:Object.keys(art).filter(k=>/math|latex/i.test(k))}));
+await (await art.PresentationFile.exportPptx(p)).save(path.join(root,'probe-roundtrip.pptx'));

@@ -1,0 +1,1533 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/gnmp4jqx",
+    "index": 6,
+    "layout": {
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "masterLayoutName": "simple-light-2",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 540
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/elwrupwj",
+      "name": "TITLE_ONLY",
+      "type": "titleOnly",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/lc36twzu",
+          "editable": false,
+          "name": "Google Shape;35;p6",
+          "position": {
+            "left": 788.38,
+            "top": 0,
+            "width": 171.62,
+            "height": 181.68
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0,
+            "top": 0.38677,
+            "right": 0.41877,
+            "bottom": 0
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 2,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/yps7ih03",
+          "editable": false,
+          "name": "Google Shape;36;p6",
+          "position": {
+            "left": 1.18,
+            "top": 447.43,
+            "width": 147.4,
+            "height": 92.57
+          },
+          "contentType": "image/png",
+          "crop": {
+            "left": 0.14001,
+            "top": 0,
+            "right": 0,
+            "bottom": 0.46173
+          },
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 48378
+          }
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "layout",
+          "id": "sh/ixknepcf",
+          "editable": false,
+          "name": "Google Shape;37;p6",
+          "position": {
+            "left": 75.59,
+            "top": 46.72,
+            "width": 808.82,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "name": "simple-light-2",
+      "type": "master",
+      "backgroundColor": "lt1",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Google Shape;6;p1",
+          "position": {
+            "left": 74.88,
+            "top": 46.72,
+            "width": 810.24,
+            "height": 60.13
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "id": "sh/d03a143i",
+          "editable": false,
+          "name": "Google Shape;7;p1",
+          "position": {
+            "left": 74.88,
+            "top": 120.99,
+            "width": 810.24,
+            "height": 358.68
+          },
+          "geometry": "rect",
+          "lineWidth": 0,
+          "style": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "autoFit": "none",
+            "insets": {
+              "top": 9.6,
+              "right": 9.6,
+              "bottom": 9.6,
+              "left": 9.6
+            },
+            "useParagraphSpacing": true
+          }
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/cb2tkvap",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.13
+      },
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 9.6,
+          "right": 9.6,
+          "bottom": 9.6,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "runs": [
+            {
+              "index": 1,
+              "text": " "
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/dcbud0ra",
+      "editable": true,
+      "name": "s07_title",
+      "position": {
+        "left": 75.59,
+        "top": 46.72,
+        "width": 808.82,
+        "height": 60.12
+      },
+      "geometry": "rect",
+      "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "style": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 9.6,
+          "bottom": 0,
+          "left": 9.6
+        },
+        "useParagraphSpacing": true
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+          "style": {
+            "fontSize": 40,
+            "typeface": "Prata",
+            "color": "#000000",
+            "bold": false
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+              "anchor": 1,
+              "fontSize": 40,
+              "typeface": "Prata",
+              "color": "#000000",
+              "bold": false,
+              "verticalAlignment": "top",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 9.6,
+                "bottom": 0,
+                "left": 9.6
+              },
+              "useParagraphSpacing": true
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ydkbm5sv",
+      "editable": true,
+      "name": "s07_body_prompt",
+      "position": {
+        "left": 85.44,
+        "top": 125.76,
+        "width": 792,
+        "height": 29.76
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/zedcfa9g",
+      "editable": true,
+      "name": "s07_body_source",
+      "position": {
+        "left": 85.44,
+        "top": 489.6,
+        "width": 508.8,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Source: Model contract / Princeton",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Source: Model contract / Princeton",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source: Model contract / Princeton",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/kzmdova1",
+      "editable": true,
+      "name": "s07_body_page",
+      "position": {
+        "left": 835.2,
+        "top": 489.6,
+        "width": 41.28,
+        "height": 24.96
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "07",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "07",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "bold": false,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "07",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "bold": false,
+              "alignment": "right",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/25ojml43",
+      "editable": true,
+      "name": "s07_body_model_head",
+      "position": {
+        "left": 85.44,
+        "top": 175.68,
+        "width": 374.4,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Mô hình đồ thị",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mô hình đồ thị",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mô hình đồ thị",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/p8fih03e",
+      "editable": true,
+      "name": "s07_body_model_equation",
+      "position": {
+        "left": 85.44,
+        "top": 230.4,
+        "width": 364.8,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "G = (V,E)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "G = (V,E)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/f2d0b6lc",
+      "editable": true,
+      "name": "s07_body_vertex_symbol",
+      "position": {
+        "left": 85.44,
+        "top": 292.8,
+        "width": 43.2,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "V",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "V",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/id4ju1oz",
+      "editable": true,
+      "name": "s07_body_vertex_definition",
+      "position": {
+        "left": 148.8,
+        "top": 292.8,
+        "width": 316.8,
+        "height": 49.92
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Tập đỉnh: mỗi người là một đỉnh,\nnhận diện bằng ID duy nhất.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tập đỉnh: mỗi người là một đỉnh,",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tập đỉnh: mỗi người là một đỉnh,",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "nhận diện bằng ID duy nhất.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "nhận diện bằng ID duy nhất.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/jedkn654",
+      "editable": true,
+      "name": "s07_body_edge_symbol",
+      "position": {
+        "left": 85.44,
+        "top": 362.88,
+        "width": 43.2,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "E",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "E",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/50v2pgna",
+      "editable": true,
+      "name": "s07_body_edge_definition",
+      "position": {
+        "left": 148.8,
+        "top": 362.88,
+        "width": 316.8,
+        "height": 28.8
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Tập cạnh ghi những cặp có thứ tự.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tập cạnh ghi những cặp có thứ tự.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tập cạnh ghi những cặp có thứ tự.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/q143ylov",
+      "editable": true,
+      "name": "s07_body_edge_pair",
+      "position": {
+        "left": 148.8,
+        "top": 397.44,
+        "width": 100.8,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "(p,c)",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "(p,c)",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/s3ml0v61",
+      "editable": true,
+      "name": "s07_body_edge_pair_meaning",
+      "position": {
+        "left": 261.12,
+        "top": 402.24,
+        "width": 213.12,
+        "height": 28.8
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "cha/mẹ trước, con sau",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "cha/mẹ trước, con sau",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "cha/mẹ trước, con sau",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/d4f2t0nm",
+      "editable": true,
+      "name": "s07_body_gender_attribute",
+      "position": {
+        "left": 85.44,
+        "top": 456,
+        "width": 393.6,
+        "height": 26.88
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Gender là thuộc tính của người.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Gender là thuộc tính của người.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Gender là thuộc tính của người.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/e5o32lor",
+      "editable": true,
+      "name": "s07_body_direction_head",
+      "position": {
+        "left": 518.4,
+        "top": 175.68,
+        "width": 364.8,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Ý nghĩa hướng cạnh",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Prata",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ý nghĩa hướng cạnh",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Prata",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ý nghĩa hướng cạnh",
+              "anchor": 2,
+              "fontSize": 26.67,
+              "typeface": "Prata",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/f6xkvq5c",
+      "editable": true,
+      "name": "s07_body_direction_equation",
+      "position": {
+        "left": 518.4,
+        "top": 230.4,
+        "width": 350.4,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "p→c",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "p→c",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ozq5szq9",
+      "editable": true,
+      "name": "s07_body_direction_reason",
+      "position": {
+        "left": 518.4,
+        "top": 290.88,
+        "width": 355.2,
+        "height": 49.92
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Cha/mẹ ở đầu cạnh; con ở cuối.\nĐảo chiều sẽ đổi nghĩa quan hệ.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cha/mẹ ở đầu cạnh; con ở cuối.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cha/mẹ ở đầu cạnh; con ở cuối.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "Đảo chiều sẽ đổi nghĩa quan hệ.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Đảo chiều sẽ đổi nghĩa quan hệ.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/nyh4jupo",
+      "editable": true,
+      "name": "s07_body_path_equation",
+      "position": {
+        "left": 518.4,
+        "top": 362.88,
+        "width": 350.4,
+        "height": 43.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "A→C→E",
+      "style": {
+        "anchor": 2,
+        "fontSize": 26.67,
+        "typeface": "Cambria Math",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A→C→E",
+          "style": {
+            "fontSize": 26.67,
+            "typeface": "Cambria Math",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/x4j6p47q",
+      "editable": true,
+      "name": "s07_body_path_conclusion",
+      "position": {
+        "left": 518.4,
+        "top": 414.72,
+        "width": 355.2,
+        "height": 28.8
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "A là tổ tiên của E qua C.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A là tổ tiên của E qua C.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "A là tổ tiên của E qua C.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/c3a5wzq5",
+      "editable": true,
+      "name": "s07_body_upward_conclusion",
+      "position": {
+        "left": 518.4,
+        "top": 451.2,
+        "width": 355.2,
+        "height": 38.4
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Đi lên đọc ngược chiều cạnh lưu;\nkhông đảo dữ liệu.",
+      "style": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Roboto",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Đi lên đọc ngược chiều cạnh lưu;",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Đi lên đọc ngược chiều cạnh lưu;",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        },
+        {
+          "index": 2,
+          "text": "không đảo dữ liệu.",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Roboto",
+            "color": "#000000",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "không đảo dữ liệu.",
+              "anchor": 2,
+              "fontSize": 16,
+              "typeface": "Roboto",
+              "color": "#000000",
+              "alignment": "left",
+              "verticalAlignment": "middle",
+              "wrap": "none",
+              "autoFit": "none",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "lineSpacingPercent": 100000
+        }
+      ]
+    }
+  ]
+}

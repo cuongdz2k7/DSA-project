@@ -1,0 +1,247 @@
+[
+  {
+    "index": 1,
+    "id": "chapter-introduction",
+    "title": "Gia phả và những câu hỏi"
+  },
+  {
+    "index": 2,
+    "id": "fg-motivation",
+    "title": "Một gia đình, nhiều thế hệ. Làm sao đọc được các mối quan hệ?"
+  },
+  {
+    "index": 3,
+    "id": "fg-multihop",
+    "title": "Ba bản ghi trực tiếp, một quan hệ nhiều đời."
+  },
+  {
+    "index": 4,
+    "id": "fg-input",
+    "title": "Người trong gia đình, quan hệ đã biết và điều muốn hỏi."
+  },
+  {
+    "index": 5,
+    "id": "fg-family-query",
+    "title": "Chọn Minh, rồi chọn phần gia đình muốn xem."
+  },
+  {
+    "index": 6,
+    "id": "fg-common-query",
+    "title": "Minh và An có chung ông bà trong ba đời không?"
+  },
+  {
+    "index": 7,
+    "id": "chapter-graph-model",
+    "title": "Từ quan hệ đến đồ thị"
+  },
+  {
+    "index": 8,
+    "id": "fg-model",
+    "title": "Ánh xạ dữ liệu thành G = (V, E)"
+  },
+  {
+    "index": 9,
+    "id": "fg-dag",
+    "title": "Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình"
+  },
+  {
+    "index": 10,
+    "id": "chapter-input-validation",
+    "title": "Từ văn bản đến dữ liệu đã kiểm chứng"
+  },
+  {
+    "index": 11,
+    "id": "input-pipeline-overview",
+    "title": "Một pipeline. Hai nhánh dừng. Một đầu ra hợp lệ."
+  },
+  {
+    "index": 12,
+    "id": "input-parse-structure",
+    "title": "Theo một input qua từng gate kiểm tra."
+  },
+  {
+    "index": 13,
+    "id": "input-parent-gender-validation",
+    "title": "Cùng một người con: ghi nhớ phụ huynh theo giới tính."
+  },
+  {
+    "index": 14,
+    "id": "chapter-cycle-detection",
+    "title": "DFS giữ đường đang đi để tìm chu trình"
+  },
+  {
+    "id": "dfs-three-states",
+    "title": "DFS phát hiện chu trình qua một cạnh quay lại đường đang duyệt",
+    "index": 15
+  },
+  {
+    "index": 16,
+    "id": "dfs-trace-cycle",
+    "title": "Theo đường DFS: hoàn tất hoặc tìm được chu trình."
+  },
+  {
+    "id": "dfs-cycle-witness",
+    "title": "Lấy đúng đoạn khép vòng, giữ A ở ngoài chu trình.",
+    "index": 17
+  },
+  {
+    "id": "dfs-complexity",
+    "title": "Mỗi đỉnh khám phá một lần, mỗi cạnh xét nhiều nhất một lần.",
+    "index": 18
+  },
+  {
+    "index": 19,
+    "id": "chapter-kahn",
+    "title": "Sắp xếp theo ràng buộc cha mẹ trước con"
+  },
+  {
+    "index": 20,
+    "id": "kahn-motivation",
+    "title": "Đưa cha mẹ lên trên con để đọc gia phả qua nhiều thế hệ."
+  },
+  {
+    "index": 21,
+    "id": "topo-definition",
+    "title": "Topo giữ ràng buộc: cha mẹ đứng trước con."
+  },
+  {
+    "index": 22,
+    "id": "kahn-preparation",
+    "title": "Khi không còn cạnh đi vào, một người đã sẵn sàng."
+  },
+  {
+    "index": 23,
+    "id": "kahn-explainer",
+    "title": "Chọn người sẵn sàng, cập nhật những người con."
+  },
+  {
+    "index": 24,
+    "id": "kahn-trace",
+    "title": "Theo Kahn trên đồ thị rải tự do."
+  },
+  {
+    "index": 25,
+    "id": "kahn-complexity",
+    "title": "Chi phí tăng theo số đỉnh và số cạnh."
+  },
+  {
+    "index": 26,
+    "id": "chapter-family-tree",
+    "title": "Từ thứ tự topo đến các tầng quan hệ"
+  },
+  {
+    "index": 27,
+    "id": "family-pipeline-overview",
+    "title": "Mỗi bước bổ sung một loại thông tin."
+  },
+  {
+    "index": 28,
+    "id": "family-builder-method",
+    "title": "Tính tập mức của cha/mẹ từ các con trực tiếp"
+  },
+  {
+    "index": 29,
+    "id": "family-dp-order",
+    "title": "Cập nhật L(v) trên mỗi cạnh"
+  },
+  {
+    "index": 30,
+    "id": "family-builder-trace",
+    "title": "Theo dải topo, truyền và hoàn tất từng tập mức."
+  },
+  {
+    "index": 31,
+    "id": "family-label-rules",
+    "title": "Mỗi mức và giới tính xác định một nhãn."
+  },
+  {
+    "index": 32,
+    "id": "kahn-family-tree",
+    "title": "Mức xa nhất quyết định tầng; mọi nhãn vẫn còn."
+  },
+  {
+    "index": 33,
+    "id": "chapter-relationship-bfs",
+    "title": "Tổ tiên chung và bằng chứng"
+  },
+  {
+    "index": 34,
+    "id": "relationship-input-output",
+    "title": "Nhận FamilyGraph và hai ID, trả tổ tiên chung cùng các path."
+  },
+  {
+    "index": 35,
+    "id": "relationship-path-idea",
+    "title": "ancestorPaths lưu gì?"
+  },
+  {
+    "index": 36,
+    "id": "relationship-project-flow",
+    "title": "Từ FamilyGraph đến RelationshipResult"
+  },
+  {
+    "index": 37,
+    "id": "relationship-bfs-trace",
+    "title": "Chạy BFS từ từng nguồn."
+  },
+  {
+    "index": 38,
+    "id": "relationship-ancestor-sets",
+    "title": "Từ ancestorPaths đến tập A(s)"
+  },
+  {
+    "index": 39,
+    "id": "relationship-intersection",
+    "title": "Lấy giao để xác định tổ tiên chung"
+  },
+  {
+    "index": 40,
+    "id": "relationship-evidence-trace",
+    "title": "Ghép hai path tại cùng một tổ tiên"
+  },
+  {
+    "index": 41,
+    "id": "relationship-complexity",
+    "title": "Thời gian của bộ kiểm tra quan hệ"
+  },
+  {
+    "index": 42,
+    "id": "relationship-memory",
+    "title": "Bộ nhớ và ví dụ anh chị em ruột"
+  },
+  {
+    "index": 43,
+    "id": "chapter-query-outlook",
+    "title": "Khi dữ liệu gia phả lớn dần"
+  },
+  {
+    "index": 44,
+    "id": "query-limitations",
+    "title": "Truy vấn vài đời vẫn phải tải cả đồ thị"
+  },
+  {
+    "index": 45,
+    "id": "query-database-schema",
+    "title": "Cơ sở dữ liệu lưu người và quan hệ như thế nào?"
+  },
+  {
+    "index": 46,
+    "id": "query-recursive-sql",
+    "title": "Kỹ thuật truy vấn Recursive CTE"
+  },
+  {
+    "index": 47,
+    "id": "query-round-trips",
+    "title": "Giảm số lượt gọi qua mạng"
+  },
+  {
+    "index": 48,
+    "id": "query-subgraph-cost",
+    "title": "Chi phí xử lý theo kích thước đồ thị con"
+  },
+  {
+    "index": 49,
+    "id": "closing-thanks",
+    "title": "Cảm ơn đã lắng nghe"
+  }
+]

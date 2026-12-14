@@ -1,0 +1,79 @@
+{
+  "template": "xhs-white-editorial",
+  "theme": "rainbow-gradient",
+  "skill": "html-ppt",
+  "skillLicense": "MIT",
+  "katex": {
+    "version": "0.16.22",
+    "source": "https://www.npmjs.com/package/katex/v/0.16.22",
+    "archiveSHA256": "e9e0d167db3175481cbadaff38e8d90b130f6a3ddb451a47e43c577fd511f365"
+  },
+  "inter": {
+    "version": "5.2.5",
+    "source": "https://www.npmjs.com/package/@fontsource/inter/v/5.2.5",
+    "archiveSHA256": "7a28955ae798992b00a9f86cfff20a191f0a740128612f33798704dd17e78395"
+  },
+  "backup": {
+    "file": "template-original.html",
+    "sha256": "29fbb21d60e6c6139922847be28438a4e3a8b285cb6051cd283d0ac11ef7a52c"
+  },
+  "assets": [
+    {
+      "source": ".agents/skills/html-ppt/assets/base.css",
+      "file": "assets/base.css",
+      "sha256": "44b503adf2c78b964d38cab085d2aa8983558f63b5084466a20666d00e710350",
+      "unchanged": true
+    },
+    {
+      "source": ".agents/skills/html-ppt/assets/runtime.js",
+      "file": "assets/runtime.js",
+      "sha256": "9cac2dba2f601e1dcf567b647a315c988d399d881222c5d79829dee8d06aefc2",
+      "unchanged": true
+    },
+    {
+      "source": ".agents/skills/html-ppt/assets/themes/rainbow-gradient.css",
+      "file": "assets/rainbow-gradient.css",
+      "sha256": "2f8663304651dcee6db74e2a8d583e6ea8c32046d05a62c1b19cb7f0684e5d64",
+      "unchanged": true
+    },
+    {
+      "source": ".agents/skills/html-ppt/assets/animations/animations.css",
+      "file": "assets/animations.css",
+      "sha256": "2e04ae6f58c57fb88fb9ba3d945fe1d99941ba1b456f9e3606e1bfb8286b9c5e",
+      "unchanged": true
+    },
+    {
+      "source": ".agents/skills/html-ppt/templates/full-decks/xhs-white-editorial/style.css",
+      "file": "assets/template.css",
+      "sha256": "9756bc684055b386877cfc2391e8c216ac50ee602b5ca887b3479c6b5de34e38",
+      "unchanged": true
+    }
+  ],
+  "projectRevision": "motion-2026-10-22",
+  "projectFiles": [
+    {
+      "file": "index.html",
+      "sha256": "9087b62534cd9c7451c4104d4e65c6483c416abdb067aa61d8041cbdddae726c"
+    },
+    {
+      "file": "presentation.js",
+      "sha256": "d43bfd850df4e7dc744cf9ad21a5333433d91a4314921fb1e585e69d72e4c7c7"
+    },
+    {
+      "file": "motion.js",
+      "sha256": "fc09afe87bc1c198a12ba5d8dec8e9f5adefec054d0399f2e25c50c12a1c2f4b"
+    },
+    {
+      "file": "styles/motion.css",
+      "sha256": "108ee5141ab164d5e548257d7de54badd8044021b82717f8fbc1b96387679b45"
+    },
+    {
+      "file": "shell.html",
+      "sha256": "ec62661872f9ae8595da2bebf30f7058c5b65c2bf406a0435b28d754d8602275"
+    },
+    {
+      "file": "slides-manifest.json",
+      "sha256": "469f50e4f55139f739eaba838209c40b574d15885851f97a005d37bade334aeb"
+    }
+  ]
+}

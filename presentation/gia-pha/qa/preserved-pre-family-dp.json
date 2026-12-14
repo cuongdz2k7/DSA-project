@@ -1,0 +1,236 @@
+[
+  {
+    "index": 1,
+    "id": "fg-motivation",
+    "title": "Lưu quan hệ trực tiếp. Trả lời câu hỏi nhiều đời.",
+    "sha256": "cd26500a310fdebc66ff54f897a4418ec62af7290e4f8bb43ed90469be200cc2"
+  },
+  {
+    "index": 2,
+    "id": "fg-multihop",
+    "title": "Quan hệ xa nằm trong chuỗi quan hệ trực tiếp",
+    "sha256": "34892779ad19a05186c68f8f5450711eaa6ce8f2036b4023401913c21ef01422"
+  },
+  {
+    "index": 3,
+    "id": "fg-input",
+    "title": "Một lần xử lý: người, quan hệ và một truy vấn",
+    "sha256": "f3db3159da3d052bd2c84b596327f1bb055958257df26d5ab373d36912bf3c55"
+  },
+  {
+    "index": 4,
+    "id": "fg-family-query",
+    "title": "Chọn người trung tâm. Lấy đúng vùng cần xem.",
+    "sha256": "e06d251cd7b618f821ab047c26639f1ce5d1afb4ea1ee0711e5f1b9f175aa8da"
+  },
+  {
+    "index": 5,
+    "id": "fg-common-query",
+    "title": "Ba đời: bản thân, cha/mẹ, ông/bà",
+    "sha256": "ce52cc5e539a8289986ca0e30a6adf1b289a1740d5369ab9932df09d722313d0"
+  },
+  {
+    "index": 6,
+    "id": "chapter-graph-model",
+    "title": "Từ quan hệ đến đồ thị",
+    "sha256": "b6b38f72f72dc859995550074c8ba9369110946ce61733dd820d9a4adfa9f602"
+  },
+  {
+    "index": 7,
+    "id": "fg-model",
+    "title": "Ánh xạ dữ liệu thành G = (V, E)",
+    "sha256": "434d898854ed1c375b8c16570b5a3566f8830f63f3f588533deea8f4b8bb1f6f"
+  },
+  {
+    "index": 8,
+    "id": "fg-direction",
+    "title": "Một cạnh. Hai hướng truy cập khác nhau.",
+    "sha256": "ea5f83c24c3e78ad25cbf1ff6ef83ad2681514d61da965e6361b7d0c7775b7e1"
+  },
+  {
+    "index": 9,
+    "id": "fg-dag",
+    "title": "Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình",
+    "sha256": "0fffc56c11e740e6d092f4ad4ed3452bf385babcc88c8c95ae067bd546c38176"
+  },
+  {
+    "index": 10,
+    "id": "fg-not-tree",
+    "title": "Giữ một người một lần. Giữ mọi liên kết thực sự có.",
+    "sha256": "9c93d8bcaa9ac6714484db2655e47c5e2d6b7a8f6d4091f3346591c8c1129ae9"
+  },
+  {
+    "index": 11,
+    "id": "fg-adjacency",
+    "title": "Muốn tìm con của p? Đọc children[p].",
+    "sha256": "c29b380d9524bd7367cf1d29dbdc09c3aa24145f98bbfffd028ad5991703f690"
+  },
+  {
+    "index": 12,
+    "id": "fg-reverse-adjacency",
+    "title": "Muốn tìm phụ huynh của c? Đọc parents[c].",
+    "sha256": "db1b31129d7f38658765e834236abcf3b959e1f526ad3f70075e39f2600f8abf"
+  },
+  {
+    "index": 13,
+    "id": "fg-memory",
+    "title": "Lưu theo số người và số quan hệ: O(|V| + |E|)",
+    "sha256": "c3efcf261b2e1d7072df5b35ffb24b79c6679af0b6cd292ed4584c28e5dbcd57"
+  },
+  {
+    "index": 14,
+    "id": "fg-ready",
+    "title": "Mô hình thống nhất. Hai hướng truy vấn rõ ràng.",
+    "sha256": "934a2194e29a5ad4ddb0bdd1305b8f010fd40768d4aac80876d9b6af9dd75db6"
+  },
+  {
+    "index": 15,
+    "id": "chapter-input-validation",
+    "title": "Từ văn bản đến dữ liệu đã kiểm chứng",
+    "sha256": "e06ea301313dbdd2799d927deb52d55d96ff17e437409bd66bdae8be779c8b36"
+  },
+  {
+    "index": 16,
+    "id": "input-pipeline-overview",
+    "title": "Một pipeline. Hai nhánh dừng. Một đầu ra hợp lệ.",
+    "sha256": "15ab2a9e8f12b9258d4a968b634971df324aa74a6cf46eca0b2188d91d378858"
+  },
+  {
+    "index": 17,
+    "id": "input-parse-structure",
+    "title": "Theo một input qua từng gate kiểm tra.",
+    "sha256": "295afe025c9c620d6d667d93de45db36c763ee39e686cf227f2f849c6e2ef0a5"
+  },
+  {
+    "index": 18,
+    "id": "input-parent-gender-validation",
+    "title": "Cùng một người con: ghi nhớ phụ huynh theo giới tính.",
+    "sha256": "6e95cefa1c050bd6aa7c5e6566c9a84b1e9ef25133416b64518b0d4d0fec0ea2"
+  },
+  {
+    "index": 19,
+    "id": "input-normalize-model",
+    "title": "Dữ liệu đã hợp lệ → model sẵn sàng cho thuật toán.",
+    "sha256": "2895e25b702c363d879b43db8de9e8b46e16b2e536fa4f42d93be4634abd8b98"
+  },
+  {
+    "index": 20,
+    "id": "chapter-cycle-detection",
+    "title": "DFS giữ đường đang đi để tìm chu trình",
+    "sha256": "d8c4f3d81614655465de67884f94965b1ce19e59b96006d161d3125965c99890"
+  },
+  {
+    "id": "dfs-three-states",
+    "title": "Duyệt từng cạnh, quyết định theo trạng thái đỉnh đích.",
+    "index": 21,
+    "sha256": "141e6401be601e076528058837687a7aafd7c1a2def5d8931fec9f7e91b99e42"
+  },
+  {
+    "index": 22,
+    "id": "dfs-trace-cycle",
+    "title": "Theo đường DFS: hoàn tất hoặc tìm được chu trình.",
+    "sha256": "6e1890a83f741806d78d8ecf75b982775717a1d37f52a4af3cd9257b1b5d3348"
+  },
+  {
+    "id": "dfs-visited-proof",
+    "title": "VISITED cho phép dùng lại phần đã kiểm tra.",
+    "index": 23,
+    "sha256": "c5135429ee3b567e28d4718c3180632ee775990aaae2971014d08c458b248a8d"
+  },
+  {
+    "id": "dfs-cycle-witness",
+    "title": "Lấy đúng đoạn khép vòng, giữ A ở ngoài chu trình.",
+    "index": 24,
+    "sha256": "aca9544eb68c45ce07016ef459781ab95afc8234b68a1e56c7f8ed8812031d9f"
+  },
+  {
+    "id": "dfs-complexity",
+    "title": "Mỗi đỉnh khám phá một lần, mỗi cạnh xét nhiều nhất một lần.",
+    "index": 25,
+    "sha256": "a32b7f50bc64a2c68c6ef88630866d9b9fe6171afdf9b918fa11d9f3f8acfac2"
+  },
+  {
+    "index": 26,
+    "id": "chapter-kahn",
+    "title": "Sắp xếp theo ràng buộc cha mẹ trước con",
+    "sha256": "d21acbacf3937e7aefb2e1139a3c5f9b0a27fe8c5f80a05fce246ae723d607e2"
+  },
+  {
+    "index": 27,
+    "id": "kahn-motivation",
+    "title": "Đưa cha mẹ lên trên con để đọc gia phả qua nhiều thế hệ.",
+    "sha256": "eb69a0fbcadd944d65bcecd90259ff8b665abed62543be9f93590b0dfe805b85"
+  },
+  {
+    "index": 28,
+    "id": "topo-definition",
+    "title": "Topo giữ ràng buộc: cha mẹ đứng trước con.",
+    "sha256": "405f2a9b5cdeb60208abd5bc172cba8c3f5c038be63f0d9caa892545a63cbea6"
+  },
+  {
+    "index": 29,
+    "id": "kahn-preparation",
+    "title": "Khi không còn cạnh đi vào, một người đã sẵn sàng.",
+    "sha256": "68aad45aaf7a0a325f19961d420219cfa103b6af6f222d41a9b092d79ae1e2b7"
+  },
+  {
+    "index": 30,
+    "id": "kahn-explainer",
+    "title": "Chọn người sẵn sàng, cập nhật những người con.",
+    "sha256": "709a9ffda21c0619615168128559e34af7413f8ca2ac35df6e3eac2c557618d6"
+  },
+  {
+    "index": 31,
+    "id": "kahn-trace",
+    "title": "Theo Kahn trên đồ thị rải tự do.",
+    "sha256": "e1f04a659784df061490f02eec1d826a816edde6ccbf23a3a4b515b909dd76f3"
+  },
+  {
+    "index": 32,
+    "id": "kahn-complexity",
+    "title": "Chi phí tăng theo số đỉnh và số cạnh.",
+    "sha256": "60c173f180a81ec5574fd6bc339555fa39eca1855486391c2e1736b0be7d5e0d"
+  },
+  {
+    "index": 33,
+    "id": "chapter-family-tree",
+    "title": "Từ thứ tự topo đến các tầng quan hệ",
+    "sha256": "d4e32bbe9606f1a2ee26733bca92069fc4e49cc806f5bd659c1273d952c0ab57"
+  },
+  {
+    "index": 34,
+    "id": "family-pipeline-overview",
+    "title": "Mỗi bước bổ sung một loại thông tin.",
+    "sha256": "63d82624607156ed6e0e3f03f0019b767f665aa04d6eb569e9ad16362736401e"
+  },
+  {
+    "index": 35,
+    "id": "family-builder-method",
+    "title": "Duyệt theo cả người và mức quan hệ.",
+    "sha256": "c9f09f3baf8ba17537934f79780a86cf946eec5e9e5726e2c536208f43757db1"
+  },
+  {
+    "index": 36,
+    "id": "family-builder-trace",
+    "title": "Cùng một người, nhiều mức vẫn được giữ.",
+    "sha256": "da4c846df12ba84be9704a6627664ebb0eddda5b3bf86df1d6ec4937e92df137"
+  },
+  {
+    "index": 37,
+    "id": "family-label-rules",
+    "title": "Mỗi mức và giới tính xác định một nhãn.",
+    "sha256": "a75ab1f67e7e94c47b349ea54455b83de060d0d56583f14e91d783d15f1f6dd6"
+  },
+  {
+    "index": 38,
+    "id": "family-label-trace",
+    "title": "Giữ một người, gắn đủ các quan hệ.",
+    "sha256": "b513676096c97ea62d3c0934a4eba97fe02fbcd22bb32a1473c0bed45158b7a4"
+  },
+  {
+    "index": 39,
+    "id": "kahn-family-tree",
+    "title": "Mức xa nhất quyết định tầng; mọi nhãn vẫn còn.",
+    "sha256": "9dd06e245f530a58a16ffc8941ae9afb7ad6d9fbb53440d1ccf6a6e24ad3f544"
+  }
+]

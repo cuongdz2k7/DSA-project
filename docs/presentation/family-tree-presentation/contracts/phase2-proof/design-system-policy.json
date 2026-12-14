@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "status": "approved user direction; proof under review",
+  "identity": "Technical Editorial Minimalism",
+  "base": {
+    "background": "FFFFFF",
+    "text": "000000",
+    "muted_accent": "A1A8C0",
+    "soft_surface": "E1E5EE"
+  },
+  "semantic": {
+    "active": {
+      "fill": "BFD3FF",
+      "stroke": "4F7EDC",
+      "label": "Đang xét"
+    },
+    "error": {
+      "fill": "F4C1BF",
+      "stroke": "D46A63",
+      "label": "Lỗi"
+    },
+    "unvisited": {
+      "fill": "F2D78C",
+      "stroke": "C89A2D",
+      "label": "Chưa thăm"
+    },
+    "visited": {
+      "fill": "DADDE7",
+      "stroke": "8C93AA",
+      "label": "Đã thăm"
+    },
+    "result": {
+      "fill": "C7DFC4",
+      "stroke": "6FA36A",
+      "label": "Kết quả"
+    }
+  },
+  "neutral_graph_stroke": "5F6980",
+  "typography": {
+    "title": {
+      "family": "Prata",
+      "pt": 30
+    },
+    "body": {
+      "family": "Roboto",
+      "pt": 12
+    },
+    "graph": {
+      "family": "Roboto",
+      "pt": 12
+    },
+    "trace": {
+      "family": "Roboto",
+      "pt": 12
+    },
+    "pseudocode": {
+      "family": "Consolas",
+      "pt": 14
+    }
+  },
+  "approved_graph_trace_exceptions": [],
+  "sizing": {
+    "method": "measured text padded rectangle circumscribed by circle",
+    "font_measurement": "actual installed/embedded font via skia-canvas",
+    "padding_px": 8,
+    "rounding_safety_px": 2,
+    "label_policy": "Use a stable short ID when required circle exceeds allocated label budget; preserve full name in key/notes; never shrink font"
+  },
+  "implementation_units": {
+    "px_per_in": 96,
+    "px_per_pt": 1.3333333333333333
+  },
+  "proof_scope": {
+    "slides": 4,
+    "synthetic_data": true,
+    "animations": "static proof frames only; no project-wide animation policy inferred"
+  },
+  "machine_checks": [
+    "semantic_pair",
+    "graph_circle",
+    "graph_trace_12pt",
+    "pseudocode_14pt",
+    "safe_circle_text_corners",
+    "stable_node_coordinates",
+    "attached_connector_identity",
+    "fixture_edges",
+    "native_table_chart",
+    "no_graph_effects",
+    "no_autofit_shrink",
+    "source_hash",
+    "profile_schema"
+  ],
+  "manual_checks": [
+    "Vietnamese appearance in final render",
+    "perceptual density and hierarchy",
+    "connector readability",
+    "PowerPoint edit/drag/save/reopen",
+    "semantic meaning on future actual data",
+    "14pt exception rationale approval"
+  ]
+}

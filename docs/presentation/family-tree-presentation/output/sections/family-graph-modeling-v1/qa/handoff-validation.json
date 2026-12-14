@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "markdownLinksChecked": 49,
+  "brokenLinks": [],
+  "jsonFilesParsed": 21,
+  "publicPptxMatchesFinalizerHash": true,
+  "all24PublicPNGsMatchInspectedFinalRenders": true,
+  "protectedInputsStillMatchBaseline": true,
+  "noGlobalFinalDeckOverwritten": true,
+  "filesInManifest": 74,
+  "pptxSha256": "85dd9acb0b64ebb9eb635c838ef6c0bef60b7311d2caf5a851b694b69f6094f4"
+}

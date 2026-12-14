@@ -1,0 +1,31 @@
+{
+  "method": "sRGB relative luminance",
+  "textPairs": [
+    {
+      "text": "000000",
+      "surface": "FFFFFF",
+      "ratio": 21.0
+    },
+    {
+      "text": "000000",
+      "surface": "E1E5EE",
+      "ratio": 16.64
+    },
+    {
+      "text": "000000",
+      "surface": "BFD3FF",
+      "ratio": 13.98
+    },
+    {
+      "text": "000000",
+      "surface": "C7DFC4",
+      "ratio": 14.78
+    },
+    {
+      "text": "000000",
+      "surface": "F4C1BF",
+      "ratio": 13.23
+    }
+  ],
+  "minimum": 13.23
+}

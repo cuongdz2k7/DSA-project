@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "date": "2026-10-22",
+  "project_root": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation",
+  "preserved_original_files": 4343,
+  "original_file_count": 4343,
+  "template_sha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9",
+  "json_files_parsed": 64,
+  "analysis_semantic_comparison": [
+    {
+      "file": "resolved_manifest.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "template_catalog.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "template_layout.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "content_layout_catalog.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "content_layout.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "archetypes.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "slides_manifest.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "slide_analysis.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "design-profile.json",
+      "non_path_data_unchanged": true
+    },
+    {
+      "file": "pptx-evidence.json",
+      "non_path_data_unchanged": true
+    }
+  ],
+  "package": {
+    "source_slides": 52,
+    "base_slides": 0,
+    "base_masters": 2,
+    "base_layouts": 33,
+    "source_crc_error": null,
+    "base_crc_error": null,
+    "design_xml_parts_semantically_preserved": true,
+    "missing_relationship_targets": []
+  },
+  "source_screenshots": 52,
+  "icons_xml": 675,
+  "markdown_links_checked": 29,
+  "preflight_ok": true,
+  "preflight_warning_count": 1,
+  "phase2_ruleset_created": false,
+  "slides_created": false,
+  "historical_paths": "Retained only as provenance in immutable snapshots, raw extraction and migration logs; runtime cache is preserved opaque.",
+  "errors": []
+}

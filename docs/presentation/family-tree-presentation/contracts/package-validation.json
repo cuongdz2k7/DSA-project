@@ -1,0 +1,27 @@
+{
+  "source_sha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9",
+  "base_sha256": "57fdf5c36b5a45ebc1073485283c696fb9d0e9f8c7660824108dda12d1a55102",
+  "source_zip_crc_error": null,
+  "base_zip_crc_error": null,
+  "base_slides": 0,
+  "source_slides": 52,
+  "base_masters": 2,
+  "base_layouts_all_masters": 33,
+  "source_layouts_all_masters": 33,
+  "missing_internal_relationship_targets": [],
+  "semantic_xml_preservation": {
+    "ppt/slideMasters/": {
+      "count": 2,
+      "equal": true
+    },
+    "ppt/slideLayouts/": {
+      "count": 33,
+      "equal": true
+    },
+    "ppt/theme/": {
+      "count": 3,
+      "equal": true
+    }
+  },
+  "powerpoint_application_open_test": "not_performed; Microsoft PowerPoint unavailable"
+}

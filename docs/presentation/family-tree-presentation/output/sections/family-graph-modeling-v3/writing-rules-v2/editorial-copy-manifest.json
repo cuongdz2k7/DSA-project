@@ -1,0 +1,765 @@
+{
+  "source": "docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v3\\writing-test-v1\\family-graph-modeling-writing-test-v1.pptx",
+  "output": "docs\\presentation\\family-tree-presentation\\output\\sections\\family-graph-modeling-v3\\writing-rules-v2\\presentation-writing-rules-v2.pptx",
+  "source_sha256": "0617baa5181d65c171e2bc96b36b25b1174254566f0f180a04d42c905cc03d00",
+  "output_sha256": "99579081a1ec0eb7ac09928d3315f0b720af816fbe4ef78882b9a4f62abe425b",
+  "edited_slide_count": 14,
+  "edited_shape_count": 67,
+  "edits": [
+    {
+      "slide": 2,
+      "shape": "s02_title",
+      "before": [
+        "Một mô hình phục vụ hai yêu cầu"
+      ],
+      "after": [
+        "Hai truy vấn dùng chung một mô hình"
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": "s02_body_prompt",
+      "before": [
+        "Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project."
+      ],
+      "after": [
+        "Từ bản ghi gia phả, project xây dựng mô hình quan hệ để truy xuất trong phạm vi yêu cầu."
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": "s02_body_family",
+      "before": [
+        "Xác định những người và quan hệ",
+        "thuộc nhánh, hướng và số đời yêu cầu.",
+        "Kết quả dùng để trình bày gia phả."
+      ],
+      "after": [
+        "Tìm người và quan hệ thuộc nhánh",
+        "theo hướng và số đời yêu cầu.",
+        "Dùng kết quả để trình bày gia phả."
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": "s02_body_marriage",
+      "before": [
+        "Xét cặp người theo tiêu chí tổ tiên chung",
+        "trong ba đời của project. Kết luận cần",
+        "các đường quan hệ làm bằng chứng."
+      ],
+      "after": [
+        "Xét cặp người: có tổ tiên chung",
+        "trong ba đời của project.",
+        "Trả kết luận kèm đường đi làm căn cứ."
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": "s02_body_reason",
+      "before": [
+        "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau."
+      ],
+      "after": [
+        "Cả hai truy vấn dùng chung quan hệ cha/mẹ–con, nhưng trả kết quả khác nhau."
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": "s02_body_conclusion",
+      "before": [
+        "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả."
+      ],
+      "after": [
+        "Để chọn mô hình phù hợp, cần xác định dữ liệu đầu vào và kết quả cần trả."
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": "s03_title",
+      "before": [
+        "Input ghi người và quan hệ trực tiếp"
+      ],
+      "after": [
+        "Người và quan hệ trực tiếp trong đầu vào"
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": "s03_body_prompt",
+      "before": [
+        "Dữ liệu giả định A–F được giữ nguyên xuyên suốt phần này."
+      ],
+      "after": [
+        "Ví dụ A–F được giữ nguyên xuyên suốt phần này."
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": "s03_body_reason",
+      "before": [
+        "Cùng ID nối đúng người giữa",
+        "bảng người và bảng quan hệ."
+      ],
+      "after": [
+        "Cùng ID giúp nối đúng người",
+        "giữa các bảng."
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": "s03_body_conclusion",
+      "before": [
+        "C là cha/mẹ của E; chưa phải",
+        "danh sách toàn bộ tổ tiên E."
+      ],
+      "after": [
+        "C là cha/mẹ của E; quan hệ này",
+        "chưa liệt kê toàn bộ tổ tiên của E."
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": "s03_body_isolated",
+      "before": [
+        "F có mặt, chưa có quan hệ ghi nhận."
+      ],
+      "after": [
+        "Chưa có cạnh nào được ghi nhận cho F."
+      ]
+    },
+    {
+      "slide": 4,
+      "shape": "s04_title",
+      "before": [
+        "Output cần kết luận cùng bằng chứng"
+      ],
+      "after": [
+        "Kết quả truy vấn cần kèm bằng chứng"
+      ]
+    },
+    {
+      "slide": 4,
+      "shape": "s04_body_prompt",
+      "before": [
+        "Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận."
+      ],
+      "after": [
+        "Mỗi truy vấn phải xác định phạm vi cần xét, kết quả cần trả và căn cứ giải thích kết luận."
+      ]
+    },
+    {
+      "slide": 4,
+      "shape": "s04_body_reason",
+      "before": [
+        "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra."
+      ],
+      "after": [
+        "Các đường quan hệ cho thấy căn cứ của kết luận."
+      ]
+    },
+    {
+      "slide": 4,
+      "shape": "s04_body_negative",
+      "before": [
+        "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét."
+      ],
+      "after": [
+        "Không tìm thấy: chỉ kết luận chưa phát hiện tổ tiên chung trong dữ liệu và phạm vi đã xét."
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": "s05_body_prompt",
+      "before": [
+        "Muốn tìm đến ông/bà của E phải dùng những quan hệ nào?"
+      ],
+      "after": [
+        "Muốn biết A và B là ông/bà của E, cần nối những quan hệ nào?"
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": "s05_body_reason_head",
+      "before": [
+        "Qua một người trung gian"
+      ],
+      "after": [
+        "Nối quan hệ qua cùng ID C"
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": "s05_body_premise2",
+      "before": [
+        "A và B là cha/mẹ của C.",
+        "Kết hợp qua cùng ID C để nối hai thế hệ."
+      ],
+      "after": [
+        "A và B là cha/mẹ của C.",
+        "Ta nối hai quan hệ tại cùng ID C."
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": "s05_body_bridge",
+      "before": [
+        "Cần một mô hình diễn đạt người và chuỗi quan hệ."
+      ],
+      "after": [
+        "Để suy ra quan hệ gián tiếp, cần nối các quan hệ qua ID chung."
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": "s05_body_conclusion__prose_08",
+      "before": [
+        "Không cần tạo quan hệ trực tiếp mới "
+      ],
+      "after": [
+        "Không cần thêm cạnh trực tiếp mới "
+      ]
+    },
+    {
+      "slide": 6,
+      "shape": "s06_title",
+      "before": [
+        "Cùng dữ liệu được ánh xạ thành graph"
+      ],
+      "after": [
+        "Từ bản ghi sang graph"
+      ]
+    },
+    {
+      "slide": 6,
+      "shape": "s06_body_mapping",
+      "before": [
+        "Graph giữ nguyên dữ liệu ban đầu."
+      ],
+      "after": [
+        "Graph giữ nguyên các quan hệ đã ghi nhận."
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": "s07_title",
+      "before": [
+        "Hướng cạnh giữ ý nghĩa cha/mẹ–con"
+      ],
+      "after": [
+        "Hướng cạnh biểu diễn quan hệ cha/mẹ–con"
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": "s07_body_vertex_definition",
+      "before": [
+        "Tập đỉnh: mỗi người là một đỉnh,",
+        "nhận diện bằng ID duy nhất."
+      ],
+      "after": [
+        "Mỗi người là một đỉnh trong V,",
+        "được nhận diện bằng ID duy nhất."
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": "s07_body_edge_definition",
+      "before": [
+        "Tập cạnh ghi những cặp có thứ tự."
+      ],
+      "after": [
+        "Tập cạnh E chứa các cặp có thứ tự."
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": "s07_body_direction_reason",
+      "before": [
+        "Cha/mẹ ở đầu cạnh; con ở cuối.",
+        "Đảo chiều sẽ đổi nghĩa quan hệ."
+      ],
+      "after": [
+        "Cha/mẹ là điểm đầu; con là điểm cuối.",
+        "Đảo hướng cạnh sẽ đổi nghĩa quan hệ."
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": "s07_body_upward_conclusion",
+      "before": [
+        "Đi lên đọc ngược chiều cạnh lưu;",
+        "không đảo dữ liệu."
+      ],
+      "after": [
+        "Muốn tìm tổ tiên, ta đi ngược",
+        "chiều cạnh lưu; không đổi dữ liệu."
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_title",
+      "before": [
+        "Gia phả chọn đúng người trong phạm vi"
+      ],
+      "after": [
+        "Nhánh tổ tiên của E theo phạm vi truy vấn"
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_prompt",
+      "before": [
+        "Query minh họa: tổ tiên ",
+        "E",
+        ", hướng ",
+        "ANCESTORS",
+        ", ba đời tính cả ",
+        "E",
+        "."
+      ],
+      "after": [
+        "Truy vấn minh họa: tổ tiên của ",
+        "E",
+        ", hướng ",
+        "ANCESTORS",
+        ", ba đời tính cả ",
+        "E",
+        "."
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_result_head",
+      "before": [
+        "Gia phả của E"
+      ],
+      "after": [
+        "Nhánh tổ tiên của E"
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_result",
+      "before": [
+        "Kết quả: E, C, A, B."
+      ],
+      "after": [
+        "Kết quả gồm E, C, A và B."
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_reason",
+      "before": [
+        "Đi lên tối đa 2 cạnh nên tới C, A, B.",
+        "D là con của A/B, không là tổ tiên E."
+      ],
+      "after": [
+        "Đi lên tối đa hai cạnh tới C, A và B.",
+        "D là con của A/B, không phải tổ tiên E."
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_outside",
+      "before": [
+        "F chưa có quan hệ liên quan."
+      ],
+      "after": [
+        "Dữ liệu chưa ghi nhận cạnh nào cho F."
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": "s08_body_conclusion",
+      "before": [
+        "View giữ người, cạnh và nhãn",
+        "đúng phạm vi yêu cầu."
+      ],
+      "after": [
+        "Kết quả giữ đúng người, cạnh",
+        "và nhãn trong phạm vi yêu cầu."
+      ]
+    },
+    {
+      "slide": 9,
+      "shape": "s09_title",
+      "before": [
+        "Bằng chứng dẫn tới kết luận kiểm tra"
+      ],
+      "after": [
+        "Tổ tiên chung là căn cứ kiểm tra cận huyết"
+      ]
+    },
+    {
+      "slide": 9,
+      "shape": "s09_body_prompt",
+      "before": [
+        "Cặp E/D: kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project."
+      ],
+      "after": [
+        "Cặp E/D: project kiểm tra tiêu chí cận huyết trong phạm vi ba đời."
+      ]
+    },
+    {
+      "slide": 9,
+      "shape": "s09_body_direction",
+      "before": [
+        "Đọc ngược chiều cạnh lưu."
+      ],
+      "after": [
+        "Lần ngược chiều các cạnh đã lưu."
+      ]
+    },
+    {
+      "slide": 9,
+      "shape": "s09_body_reason",
+      "before": [
+        "Cả hai cùng tới A/B trong 2 cạnh.",
+        "Bằng chứng thỏa tiêu chí đã đặt."
+      ],
+      "after": [
+        "Từ E và D, ta lần ngược đến A và B",
+        "trong tối đa hai cạnh mỗi người."
+      ]
+    },
+    {
+      "slide": 9,
+      "shape": "s09_body_conclusion",
+      "before": [
+        "Phát hiện theo tiêu chí cận huyết",
+        "trong phạm vi project."
+      ],
+      "after": [
+        "Cặp E/D thỏa tiêu chí cận huyết",
+        "của project trong phạm vi ba đời."
+      ]
+    },
+    {
+      "slide": 10,
+      "shape": "s10_body_reason",
+      "before": [
+        "Một chuỗi con cháu khép kín",
+        "đưa người xuất phát về chính mình:",
+        "người đó là tổ tiên của chính mình."
+      ],
+      "after": [
+        "Chuỗi quan hệ khép kín đưa người",
+        "xuất phát trở lại chính mình;",
+        "người đó thành tổ tiên của chính mình."
+      ]
+    },
+    {
+      "slide": 10,
+      "shape": "s10_body_general",
+      "before": [
+        "Lập luận đúng với mọi chu trình",
+        "có hướng, không chỉ ví dụ này."
+      ],
+      "after": [
+        "Lập luận này áp dụng cho mọi",
+        "chu trình có hướng."
+      ]
+    },
+    {
+      "slide": 10,
+      "shape": "s10_body_definition",
+      "before": [
+        "DAG: graph có hướng không có",
+        "chu trình có hướng."
+      ],
+      "after": [
+        "DAG là graph có hướng",
+        "không chứa chu trình có hướng."
+      ]
+    },
+    {
+      "slide": 10,
+      "shape": "s10_body_conclusion",
+      "before": [
+        "DAG là điều kiện cần, chưa thay",
+        "mọi quy tắc kiểm tra hợp lệ khác."
+      ],
+      "after": [
+        "Không có chu trình là điều kiện cần;",
+        "vẫn phải kiểm tra quy tắc hợp lệ khác."
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_prompt__prose_01",
+      "before": [
+        "Đã bỏ "
+      ],
+      "after": [
+        "Bỏ "
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_prompt__prose_03",
+      "before": [
+        ", trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra."
+      ],
+      "after": [
+        "; graph trở lại đúng năm cạnh ban đầu."
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_tree",
+      "before": [
+        "Tree: mỗi đỉnh khác gốc có",
+        "một cạnh vào, toàn cây liên thông."
+      ],
+      "after": [
+        "Cây có gốc: mỗi đỉnh khác gốc",
+        "có một cạnh vào; toàn cây liên thông."
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_reason",
+      "before": [
+        "C/D có hai cạnh vào; F tách biệt.",
+        "Graph này không thỏa cấu trúc tree."
+      ],
+      "after": [
+        "C và D có hai cạnh đi vào; F",
+        "tách biệt, nên graph này không phải cây."
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_branches",
+      "before": [
+        "Nhiều nhánh riêng nó vẫn có thể là tree."
+      ],
+      "after": [
+        "Mỗi thành phần rời có thể là một cây."
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_undirected__prose_02",
+      "before": [
+        " chỉ là vòng"
+      ],
+      "after": [
+        " tạo thành vòng"
+      ]
+    },
+    {
+      "slide": 11,
+      "shape": "s11_body_undirected__prose_03",
+      "before": [
+        "khi bỏ hướng, không là directed cycle."
+      ],
+      "after": [
+        "nếu bỏ hướng, nhưng không là chu trình có hướng."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_title",
+      "before": [
+        "Mô hình và chỉ mục có vai trò riêng"
+      ],
+      "after": [
+        "Bản ghi, graph và chỉ mục"
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_prompt",
+      "before": [
+        "Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau."
+      ],
+      "after": [
+        "Cùng các quan hệ có thể được tổ chức theo nhiều khóa truy cập."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_records",
+      "before": [
+        "Records"
+      ],
+      "after": [
+        "Bản ghi"
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_records_body",
+      "before": [
+        "Ghi người và từng",
+        "quan hệ trực tiếp."
+      ],
+      "after": [
+        "Lưu thông tin người và",
+        "quan hệ trực tiếp."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_graph_body",
+      "before": [
+        "Graph mô tả người,",
+        "quan hệ và đường đi."
+      ],
+      "after": [
+        "Biểu diễn người,",
+        "quan hệ và đường đi."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_index_body",
+      "before": [
+        "Nhóm cùng tập cạnh để",
+        "phục vụ hướng truy cập."
+      ],
+      "after": [
+        "Nhóm cạnh theo khóa",
+        "để tra cứu theo hướng cần."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_reason",
+      "before": [
+        "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận."
+      ],
+      "after": [
+        "Thay cách nhóm cạnh không làm đổi các quan hệ đã ghi nhận."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_implementation",
+      "before": [
+        "FamilyGraph",
+        " lưu ",
+        "persons",
+        "/",
+        "edges",
+        "; builder dựng map chứa edge objects."
+      ],
+      "after": [
+        "FamilyGraph",
+        " lưu ",
+        "persons",
+        " và ",
+        "edges",
+        "; builder dựng map chứa edge objects."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_pseudocode_caption",
+      "before": [
+        "Giả mã minh họa trên ID; code thật lưu edge objects."
+      ],
+      "after": [
+        "Giả mã nhóm ID; mã nguồn lưu các đối tượng cạnh."
+      ]
+    },
+    {
+      "slide": 12,
+      "shape": "s12_body_conclusion",
+      "before": [
+        "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp."
+      ],
+      "after": [
+        "Chọn khóa theo nhu cầu: lấy con hay tra cha/mẹ trực tiếp."
+      ]
+    },
+    {
+      "slide": 13,
+      "shape": "s13_body_prompt__prose_02",
+      "before": [
+        ": đưa c vào "
+      ],
+      "after": [
+        ": thêm c vào "
+      ]
+    },
+    {
+      "slide": 13,
+      "shape": "s13_body_reason__prose_04",
+      "before": [
+        " cùng vào hàng "
+      ],
+      "after": [
+        " đều được ghi ở hàng "
+      ]
+    },
+    {
+      "slide": 14,
+      "shape": "s14_body_prompt__prose_07",
+      "before": [
+        ". Cạnh dữ liệu giữ nguyên hướng."
+      ],
+      "after": [
+        ". Cạnh trong graph vẫn giữ hướng."
+      ]
+    },
+    {
+      "slide": 14,
+      "shape": "s14_body_rule__prose_02",
+      "before": [
+        ": đưa p vào "
+      ],
+      "after": [
+        ": thêm p vào "
+      ]
+    },
+    {
+      "slide": 15,
+      "shape": "s15_body_prompt",
+      "before": [
+        "Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query."
+      ],
+      "after": [
+        "Chỉ tính bộ nhớ của graph và chỉ mục; không tính mọi đường đi của truy vấn."
+      ]
+    },
+    {
+      "slide": 15,
+      "shape": "s15_body_assumptions",
+      "before": [
+        "Ví dụ: 6 đỉnh, 5 cạnh.",
+        "ID/tham chiếu có kích thước",
+        "hằng số."
+      ],
+      "after": [
+        "Ví dụ: 6 đỉnh, 5 cạnh.",
+        "Giả sử ID và tham chiếu",
+        "có kích thước hằng số."
+      ]
+    },
+    {
+      "slide": 15,
+      "shape": "s15_body_entries_explanation",
+      "before": [
+        "Mỗi cạnh góp đúng một",
+        "mục; tổng mục kề bằng số cạnh."
+      ],
+      "after": [
+        "Mỗi cạnh xuất hiện đúng một lần;",
+        "tổng số mục kề bằng số cạnh."
+      ]
+    }
+  ],
+  "slide01_seed_revision": {
+    "source": "../writing-test-v1/family-graph-modeling-writing-test-v1.pptx",
+    "content": [
+      "Dựng nhánh gia phả — truy xuất các quan hệ cần xem qua nhiều thế hệ.",
+      "Kiểm tra hôn nhân cận huyết — theo tiêu chí project: có tổ tiên chung trong phạm vi ba đời hay không."
+    ],
+    "format": "Native PowerPoint bullet paragraphs; labels bold; Roboto 12 pt"
+  },
+  "review_scope": "All 15 slides reviewed; slide 01 carried forward from writing-test-v1, slides 02–15 copy-edited in this revision."
+}

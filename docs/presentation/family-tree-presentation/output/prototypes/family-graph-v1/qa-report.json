@@ -1,0 +1,187 @@
+{
+  "status": "prototype_ready_for_user_review",
+  "scope": [
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "finalSha256": "1c93132b57d3211af53c12ce6488f75801b90e05a743d9994f1d798bd13b654b",
+  "slides": 8,
+  "renderedSlides": 8,
+  "renderSize": [
+    1920,
+    1080
+  ],
+  "preflight": {
+    "ok": true,
+    "warnings": [
+      {
+        "code": "OPTIONAL_DEPENDENCY_MISSING",
+        "severity": "warning",
+        "message": "soffice is unavailable. Required for PDF conversion during layout preview and screenshot extraction",
+        "path": "dependencies.soffice"
+      }
+    ]
+  },
+  "dryRun": {
+    "ok": true,
+    "plannedOperations": 223
+  },
+  "agentSlides": {
+    "ok": true,
+    "checks": {
+      "validate": {
+        "ok": true,
+        "issue_count": 0
+      },
+      "lint": {
+        "ok": true,
+        "issue_count": 9
+      },
+      "assets": {
+        "ok": true,
+        "issue_count": 0
+      }
+    },
+    "summary": {
+      "slide_count": 8,
+      "shape_count": 206,
+      "text_shape_count": 103,
+      "chart_count": 0,
+      "table_count": 13,
+      "image_count": 0,
+      "unresolved_token_count": 0
+    }
+  },
+  "lintWarnings": [
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 0
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 1
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 2
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 3
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 4
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 5
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 6
+    },
+    {
+      "code": "SHAPE_OVERLAP",
+      "severity": "warning",
+      "message": "Detected 1 overlap(s) above max_overlap_ratio=0.2.",
+      "slide_index": 7
+    },
+    {
+      "code": "MISSING_SOURCE_LINE",
+      "severity": "warning",
+      "message": "Chart/table slide should include a source line (e.g. 'Source: ...').",
+      "slide_index": 7
+    }
+  ],
+  "package": {
+    "ok": true,
+    "claimBoundary": "OOXML/static checks only; Microsoft PowerPoint edit/save/reopen not performed. Final renderer inspected separately.",
+    "checks": 518,
+    "failures": [],
+    "counts": {
+      "slides": 8,
+      "nativeTables": 13,
+      "nativeNodes": 18,
+      "nativeGraphConnectors": 6
+    },
+    "pptxSha256": "1c93132b57d3211af53c12ce6488f75801b90e05a743d9994f1d798bd13b654b"
+  },
+  "textFit": {
+    "ok": true,
+    "checked": 263,
+    "failures": []
+  },
+  "finalizer": {
+    "packageIntegrity": "pass",
+    "layoutFindings": 0,
+    "layoutWarnings": []
+  },
+  "visualReview": {
+    "reviewMethod": "Human visual inspection of all eight final exported/reimported slide renders at 1920×1080; reference screenshot slide_022.png inspected. No Microsoft PowerPoint application test.",
+    "reviewedSlides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "passed": [
+      "Vietnamese Prata/Roboto glyphs visually legible",
+      "No observed text overflow; source typography retained",
+      "Two-line IDs/genders centered and inside circles",
+      "Five parent→child arrows visible on final graph, no extra relationship",
+      "Records are visible before graph formalization",
+      "Table coordinates stable on frames1–5; node geometry stable on frames6–8",
+      "N2 uses records and explanatory evidence, not algorithm execution",
+      "Source inherited decorations retained; graph and tables native"
+    ],
+    "reviewPoints": [
+      "Final graph has one crossing between A→D and B→C; there is no junction node at the crossing.",
+      "Eight static frames are a prototype grouping, not an approved section slide count.",
+      "Source embedded-font metadata mismatch warnings retained; no visible glyph defect observed."
+    ]
+  },
+  "contrast": {
+    "blackOnWhite": 21.0,
+    "blackOnActiveFill": 13.98,
+    "neutralStrokeOnWhite": 5.5
+  },
+  "nativePowerPointTest": {
+    "performed": false,
+    "comRegistered": false,
+    "notVerified": [
+      "drag/move node and connector behavior",
+      "edit both label lines in PowerPoint",
+      "edit native table cells in PowerPoint",
+      "save/reopen in PowerPoint",
+      "font rendering in Microsoft PowerPoint"
+    ]
+  },
+  "protectedFilesUnchanged": true,
+  "templateSha256": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9",
+  "finalPresentationWritten": false,
+  "historicalRevisions": {
+    "r1": "footer overlap and elbow routing discovered and repaired",
+    "r2": "custom outer connector not rendered by engine; superseded",
+    "r3": "final standard native straight connectors with explicit boundary sites"
+  }
+}

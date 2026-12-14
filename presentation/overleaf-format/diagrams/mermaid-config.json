@@ -1,0 +1,24 @@
+{
+  "theme": "base",
+  "securityLevel": "loose",
+  "startOnLoad": false,
+  "fontFamily": "Noto Sans",
+  "themeVariables": {
+    "fontFamily": "Noto Sans",
+    "fontSize": "18px",
+    "primaryColor": "#eff6ff",
+    "primaryTextColor": "#18334e",
+    "primaryBorderColor": "#6889a8",
+    "lineColor": "#577994",
+    "clusterBkg": "#f8fafc",
+    "clusterBorder": "#d7e0e9"
+  },
+  "flowchart": {
+    "htmlLabels": false,
+    "curve": "basis",
+    "nodeSpacing": 32,
+    "rankSpacing": 48,
+    "padding": 17,
+    "useMaxWidth": false
+  }
+}

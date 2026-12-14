@@ -1,0 +1,15 @@
+<section class="slide fg-slide kx-slide fg-outlook" id="query-limitations" data-title="Truy vấn vài đời vẫn phải tải cả đồ thị">
+  <h2 class="xw-title-md">Truy vấn vài đời <span class="xw-grad">vẫn phải tải cả đồ thị</span></h2>
+  <div class="fg-content">
+    <p class="kx-lead">Một truy vấn gia phả thường chỉ cần một số ít người và quan hệ. Đầu vào hiện tại vẫn là toàn bộ tập đỉnh và tập cạnh.</p>
+    <div class="fg-outlook-steps" aria-label="Luồng xử lý hiện tại">
+      <article><h3>Tải toàn bộ dữ liệu</h3><p>Đưa tất cả người và quan hệ cha mẹ – con vào bộ nhớ.</p></article>
+      <span aria-hidden="true">→</span>
+      <article><h3>Tiền xử lý cả đồ thị</h3><p>Lập danh sách kề và tiền xử lý với chi phí <span data-math="\mathcal O(V+E)"></span>.</p></article>
+      <span aria-hidden="true">→</span>
+      <article><h3>Trả gia phả vài đời</h3><p>Kết quả chỉ chứa những người và quan hệ thuộc phạm vi truy vấn.</p></article>
+    </div>
+    <div class="fg-outlook-note"><strong>Khi dữ liệu lên đến hàng triệu thành viên</strong><p>Mỗi truy vấn vẫn phải truyền nhiều dữ liệu, dùng thêm bộ nhớ và dành thời gian xử lý những quan hệ nằm ngoài phạm vi cần xem.</p></div>
+  </div>
+  <div class="xw-footer"><span>Hạn chế và hướng phát triển</span><span>42 / 44</span></div>
+</section>

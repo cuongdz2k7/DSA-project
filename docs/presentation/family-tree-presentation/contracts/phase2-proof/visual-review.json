@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-22",
+  "reviewed_by": "Codex assistant visual inspection, not human approval",
+  "pptx": "C:\\Users\\Cuong\\Desktop\\DSA\\DSA-project\\docs\\presentation\\family-tree-presentation\\contracts\\phase2-proof\\output\\design-system-proof-v4.pptx",
+  "revision": "v4",
+  "engine": "artifact-tool2.8.99, render of final exported PPTX at1920x1080",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "renders/v4/slide-01.png",
+      "sha256": "ad3dcc77dd88d4faea5cfa013b984117e5194412b35fbd6146fdf8cce3ec8bc6",
+      "full_size_reviewed": true,
+      "visible_overflow": false,
+      "status": "pass_with_documented_environment_limits"
+    },
+    {
+      "slide": 2,
+      "file": "renders/v4/slide-02.png",
+      "sha256": "97cf382520a175c75d805cbd130f9c75144a14d6ec84b7fe4515882434dd552b",
+      "full_size_reviewed": true,
+      "visible_overflow": false,
+      "status": "pass_with_documented_environment_limits"
+    },
+    {
+      "slide": 3,
+      "file": "renders/v4/slide-03.png",
+      "sha256": "beea3d0b7a441987815e7b6593ab8f73827a8fa4ae128b2523fc1a4e6f226c50",
+      "full_size_reviewed": true,
+      "visible_overflow": false,
+      "status": "pass_with_documented_environment_limits"
+    },
+    {
+      "slide": 4,
+      "file": "renders/v4/slide-04.png",
+      "sha256": "e1c691bd5ea5c21d28435114f21c2ce9241d891bcb47fe62002ae8be02e27f85",
+      "full_size_reviewed": true,
+      "visible_overflow": false,
+      "status": "pass_with_documented_environment_limits"
+    }
+  ],
+  "font_registration": [
+    "Prata",
+    "Roboto",
+    "Consolas"
+  ],
+  "findings": {
+    "vietnamese": "Visually readable Prata titles, Roboto body/node/table and Consolas pseudocode comment including Vietnamese diacritics. No visible tofu/clipping in these examples.",
+    "circle_labels": "All labels visible inside circles, long label usesG06 with full-name key.",
+    "connectors": "Arrows visibly meet intended circles; no edge passes through another node or label.",
+    "trace": "Two frames preserve geometry; active state/table row change consistently.",
+    "table_chart": "Compact horizontal-rule tables; chart categoriesA/B/C and values8/5/7 legible; no data3D/shadow/gradient.",
+    "template": "Canvas/title/font pairing/white background and two inherited decorative pictures match source reference structure.",
+    "density": "Flat composition, stable two-column trace and small label-derived circles; no card grid or enlarged nodes."
+  },
+  "diagnostics": [
+    "Approved stroke/fill contrast ratios below3:1 remain unchanged. Review on projector.",
+    "Embedded source fonts retain family/face mismatch warnings; no PowerPoint parity claim."
+  ],
+  "powerpoint_application_test": {
+    "performed": false,
+    "reason": "Microsoft PowerPoint not available in inspected installation locations; no native app open/edit/drag/save/reopen."
+  },
+  "human_design_system_approval": "pending review gate"
+}

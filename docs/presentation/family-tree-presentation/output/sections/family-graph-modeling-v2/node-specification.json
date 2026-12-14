@@ -1,0 +1,28 @@
+{
+  "circle": true,
+  "font": "Roboto",
+  "lines": [
+    {
+      "role": "Person ID",
+      "fontPt": 14,
+      "bold": true
+    },
+    {
+      "role": "Gender",
+      "fontPt": 12,
+      "bold": false
+    }
+  ],
+  "displayMapping": {
+    "UNKNOWN": "UNK",
+    "MALE": "MALE",
+    "FEMALE": "FEMALE"
+  },
+  "colorMeaning": "semantic state only, never gender",
+  "paddingPx": 8,
+  "safetyPx": 4,
+  "scope": "All graph nodes in Family Graph Modeling v2",
+  "approval": "User explicitly retained Node Specification and approved full G1–G4 implementation",
+  "reason": "two-line hierarchy while keeping the smaller line at the approved 12 pt floor",
+  "sourceGenderUnchanged": true
+}

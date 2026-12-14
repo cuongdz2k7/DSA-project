@@ -1,0 +1,1 @@
+p='docs/presentation/family-tree-presentation/output/sections/family-graph-modeling-v2/math-svg-slide07-pilot/.build/patch_slide07.py';s=open(p,encoding='utf-8-sig').read().replace("('math','s07_inline_pc',1201,496),('text','.',1295,None)","('math','s07_inline_pc',1165,496),('text','.',1265,None)");open(p,'w',encoding='utf-8').write(s)

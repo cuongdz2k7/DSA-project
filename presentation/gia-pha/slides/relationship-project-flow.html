@@ -1,0 +1,61 @@
+<section class="slide fg-slide v2-slide kx-slide bf-slide bf-proof-flow-slide" data-kahn="true" id="relationship-project-flow" data-title="Từ FamilyGraph đến RelationshipResult">
+  <div class="xw-topline"></div>
+  <div class="xw-topbar"><div class="xw-tag"><span class="dot"></span>42 · PIPELINE · RELATIONSHIPCHECKER</div><div class="xw-page">FAMILYGRAPH / BFS &amp; EVIDENCE</div></div>
+  <h2 class="xw-title-md">Từ FamilyGraph đến <span class="xw-grad">RelationshipResult</span></h2>
+  <div class="fg-content">
+    <p class="bf-flow-lead">Chạy BFS từ hai source, tìm ID tổ tiên chung rồi dùng các path tương ứng để dựng đồ thị bằng chứng.</p>
+    <div class="bf-proof-flow-grid">
+      <div class="bf-flow-pipeline">
+        <div class="bf-flow-diagram">
+          <svg class="bf-flow-wires" viewBox="0 0 1000 604" preserveAspectRatio="none" aria-hidden="true">
+            <defs><marker id="bf-pipeline-arrow" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12Z" fill="context-stroke"/></marker></defs>
+            <path data-bf-wire="index" d="M81 110 V159" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="keys" d="M81 275 V324" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="common" d="M81 440 V489" marker-end="url(#bf-pipeline-arrow)"/>
+            <path data-bf-wire="paths" d="M754 220 H956 Q979 220 979 243 V526 Q979 549 956 549 H755" marker-end="url(#bf-pipeline-arrow)"/>
+          </svg>
+          <ol class="bf-flow-steps">
+            <li data-bf-flow-step><span class="bf-flow-number">1</span><div><h3>Lập danh sách kề ngược</h3><code>buildParentsByChild()</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">2</span><div><h3>Chạy BFS từ hai source</h3><code>findAncestorPaths()</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">3</span><div><h3>Lấy giao và sắp xếp ID</h3><code>commonAncestorIds</code></div></li>
+            <li data-bf-flow-step><span class="bf-flow-number">4</span><div><h3>Dựng đồ thị bằng chứng</h3><code>RelationshipResult</code></div></li>
+          </ol>
+          <code class="bf-flow-wire-label bf-flow-index">parentsByChild</code>
+          <span class="bf-flow-wire-label bf-flow-keys"><b>Key</b> từ hai dictionary</span>
+          <code class="bf-flow-wire-label bf-flow-common">commonAncestorIds</code>
+          <span class="bf-flow-map-note"><b>Hai dictionary</b><code>ancestorPaths</code><span>Giữ cả key và value</span></span>
+        </div>
+      </div>
+      <div class="bf-stage bf-flow-visual">
+        <div class="bf-flow-stage-header">
+          <h3 data-bf-flow-title></h3>
+          <div class="bf-flow-legend"><span class="source-a">P05</span><span class="source-b">P06</span></div>
+        </div>
+        <div class="bf-flow-scene">
+          <div class="bf-graph" data-bf-graph="project"></div>
+          <div class="bf-flow-evidence-list" data-bf-flow-paths hidden aria-label="Chọn path bằng chứng"></div>
+        </div>
+        <div class="bf-flow-data">
+          <div class="bf-flow-example" data-bf-flow-view="index">
+            <code>parentsByChild[P05] =</code>
+            <span class="bf-flow-values" data-bf-flow-parents></span>
+          </div>
+          <div class="bf-flow-dictionaries bf-flow-full-maps" data-bf-flow-view="full" hidden></div>
+          <div class="bf-flow-dictionaries" data-bf-flow-view="maps" hidden></div>
+          <div class="bf-flow-result" data-bf-flow-view="result" hidden></div>
+        </div>
+        <div class="bf-flow-explainer" role="status">
+          <div data-bf-flow-explanation>
+            <b data-bf-flow-caption></b>
+            <p data-bf-flow-detail></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="v2-controls kx-controls" role="group" aria-label="Điều khiển pipeline">
+      <button data-v2-action="prev">← Bước trước</button><button class="v2-primary" data-v2-action="play">▶ Phát</button><button data-v2-action="next">Bước tiếp →</button><button data-v2-action="reset">↺ Chạy lại</button>
+      <label>Tốc độ <select data-v2-speed><option value="1400">Chậm</option><option value="950" selected>Vừa</option><option value="600">Nhanh</option></select></label><output data-v2-counter></output>
+    </div>
+  </div>
+  <div class="xw-footer"><span>BFS · tổ tiên trong ba đời</span><span>42 / 49</span></div>
+</section>

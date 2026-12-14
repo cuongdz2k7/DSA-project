@@ -1,0 +1,3579 @@
+{
+  "template_path": "../templates/template.pptx",
+  "template_fingerprint": "f30578a482eeb84d5de890fe3b64466786c282d81a9bb38c8fa30d7d640e8ad9",
+  "slide_width_in": 10.0,
+  "slide_height_in": 5.625,
+  "layout_count": 31,
+  "layouts": [
+    {
+      "layout_id": "7e8f21e16c9c",
+      "layout_index": 0,
+      "layout_name": "TITLE",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "CENTER_TITLE (3)",
+          "role": "title",
+          "left": 0.864009186351706,
+          "top": 1.3145231846019247,
+          "width": 4.952755905511811,
+          "height": 3.5538057742782154
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 6.358759842519685,
+          "top": 3.95,
+          "width": 2.777230971128609,
+          "height": 0.8910761154855643
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 3,
+          "other": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.86,
+          "top": 1.31,
+          "width": 4.95,
+          "height": 3.55
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Invoice Theme for SME"
+        ]
+      }
+    },
+    {
+      "layout_id": "b4b64f2c29cc",
+      "layout_index": 1,
+      "layout_name": "SECTION_HEADER",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.863325678040245,
+          "top": 3.076279527559055,
+          "width": 5.541994750656168,
+          "height": 1.9586614173228347
+        },
+        {
+          "idx": 2,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.9466590113735783,
+          "top": 0.84708552055993,
+          "width": 1.806758530183727,
+          "height": 1.5
+        }
+      ],
+      "role_counts": {
+        "title": 2,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "xx%",
+            "left": 0.95,
+            "top": 0.85,
+            "width": 1.81,
+            "height": 1.5
+          }
+        ],
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 5
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 2.5,
+            "width": 8.62,
+            "height": 2.58,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.86,
+          "top": 3.08,
+          "width": 5.54,
+          "height": 1.96
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Name of the section"
+        ]
+      }
+    },
+    {
+      "layout_id": "527e1c08d7b2",
+      "layout_index": 2,
+      "layout_name": "TITLE_AND_BODY",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "BODY (2)",
+          "role": "body",
+          "left": 0.7874015748031497,
+          "top": 1.3295625546806649,
+          "width": 8.4251968503937,
+          "height": 0.43996062992125984
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 1,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "content_box": {
+        "left": 0.7874015748031497,
+        "top": 1.3295625546806649,
+        "width": 8.4251968503937,
+        "height": 0.43996062992125984
+      },
+      "geometry": {
+        "body_placeholder_count": 1,
+        "columns_hint": 1,
+        "body_area_ratio": 0.0659,
+        "body_area_in2": 3.707
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 3,
+          "other": 2
+        },
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas."
+        ]
+      }
+    },
+    {
+      "layout_id": "d0554ac42fa7",
+      "layout_index": 3,
+      "layout_name": "TITLE_AND_TWO_COLUMNS",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.528548775153106,
+          "top": 4.041146106736658,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7315398075240596,
+          "top": 4.041146106736658,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.52853893263342,
+          "top": 3.414834864391951,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7312937445319334,
+          "top": 3.414834864391951,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 4,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 5
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ]
+      }
+    },
+    {
+      "layout_id": "8e81db00e601",
+      "layout_index": 4,
+      "layout_name": "TITLE_ONLY",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 2,
+          "other": 1
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text",
+          "table"
+        ],
+        "example_titles": [
+          "Let’s use some percentages",
+          "Infographics are useful",
+          "Our evolution",
+          "This is a table"
+        ]
+      }
+    },
+    {
+      "layout_id": "9d488df1a8de",
+      "layout_index": 5,
+      "layout_name": "ONE_COLUMN_TEXT",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.43274278215223,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799923447069116,
+          "top": 1.9276301399825022,
+          "width": 4.696850393700787,
+          "height": 2.0875984251968505
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 4
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ]
+      }
+    },
+    {
+      "layout_id": "b70aad3df643",
+      "layout_index": 6,
+      "layout_name": "MAIN_POINT",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7799923447069116,
+          "top": 1.429461942257218,
+          "width": 6.131889763779528,
+          "height": 2.766076115485564
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 3,
+          "other": 1
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.78,
+          "top": 1.43,
+          "width": 6.13,
+          "height": 2.77
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Awesome words"
+        ]
+      }
+    },
+    {
+      "layout_id": "5a642d3bdb8b",
+      "layout_index": 7,
+      "layout_name": "SECTION_TITLE_AND_DESCRIPTION",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 1.057688101487314,
+          "top": 0.8501202974628171,
+          "width": 5.329068241469816,
+          "height": 1.2985564304461943
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.057688101487314,
+          "top": 2.3187882764654417,
+          "width": 5.329068241469816,
+          "height": 0.7339238845144357
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 7,
+          "other": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 1.06,
+          "top": 0.85,
+          "width": 5.33,
+          "height": 1.3
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Whoa!"
+        ]
+      }
+    },
+    {
+      "layout_id": "9ef867d4d127",
+      "layout_index": 8,
+      "layout_name": "CAPTION_ONLY",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 2,
+          "type": "PICTURE (18)",
+          "left": 0.0,
+          "top": 0.0,
+          "width": 10.0,
+          "height": 5.625
+        },
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 4.390255905511811,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 4.39,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "A picture is worth a thousand words"
+        ]
+      }
+    },
+    {
+      "layout_id": "ad80f886d086",
+      "layout_index": 9,
+      "layout_name": "BIG_NUMBER",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 2.028406605424322,
+          "top": 3.34831583552056,
+          "width": 7.191601049868766,
+          "height": 1.143044619422572
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 2.028406605424322,
+          "top": 4.491360454943132,
+          "width": 7.191601049868766,
+          "height": 0.5436351706036745
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "xx%",
+            "left": 2.03,
+            "top": 3.35,
+            "width": 7.19,
+            "height": 1.14
+          }
+        ],
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 1
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 2.03,
+          "top": 3.35,
+          "width": 7.19,
+          "height": 1.14
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "98,300,000"
+        ]
+      }
+    },
+    {
+      "layout_id": "ec514472623a",
+      "layout_index": 10,
+      "layout_name": "BLANK",
+      "layout_family": "content",
+      "role_counts": {
+        "title": 0,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas."
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "requires_explicit_title_shape": true,
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text",
+          "table"
+        ]
+      }
+    },
+    {
+      "layout_id": "8483933bf23e",
+      "layout_index": 11,
+      "layout_name": "TITLE_ONLY_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 2,
+          "other": 1
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text",
+          "table"
+        ],
+        "example_titles": [
+          "This is a map",
+          "Use tables to represent data",
+          "Your infographic",
+          "Alternatives resources"
+        ]
+      }
+    },
+    {
+      "layout_id": "ba261b190b3c",
+      "layout_index": 12,
+      "layout_name": "TITLE_ONLY_2",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 1,
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "A timeline always works well",
+          "You can use this graph",
+          "Let’s use four percentages",
+          "Resources"
+        ]
+      }
+    },
+    {
+      "layout_id": "8efe2d2552aa",
+      "layout_index": 13,
+      "layout_name": "BLANK_1_1_1_1_1_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 2,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.8707349081364829,
+          "top": 1.7154319772528435,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 3,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.8707349081364829,
+          "top": 3.009004811898513,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 4,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.489360236220472,
+          "top": 1.7154319772528435,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 5,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.8707349081364829,
+          "top": 4.302540463692038,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 6,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.489360236220472,
+          "top": 3.009004811898513,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 7,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.489360236220472,
+          "top": 4.302540463692038,
+          "width": 0.803477690288714,
+          "height": 0.6400918635170604
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7874015748031495,
+          "top": 1.623076334208224,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        },
+        {
+          "idx": 8,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.406026902887139,
+          "top": 1.623076334208224,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        },
+        {
+          "idx": 9,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.406026902887139,
+          "top": 2.916649168853893,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        },
+        {
+          "idx": 13,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7874015748031495,
+          "top": 2.916649168853893,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        },
+        {
+          "idx": 14,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7874015748031495,
+          "top": 4.210184820647419,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        },
+        {
+          "idx": 15,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.406026902887139,
+          "top": 4.210184820647419,
+          "width": 2.5213254593175853,
+          "height": 0.8248031496062992
+        }
+      ],
+      "role_counts": {
+        "title": 7,
+        "subtitle": 6,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "xx%",
+            "left": 0.87,
+            "top": 1.72,
+            "width": 0.8,
+            "height": 0.64
+          },
+          {
+            "text": "xx%",
+            "left": 0.87,
+            "top": 3.01,
+            "width": 0.8,
+            "height": 0.64
+          },
+          {
+            "text": "xx%",
+            "left": 4.49,
+            "top": 1.72,
+            "width": 0.8,
+            "height": 0.64
+          },
+          {
+            "text": "xx%",
+            "left": 0.87,
+            "top": 4.3,
+            "width": 0.8,
+            "height": 0.64
+          },
+          {
+            "text": "xx%",
+            "left": 4.49,
+            "top": 3.01,
+            "width": 0.8,
+            "height": 0.64
+          },
+          {
+            "text": "xx%",
+            "left": 4.49,
+            "top": 4.3,
+            "width": 0.8,
+            "height": 0.64
+          }
+        ],
+        "shape_type_counts": {
+          "picture": 4,
+          "other": 13
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 2.51,
+            "width": 8.62,
+            "height": 2.57,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: xx%, xx%, xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: xx%, xx%, xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Table of contents"
+        ]
+      }
+    },
+    {
+      "layout_id": "38c7a85854d9",
+      "layout_index": 14,
+      "layout_name": "BLANK_1_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 3.3381178915135608,
+          "top": 2.748660323709536,
+          "width": 5.881889763779528,
+          "height": 0.723753280839895
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7262412510936134,
+          "top": 0.5900043744531933,
+          "width": 7.493766404199475,
+          "height": 2.0377296587926508
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 3.34,
+          "top": 2.75,
+          "width": 5.88,
+          "height": 0.72
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "—Someone Famous"
+        ]
+      }
+    },
+    {
+      "layout_id": "3db3a5c655e3",
+      "layout_index": 15,
+      "layout_name": "ONE_COLUMN_TEXT_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.43274278215223,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799923447069116,
+          "top": 1.9276301399825022,
+          "width": 4.696850393700787,
+          "height": 2.0875984251968505
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 4
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "The slide title goes here!"
+        ]
+      }
+    },
+    {
+      "layout_id": "235642ff0121",
+      "layout_index": 16,
+      "layout_name": "CUSTOM",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.567722003499562,
+          "top": 1.1959755030621173,
+          "width": 3.8490813648293964,
+          "height": 1.812992125984252
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.567722003499562,
+          "top": 3.332841207349081,
+          "width": 3.8490813648293964,
+          "height": 1.2208005249343832
+        },
+        {
+          "idx": 2,
+          "type": "PICTURE (18)",
+          "left": 0.7799923447069116,
+          "top": 0.5838396762904637,
+          "width": 3.1824146981627295,
+          "height": 4.457349081364829
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 3,
+          "other": 3
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 4.57,
+          "top": 1.2,
+          "width": 3.85,
+          "height": 1.81
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "A picture always reinforces the concept",
+          "Instructions for use",
+          "Instructions for use (premium users)",
+          "Fonts & colors used",
+          "Storyset"
+        ]
+      }
+    },
+    {
+      "layout_id": "d06a8f45b084",
+      "layout_index": 17,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.442503280839895,
+          "top": 2.5643864829396326,
+          "width": 2.77001312335958,
+          "height": 1.81003937007874
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7874562554680664,
+          "top": 2.5643864829396326,
+          "width": 2.77001312335958,
+          "height": 1.81003937007874
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7874562554680664,
+          "top": 1.9531660104986877,
+          "width": 2.77001312335958,
+          "height": 0.6112204724409449
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.442530621172353,
+          "top": 1.9531660104986877,
+          "width": 2.77001312335958,
+          "height": 0.6112204724409449
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 4,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 5,
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "You can divide the content"
+        ]
+      }
+    },
+    {
+      "layout_id": "fd2c0a9a0670",
+      "layout_index": 18,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.4632688101487314,
+          "top": 1.9070702099737533,
+          "width": 3.7493438320209975,
+          "height": 2.3464566929133857
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7873873578302713,
+          "top": 1.9070702099737533,
+          "width": 3.7493438320209975,
+          "height": 2.3464566929133857
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 2,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 3,
+          "picture": 3
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Do you need longer text?"
+        ]
+      }
+    },
+    {
+      "layout_id": "3d57fe11f26e",
+      "layout_index": 19,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 1.393153980752406,
+          "width": 6.099081364829396,
+          "height": 1.5298556430446195
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 2.978811242344707,
+          "width": 6.099081364829396,
+          "height": 1.5298556430446195
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 2,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 3,
+          "picture": 3
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Overview"
+        ]
+      }
+    },
+    {
+      "layout_id": "1d5b51a9ebe3",
+      "layout_index": 20,
+      "layout_name": "CUSTOM_6",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7875382764654418,
+          "top": 2.5810958005249343,
+          "width": 2.5213254593175853,
+          "height": 1.4301181102362204
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.7393996062992128,
+          "top": 2.5810958005249343,
+          "width": 2.5213254593175853,
+          "height": 1.4301181102362204
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 6.691267497812773,
+          "top": 2.5810958005249343,
+          "width": 2.5213254593175853,
+          "height": 1.4301181102362204
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7875382764654418,
+          "top": 1.859306649168854,
+          "width": 2.5213254593175853,
+          "height": 0.7217847769028871
+        },
+        {
+          "idx": 5,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.7394028871391076,
+          "top": 1.859306649168854,
+          "width": 2.5213254593175853,
+          "height": 0.7217847769028871
+        },
+        {
+          "idx": 6,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 6.691267497812773,
+          "top": 1.859306649168854,
+          "width": 2.5213254593175853,
+          "height": 0.7217847769028871
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 6,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 7,
+          "picture": 3
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Here are three important ideas"
+        ]
+      }
+    },
+    {
+      "layout_id": "b9017f0de070",
+      "layout_index": 21,
+      "layout_name": "CUSTOM_5",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799912510936133,
+          "top": 1.9959536307961505,
+          "width": 3.0741469816272966,
+          "height": 1.044291338582677
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.964759405074366,
+          "top": 1.9959536307961505,
+          "width": 3.0741469816272966,
+          "height": 1.044291338582677
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799912510936133,
+          "top": 3.8119805336832897,
+          "width": 3.0741469816272966,
+          "height": 1.044291338582677
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.964759405074366,
+          "top": 3.8119805336832897,
+          "width": 3.0741469816272966,
+          "height": 1.044291338582677
+        },
+        {
+          "idx": 5,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799912510936133,
+          "top": 1.5918088363954506,
+          "width": 3.0741469816272966,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 6,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799912510936133,
+          "top": 3.407917760279965,
+          "width": 3.0741469816272966,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 7,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.96472987751531,
+          "top": 1.5918088363954506,
+          "width": 3.0741469816272966,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 8,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.96472987751531,
+          "top": 3.407917760279965,
+          "width": 3.0741469816272966,
+          "height": 0.4124015748031496
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 8,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 9,
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Divide the content into four ideas"
+        ]
+      }
+    },
+    {
+      "layout_id": "f8f8fe53229e",
+      "layout_index": 22,
+      "layout_name": "CUSTOM_7",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 1.8702548118985127,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.914041994750656,
+          "top": 1.8702548118985127,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 3.7625218722659666,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.9140398075240594,
+          "top": 3.7625218722659666,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 5,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 7.0406791338582675,
+          "top": 1.8702548118985127,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 6,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 7.0406791338582675,
+          "top": 3.7625218722659666,
+          "width": 2.1719160104986877,
+          "height": 1.2086614173228347
+        },
+        {
+          "idx": 7,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 1.4613681102362204,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 8,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.914041994750656,
+          "top": 1.4613681102362204,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 9,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 7.0406791338582675,
+          "top": 1.4613681102362204,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 13,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7874015748031497,
+          "top": 3.3501224846894138,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 14,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 3.914041994750656,
+          "top": 3.3501224846894138,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        },
+        {
+          "idx": 15,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 7.0406791338582675,
+          "top": 3.3501224846894138,
+          "width": 2.1719160104986877,
+          "height": 0.4124015748031496
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 12,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 2,
+          "other": 13
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Reviewing concepts is a good idea"
+        ]
+      }
+    },
+    {
+      "layout_id": "fc565b73aab7",
+      "layout_index": 23,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_2",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.055133420822397,
+          "top": 2.335382764654418,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 2.3070395888013997,
+          "top": 2.335382764654418,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.055123578302712,
+          "top": 1.7090715223097113,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 2.306803368328959,
+          "top": 1.7090715223097113,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 5,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.055133420822397,
+          "top": 4.408683289588802,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 6,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 2.3070395888013997,
+          "top": 4.408683289588802,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 7,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.055123578302712,
+          "top": 3.7823720472440945,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 8,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 2.306803368328959,
+          "top": 3.7823720472440945,
+          "width": 2.630249343832021,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 8,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 9,
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Our specialists"
+        ]
+      }
+    },
+    {
+      "layout_id": "698053a23fda",
+      "layout_index": 24,
+      "layout_name": "CUSTOM_8",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.083524715660542,
+          "top": 0.5900174978127734,
+          "width": 5.136482939632546,
+          "height": 0.8408792650918635
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.083524715660542,
+          "top": 1.3948764216972878,
+          "width": 5.136482939632546,
+          "height": 0.5098425196850394
+        },
+        {
+          "idx": 2,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.083524715660542,
+          "top": 2.1551487314085738,
+          "width": 5.136482939632546,
+          "height": 0.8408792650918635
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.083524715660542,
+          "top": 2.960003280839895,
+          "width": 5.136482939632546,
+          "height": 0.5098425196850394
+        },
+        {
+          "idx": 4,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 4.083524715660542,
+          "top": 3.7203073053368327,
+          "width": 5.136482939632546,
+          "height": 0.8408792650918635
+        },
+        {
+          "idx": 5,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 4.083524715660542,
+          "top": 4.5251771653543305,
+          "width": 5.136482939632546,
+          "height": 0.5098425196850394
+        }
+      ],
+      "role_counts": {
+        "title": 3,
+        "subtitle": 3,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "xx%",
+            "left": 4.08,
+            "top": 0.59,
+            "width": 5.14,
+            "height": 0.84
+          },
+          {
+            "text": "xx%",
+            "left": 4.08,
+            "top": 2.16,
+            "width": 5.14,
+            "height": 0.84
+          },
+          {
+            "text": "xx%",
+            "left": 4.08,
+            "top": 3.72,
+            "width": 5.14,
+            "height": 0.84
+          }
+        ],
+        "shape_type_counts": {
+          "other": 6,
+          "picture": 1
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.58,
+            "width": 8.62,
+            "height": 3.49,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: xx%, xx%, xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 4.08,
+          "top": 0.59,
+          "width": 5.14,
+          "height": 0.84
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: xx%, xx%, xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "9h 55m 23s"
+        ]
+      }
+    },
+    {
+      "layout_id": "0637a37c7366",
+      "layout_index": 25,
+      "layout_name": "SECTION_HEADER_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 3.5586450131233596,
+          "top": 3.076279527559055,
+          "width": 5.541994750656168,
+          "height": 1.9586614173228347
+        },
+        {
+          "idx": 2,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 3.641978346456693,
+          "top": 1.489009186351706,
+          "width": 1.806758530183727,
+          "height": 1.5
+        }
+      ],
+      "role_counts": {
+        "title": 2,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "xx%",
+            "left": 3.64,
+            "top": 1.49,
+            "width": 1.81,
+            "height": 1.5
+          }
+        ],
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 4
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 3.14,
+            "width": 8.62,
+            "height": 1.94,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 3.56,
+          "top": 3.08,
+          "width": 5.54,
+          "height": 1.96
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: xx%. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Name of the section"
+        ]
+      }
+    },
+    {
+      "layout_id": "84827fc93775",
+      "layout_index": 26,
+      "layout_name": "CUSTOM_3_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7800339020122484,
+          "top": 0.5900043744531933,
+          "width": 4.864501312335958,
+          "height": 1.1578083989501313
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 0.7799923447069116,
+          "top": 1.7700951443569555,
+          "width": 4.864501312335958,
+          "height": 1.1578083989501313
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "fixed_labels": [
+          {
+            "text": "CREDITS: This presentation template was created by Slidesgo, and includes icons, infographics & images by Freepik",
+            "left": 4.51,
+            "top": 3.78,
+            "width": 4.71,
+            "height": 0.78
+          }
+        ],
+        "shape_type_counts": {
+          "other": 2,
+          "text_box": 1,
+          "picture": 3
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Fixed labels present: CREDITS: This presentation template was created by Slidesgo, and includes icons, infographics & images by Freepik. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.78,
+          "top": 0.59,
+          "width": 4.86,
+          "height": 1.16
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Fixed labels present: CREDITS: This presentation template was created by Slidesgo, and includes icons, infographics & images by Freepik. Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Thanks!"
+        ]
+      }
+    },
+    {
+      "layout_id": "436c6d52de53",
+      "layout_index": 27,
+      "layout_name": "CUSTOM_9",
+      "layout_family": "content",
+      "role_counts": {
+        "title": 0,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas."
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "requires_explicit_title_shape": true,
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ]
+      }
+    },
+    {
+      "layout_id": "8b488dfce05b",
+      "layout_index": 28,
+      "layout_name": "CUSTOM_9_1",
+      "layout_family": "content",
+      "role_counts": {
+        "title": 0,
+        "subtitle": 0,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "picture": 2
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas."
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "requires_explicit_title_shape": true,
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ]
+      }
+    },
+    {
+      "layout_id": "941f87118f94",
+      "layout_index": 29,
+      "layout_name": "TITLE_AND_BODY_1",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "BODY (2)",
+          "role": "body",
+          "left": 0.7874015748031497,
+          "top": 1.3295625546806649,
+          "width": 8.4251968503937,
+          "height": 0.43996062992125984
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 0,
+        "body": 1,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "content_box": {
+        "left": 0.7874015748031497,
+        "top": 1.3295625546806649,
+        "width": 8.4251968503937,
+        "height": 0.43996062992125984
+      },
+      "geometry": {
+        "body_placeholder_count": 1,
+        "columns_hint": 1,
+        "body_area_ratio": 0.0659,
+        "body_area_in2": 3.707
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 2,
+          "picture": 3
+        },
+        "editable_regions": [
+          {
+            "name": "content_box",
+            "left": 0.79,
+            "top": 1.33,
+            "width": 8.43,
+            "height": 0.44,
+            "source": "placeholder_union"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas."
+        ],
+        "allowed_archetypes": [
+          "table"
+        ],
+        "example_titles": [
+          "Contents of this template"
+        ]
+      }
+    },
+    {
+      "layout_id": "e42ea20258e8",
+      "layout_index": 30,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_3",
+      "layout_family": "content",
+      "placeholders": [
+        {
+          "idx": 0,
+          "type": "TITLE (1)",
+          "role": "title",
+          "left": 0.7874015748031497,
+          "top": 0.4866852580927384,
+          "width": 8.4251968503937,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 1,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.528548775153106,
+          "top": 4.041146106736658,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 2,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7315398075240596,
+          "top": 4.041146106736658,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 3,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 5.52853893263342,
+          "top": 3.414834864391951,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        },
+        {
+          "idx": 4,
+          "type": "SUBTITLE (4)",
+          "role": "subtitle",
+          "left": 1.7312937445319334,
+          "top": 3.414834864391951,
+          "width": 2.7401574803149606,
+          "height": 0.6263123359580053
+        }
+      ],
+      "role_counts": {
+        "title": 1,
+        "subtitle": 4,
+        "body": 0,
+        "footer": 0,
+        "date": 0,
+        "slide_number": 0
+      },
+      "geometry": {
+        "body_placeholder_count": 0,
+        "columns_hint": 0,
+        "body_area_ratio": 0.0,
+        "body_area_in2": 0.0
+      },
+      "visual_definition": {
+        "shape_type_counts": {
+          "other": 5
+        },
+        "editable_regions": [
+          {
+            "name": "suggested_manual_region",
+            "left": 0.69,
+            "top": 1.35,
+            "width": 8.62,
+            "height": 3.73,
+            "source": "visual_inference_no_placeholders"
+          }
+        ],
+        "usage_summary": "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+        "title_region": {
+          "left": 0.79,
+          "top": 0.49,
+          "width": 8.43,
+          "height": 0.63
+        }
+      },
+      "policy": {
+        "intent_tags": [
+          "general_content"
+        ],
+        "allowed_content_layouts": [
+          "executive_summary",
+          "content_text",
+          "content_bullets",
+          "two_column",
+          "three_column",
+          "four_column",
+          "table",
+          "bar_chart",
+          "line_chart",
+          "pie_chart",
+          "big_number",
+          "icon_grid",
+          "process_flow",
+          "matrix_2x2",
+          "green_panel_text"
+        ],
+        "constraints": {
+          "limited_body_capacity": true
+        },
+        "agent_notes": [
+          "General-purpose content layout.",
+          "Add editable content inside suggested regions; avoid fixed labels/decorative areas.",
+          "No body placeholders: write with add_text/add_chart inside editable_regions."
+        ],
+        "allowed_archetypes": [
+          "content_text"
+        ],
+        "example_titles": [
+          "Our team"
+        ]
+      }
+    }
+  ],
+  "theme_colors": {
+    "dk1": "000000",
+    "lt1": "FFFFFF",
+    "dk2": "A1A8C0",
+    "lt2": "E1E5EE",
+    "accent1": "FFFFFF",
+    "accent2": "FFFFFF",
+    "accent3": "FFFFFF",
+    "accent4": "FFFFFF",
+    "accent5": "FFFFFF",
+    "accent6": "FFFFFF",
+    "hlink": "191919",
+    "folHlink": "0097A7",
+    "bg1": "FFFFFF",
+    "bg2": "E1E5EE",
+    "tx1": "000000",
+    "tx2": "A1A8C0"
+  },
+  "preview_enabled": false
+}

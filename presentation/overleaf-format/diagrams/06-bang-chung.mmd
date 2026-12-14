@@ -1,0 +1,17 @@
+flowchart TB
+ P01(("P01")) --> P04(("P04"))
+ P01 --> P03(("P03"))
+ P02(("P02")) --> P04
+ P02 --> P03
+ P02 --> P05(("P05"))
+ P04 --> P06(("P06"))
+ P03 --> P05
+class P01,P02 active;
+class P03,P04 base;
+class P05,P06 focus;
+
+classDef base fill:#eff6ff,stroke:#6889a8,color:#18334e,stroke-width:1.6px;
+classDef focus fill:#e0f3eb,stroke:#258566,color:#12513f,stroke-width:2.5px;
+classDef female fill:#f3effc,stroke:#9281b6,color:#49356d,stroke-width:1.6px;
+classDef active fill:#ddf5e6,stroke:#388a62,color:#164c32,stroke-width:2px;
+linkStyle default stroke:#577994,stroke-width:1.8px;

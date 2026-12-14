@@ -1,0 +1,176 @@
+{
+  "purpose": "Synthetic design-system fixture, not repository execution or benchmark",
+  "family": {
+    "nodes": [
+      {
+        "id": "G01",
+        "label": "An",
+        "cx": 2.3,
+        "cy": 2,
+        "state": "visited"
+      },
+      {
+        "id": "G02",
+        "label": "Bình",
+        "cx": 4,
+        "cy": 2,
+        "state": "neutral"
+      },
+      {
+        "id": "G03",
+        "label": "Chi",
+        "cx": 3.15,
+        "cy": 3.1,
+        "state": "active"
+      },
+      {
+        "id": "G04",
+        "label": "Dũng",
+        "cx": 6.2,
+        "cy": 3.1,
+        "state": "unvisited"
+      },
+      {
+        "id": "G05",
+        "label": "Em",
+        "cx": 2.3,
+        "cy": 4.2,
+        "state": "result"
+      },
+      {
+        "id": "G06",
+        "label": "Nguyễn Thị Minh Châu",
+        "cx": 4.85,
+        "cy": 4.2,
+        "state": "error",
+        "invalidDate": "31/02/2000"
+      }
+    ],
+    "edges": [
+      [
+        "G01",
+        "G03"
+      ],
+      [
+        "G02",
+        "G03"
+      ],
+      [
+        "G03",
+        "G05"
+      ],
+      [
+        "G03",
+        "G06"
+      ],
+      [
+        "G04",
+        "G06"
+      ]
+    ],
+    "stateReasons": {
+      "G01": "Đã thăm trong fixture",
+      "G02": "Trung tính: không gán trạng thái",
+      "G03": "Đang xét",
+      "G04": "Chưa thăm",
+      "G05": "Thuộc kết quả giả lập",
+      "G06": "Bản ghi mẫu có ngày 31/02/2000 không hợp lệ"
+    }
+  },
+  "trace": {
+    "nodes": [
+      {
+        "id": "A",
+        "label": "A",
+        "cx": 1.85,
+        "cy": 2.9
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "cx": 3.25,
+        "cy": 2.08
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "cx": 3.25,
+        "cy": 3.72
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "cx": 4.65,
+        "cy": 2.9
+      }
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "frames": [
+      {
+        "current": "A",
+        "queue": [],
+        "states": {
+          "A": "active",
+          "B": "unvisited",
+          "C": "unvisited",
+          "D": "unvisited"
+        },
+        "parents": {
+          "A": "—",
+          "B": "—",
+          "C": "—",
+          "D": "—"
+        }
+      },
+      {
+        "current": "B",
+        "queue": [
+          "C"
+        ],
+        "states": {
+          "A": "visited",
+          "B": "active",
+          "C": "unvisited",
+          "D": "unvisited"
+        },
+        "parents": {
+          "A": "—",
+          "B": "A",
+          "C": "A",
+          "D": "—"
+        }
+      }
+    ],
+    "definition": "BFS processing-state fixture: Unvisited means not yet taken for processing; queue can contain unprocessed nodes. Snapshots occur immediately after dequeue. Not a repository execution."
+  },
+  "comparison": {
+    "categories": [
+      "A",
+      "B",
+      "C"
+    ],
+    "values": [
+      8,
+      5,
+      7
+    ],
+    "unit": "lượt xử lý giả lập"
+  }
+}

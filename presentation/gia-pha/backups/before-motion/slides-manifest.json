@@ -1,0 +1,80 @@
+[
+  {
+    "index": 1,
+    "id": "fg-motivation",
+    "title": "Lưu quan hệ trực tiếp. Trả lời câu hỏi nhiều đời.",
+    "notes": "Bắt đầu từ nhu cầu quản lý và truy vấn gia phả. Danh sách người và các quan hệ trực tiếp là dữ liệu gốc cần thiết. Người dùng lại hỏi về một vùng gia phả hoặc một mối liên hệ đi qua nhiều người trung gian. Phần này xây mô hình phục vụ hai loại câu hỏi đó; chưa trình bày thuật toán chi tiết. Dữ liệu gồm tám nhân vật giả lập. ID là định danh; tên chỉ giúp kể ví dụ. Khi đọc đồ thị, luôn giữ chiều mũi tên từ phụ huynh đến con. Chuyển tiếp: dữ liệu trực tiếp chứa đủ mắt xích, nhưng muốn trả lời câu hỏi nhiều đời phải nối chúng lại."
+  },
+  {
+    "index": 2,
+    "id": "fg-multihop",
+    "title": "Quan hệ xa nằm trong chuỗi quan hệ trực tiếp",
+    "notes": "Dùng câu hỏi P01 có phải tổ tiên của P08 để làm rõ khoảng cách giữa cách lưu dữ liệu và cách đặt truy vấn. Khi lần lượt mở các mắt xích, ta thấy P08 có phụ huynh P06, P06 có phụ huynh P03, rồi P03 có phụ huynh P01. Đây là minh họa cách ghép quan hệ theo dữ liệu, không phải trace của một thuật toán Java đã chạy. Đi ngược khi tra tổ tiên không làm thay đổi chiều cạnh gốc. Lưu trực tiếp vẫn đủ về mặt thông tin; bất tiện nằm ở việc phải tự ghép, giới hạn phạm vi và giữ bằng chứng mỗi khi hỏi."
+  },
+  {
+    "index": 3,
+    "id": "fg-input",
+    "title": "Một lần xử lý: người, quan hệ và một truy vấn",
+    "notes": "Tách dữ liệu đầu vào thành ba khối. Mỗi người có ID, tên và giới tính; thuật toán định danh bằng ID, không dùng tên để nối quan hệ. Một cạnh chỉ dùng hai ID đã tồn tại. Mỗi lần chạy có một truy vấn thuộc một trong hai loại được hỗ trợ. Tầng input chịu trách nhiệm kiểm tra và chuẩn hóa trước khi các module thuật toán nhận graph. Không dùng slide này để giảng lại parser hoặc toàn bộ bảng mã lỗi. Nhấn mạnh rằng tên thiếu hay dữ liệu thiếu phụ huynh không đồng nghĩa input sai; thuật toán chỉ được sử dụng những quan hệ thực sự có."
+  },
+  {
+    "index": 4,
+    "id": "fg-family-query",
+    "title": "Chọn người trung tâm. Lấy đúng vùng cần xem.",
+    "notes": "Giữ P06 làm người trung tâm rồi đổi hướng và số đời để người xem nhận ra phạm vi thay đổi. Khi k bằng một, chỉ còn target. Khi k bằng hai và BOTH, kết quả gồm P03, P05, P06 và P08; không kéo thêm P07 vì người đó không phải tổ tiên hay hậu duệ của P06. Tối đa k trừ một cạnh áp dụng cho từng hướng, nên BOTH có thể trải trên hai k trừ một hàng. Những node ngoài phạm vi chỉ được làm nhạt để đối chiếu với graph gốc. Chúng không thuộc kết quả thuật toán. Không tạo thêm người giả để lấp một thế hệ thiếu."
+  },
+  {
+    "index": 5,
+    "id": "fg-common-query",
+    "title": "Ba đời: bản thân, cha/mẹ, ông/bà",
+    "notes": "Project quy ước đời thứ nhất là người đang xét, đời thứ hai là cha mẹ và đời thứ ba là ông bà. Vì vậy khoảng cách tối đa từ mỗi người đến tổ tiên là hai cạnh. Tập xét có chứa chính người đó để cũng nhận ra quan hệ trực hệ gần. Trong dữ liệu này, tập của P06 và P07 giao nhau tại P01, P02. Các đường bằng chứng đi từ người nguồn lên tổ tiên; chiều đọc đường khác chiều lưu cạnh. Kết quả phải giữ tất cả đường trong giới hạn, không chỉ đường ngắn nhất. Phạm vi ba đời là quy ước thuật toán của project, không phải kết luận pháp lý hay kết luận huyết thống tuyệt đối."
+  },
+  {
+    "index": 6,
+    "id": "fg-model",
+    "title": "Ánh xạ dữ liệu thành G = (V, E)",
+    "notes": "Chuyển từ mô tả dữ liệu sang mô hình toán học bằng một ánh xạ cụ thể. Danh sách người tạo tập đỉnh V, mỗi ID tạo đúng một đỉnh. Danh sách quan hệ tạo tập cạnh E, mỗi bản ghi phụ huynh–con tạo cặp có thứ tự p, c. Nhấn từng bản ghi để thấy nó khớp với node hoặc cạnh nào. Tên và giới tính không quyết định cấu trúc liên kết; chúng là thuộc tính được giữ cùng người đó. Giới tính được dùng ở bước gắn nhãn quan hệ về sau, không cần mã hóa bằng màu hoặc hình của node ở phần mô hình hóa này."
+  },
+  {
+    "index": 7,
+    "id": "fg-direction",
+    "title": "Một cạnh. Hai hướng truy cập khác nhau.",
+    "notes": "Một cạnh có thứ tự vì vai trò hai người không đối xứng. P03 là phụ huynh của P06 không có nghĩa P06 là phụ huynh của P03. Từ P06 đi xuôi chỉ gặp con P08. Đọc theo chiều ngược gặp hai phụ huynh P03 và P05. Hai thao tác này dùng cùng một đồ thị và cùng dữ liệu cạnh. Khi muốn truy cập ngược hiệu quả, ta xây chỉ mục phụ huynh thay vì biến cạnh thành vô hướng. Chuyển tiếp từ lý do có hướng sang tính chất không chu trình: nếu một vòng có hướng tồn tại thì chính mô hình quan hệ huyết thống bị mâu thuẫn."
+  },
+  {
+    "index": 8,
+    "id": "fg-dag",
+    "title": "Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình",
+    "notes": "Bản dữ liệu chính là DAG. Cạnh P08 đến P01 chỉ là một thử nghiệm phản ví dụ: nó đóng vòng P01 đến P03 đến P06 đến P08 rồi quay về P01. Nếu chấp nhận vòng đó, P01 có đường đi xuống để trở lại chính mình, tức trở thành tổ tiên của chính mình. Vì vậy validator phải từ chối cạnh gây chu trình trước khi gọi thuật toán. Phản ví dụ được hiển thị bằng cạnh đỏ đứt nét và nhãn không hợp lệ; nó không được thêm vào fixture gốc. Không nói rằng mọi DAG đều là gia phả hợp lệ: không chu trình chỉ là một trong các ràng buộc của input."
+  },
+  {
+    "index": 9,
+    "id": "fg-not-tree",
+    "title": "Giữ một người một lần. Giữ mọi liên kết thực sự có.",
+    "notes": "Từ cây trong tên gọi đời thường cây gia phả không nên suy ra cấu trúc dữ liệu phải là cây trong lý thuyết đồ thị. P06 có hai cạnh vào từ P03 và P05, trong khi một cây có gốc hướng xuống chỉ cho mỗi đỉnh khác gốc đúng một phụ huynh. Hơn nữa, P01 và P02 cùng liên hệ tới hai nhánh P03, P04. Nếu bỏ hướng, một vòng có thể xuất hiện, nhưng không tạo đường quay ngược theo chiều mũi tên nên graph vẫn là DAG. Không nhân bản P06 hay tổ tiên chung để ép hình ảnh thành cây: điều đó làm sai số người và làm mất việc dùng chung một định danh."
+  },
+  {
+    "index": 10,
+    "id": "fg-adjacency",
+    "title": "Muốn tìm con của p? Đọc children[p].",
+    "notes": "Chuyển tập cạnh thành danh sách kề để không quét lại mọi cạnh mỗi khi hỏi các con của một người. Với mỗi ID, lưu một danh sách các childId xuất hiện ở đầu ra cạnh. P01 có P03, P04; P06 có P08; P08 có danh sách rỗng. Hàng rỗng vẫn tồn tại vì người đó vẫn là một đỉnh, dù không có cạnh đi ra. Trong minh họa này, thứ tự các ID trong mỗi hàng giữ theo thứ tự bản ghi cạnh đầu vào. Bấm các hàng để thấy dữ liệu và mũi tên khớp nhau. Chi phí bộ nhớ sẽ được đếm sau khi bổ sung chỉ mục ngược."
+  },
+  {
+    "index": 11,
+    "id": "fg-reverse-adjacency",
+    "title": "Muốn tìm phụ huynh của c? Đọc parents[c].",
+    "notes": "Tạo danh sách kề ngược bằng cách đọc cùng mỗi cạnh p, c và đưa p vào parents của c. Ví dụ parents của P06 là P03, P05. Đây là chỉ mục truy cập đi ngược, còn định nghĩa cạnh vẫn là phụ huynh đến con. Không đảo mũi tên trong hình. Hai chỉ mục phục vụ hai kiểu truy vấn: children cho hướng hậu duệ, parents cho hướng tổ tiên. Khi lưu cả hai, mỗi cạnh tạo một tham chiếu trong children và một trong parents; ta chưa nhân đôi số quan hệ gốc về mặt ngữ nghĩa. Đây là điểm dẫn sang cách đếm không gian."
+  },
+  {
+    "index": 12,
+    "id": "fg-memory",
+    "title": "Lưu theo số người và số quan hệ: O(|V| + |E|)",
+    "notes": "Không suy từ tám cộng tám thành mười sáu byte. Đây là phép đếm thành phần trong mô hình danh sách kề. Có V mục cho các danh sách của đỉnh và tổng cộng E tham chiếu láng giềng vì mỗi cạnh có hướng chỉ xuất hiện một lần trong chỉ mục xuôi. Nếu thêm chỉ mục ngược, tổng này tăng theo hệ số hai, vẫn cùng bậc V cộng E. Bảng thuộc tính người cần tuyến tính theo V khi số trường cố định và coi mỗi giá trị hoặc tham chiếu có kích thước hằng. Nếu tính nội dung chuỗi dài tùy ý thì cộng tổng độ dài chuỗi. Không gian trả về của truy vấn hay toàn bộ các đường bằng chứng là phần khác, không được gộp vào kết luận chi phí lưu chỉ mục."
+  },
+  {
+    "index": 13,
+    "id": "fg-ready",
+    "title": "Mô hình thống nhất. Hai hướng truy vấn rõ ràng.",
+    "notes": "Khép lại phần bài toán và mô hình hóa bằng ba quyết định đã được chứng minh qua cùng một ví dụ: ID định danh một người; cạnh có hướng thể hiện phụ huynh đến con và graph hợp lệ không chu trình; hai danh sách kề cho phép truy cập theo đúng hướng truy vấn. Đây là nền tảng cho các phần tiếp theo về sắp xếp topo, lấy đồ thị con, gắn nhãn và tìm tổ tiên chung. Không coi phần mô phỏng giao diện vừa xem là kết quả tích hợp hay thực thi các module Java. Phần này chỉ minh họa đúng quy ước dữ liệu và chuẩn bị cho giải thích thuật toán."
+  }
+]

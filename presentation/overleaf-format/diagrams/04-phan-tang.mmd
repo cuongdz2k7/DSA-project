@@ -1,0 +1,47 @@
+flowchart TB
+subgraph G3["+3"]
+ P01["P01 · Nam
+Ông · Cụ ông"]
+ P02["P02 · Nữ
+Bà · Cụ bà"]
+ P03["P03 · Nam
+Cụ ông"]
+ P04["P04 · Nữ
+Cụ bà"]
+end
+subgraph G2["+2"]
+ P05["P05 · Nam
+Bố · Ông"]
+ P06["P06 · Nữ
+Bà"]
+end
+subgraph G1["+1"]
+ P07["P07 · Nữ
+Mẹ"]
+end
+subgraph G0["0"]
+ P08["P08 · Chưa rõ
+Bản thân"]
+end
+P01 --> P05
+P02 --> P05
+P03 --> P06
+P04 --> P06
+P05 --> P07
+P06 --> P07
+P07 --> P08
+P05 -.-> P08
+class P01,P03,P05 base;
+class P02,P04,P06,P07 female;
+class P08 focus;
+style G3 fill:#f0f6fc,stroke:#c5d8eb,color:#365b7a;
+style G2 fill:#f5f1fc,stroke:#d5c7ed,color:#5c438a;
+style G1 fill:#fff6ec,stroke:#ecd6b7,color:#80532b;
+style G0 fill:#edf8f2,stroke:#b9deca,color:#28664a;
+linkStyle 7 stroke:#8764bd,stroke-width:2px;
+
+classDef base fill:#eff6ff,stroke:#6889a8,color:#18334e,stroke-width:1.6px;
+classDef focus fill:#e0f3eb,stroke:#258566,color:#12513f,stroke-width:2.5px;
+classDef female fill:#f3effc,stroke:#9281b6,color:#49356d,stroke-width:1.6px;
+classDef active fill:#ddf5e6,stroke:#388a62,color:#164c32,stroke-width:2px;
+linkStyle default stroke:#577994,stroke-width:1.8px;

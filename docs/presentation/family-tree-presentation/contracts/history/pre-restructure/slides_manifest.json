@@ -1,0 +1,1145 @@
+{
+  "schema_version": "1.0",
+  "source_path": "docs\\presentation\\templates\\Invoice Theme for SME by Slidesgo.pptx",
+  "slide_count": 52,
+  "slides": [
+    {
+      "slide_index": 0,
+      "slide_number": 1,
+      "layout_name": "TITLE",
+      "layout_id": "7e8f21e16c9c",
+      "title": "Invoice Theme for SME",
+      "visible_text": [
+        "Invoice Theme for SME",
+        "Here is where your presentation begins"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_001.png"
+    },
+    {
+      "slide_index": 1,
+      "slide_number": 2,
+      "layout_name": "TITLE_AND_BODY_1",
+      "layout_id": "941f87118f94",
+      "title": "Contents of this template",
+      "visible_text": [
+        "Contents of this template",
+        "You can delete this slide when you’re done editing the presentation",
+        "For more info: Slidesgo | Blog | FAQs",
+        "You can visit our sister projects: Freepik | Flaticon | Storyset | Wepik | Videvo"
+      ],
+      "stats": {
+        "text_shape_count": 4,
+        "chart_count": 0,
+        "table_count": 1,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 1
+      },
+      "screenshot_path": "slide_screenshots/slide_002.png"
+    },
+    {
+      "slide_index": 2,
+      "slide_number": 3,
+      "layout_name": "BLANK_1_1_1_1_1_1",
+      "layout_id": "8efe2d2552aa",
+      "title": "Table of contents",
+      "visible_text": [
+        "Table of contents",
+        "01",
+        "04",
+        "02",
+        "05",
+        "03",
+        "06",
+        "Name of the section",
+        "Name of the section",
+        "Name of the section",
+        "Name of the section",
+        "Name of the section"
+      ],
+      "stats": {
+        "text_shape_count": 13,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_003.png"
+    },
+    {
+      "slide_index": 3,
+      "slide_number": 4,
+      "layout_name": "SECTION_TITLE_AND_DESCRIPTION",
+      "layout_id": "5a642d3bdb8b",
+      "title": "Whoa!",
+      "visible_text": [
+        "Whoa!",
+        "This can be the part of the presentation where you introduce yourself, write your email…"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_004.png"
+    },
+    {
+      "slide_index": 4,
+      "slide_number": 5,
+      "layout_name": "SECTION_HEADER",
+      "layout_id": "b4b64f2c29cc",
+      "title": "Name of the section",
+      "visible_text": [
+        "Name of the section",
+        "01"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_005.png"
+    },
+    {
+      "slide_index": 5,
+      "slide_number": 6,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1",
+      "layout_id": "fd2c0a9a0670",
+      "title": "Do you need longer text?",
+      "visible_text": [
+        "Do you need longer text?",
+        "Speaking of craters, many of them were named after artists or authors who made significant contributions to their respective fields. Mercury takes a little more than 58 days to complete its rotation, so try to imagine how long days must be ",
+        "Mercury is the closest planet to the Sun and the smallest one in the entire Solar System. This planet's name has nothing to do with the liquid metal, since Mercury was named after the Roman messenger god. Despite being closer to the Sun tha"
+      ],
+      "stats": {
+        "text_shape_count": 3,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_006.png"
+    },
+    {
+      "slide_index": 6,
+      "slide_number": 7,
+      "layout_name": "ONE_COLUMN_TEXT_1",
+      "layout_id": "3db3a5c655e3",
+      "title": "The slide title goes here!",
+      "visible_text": [
+        "The slide title goes here!",
+        "Do you know what helps you make your point crystal clear? Lists like this one: They’re simple You can organize your ideas clearly You’ll never forget to buy milk! And the most important thing: the audience won’t miss the point of your prese"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_007.png"
+    },
+    {
+      "slide_index": 7,
+      "slide_number": 8,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1",
+      "layout_id": "d06a8f45b084",
+      "title": "You can divide the content",
+      "visible_text": [
+        "You can divide the content",
+        "Venus has a beautiful name and is the second planet from the Sun. It’s terribly hot—even hotter than Mercury—and its atmosphere is extremely poisonous. It’s the second-brightest natural object in the night sky after the Moon",
+        "Mercury is the closest planet to the Sun and the smallest one in the Solar System—it’s only a bit larger than the Moon. This planet’s name has nothing to do with the liquid metal, since Mercury was named after the Roman messenger god",
+        "Mercury",
+        "Venus"
+      ],
+      "stats": {
+        "text_shape_count": 5,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_008.png"
+    },
+    {
+      "slide_index": 8,
+      "slide_number": 9,
+      "layout_name": "CUSTOM_6",
+      "layout_id": "1d5b51a9ebe3",
+      "title": "Here are three important ideas",
+      "visible_text": [
+        "Here are three important ideas",
+        "Jupiter is a gas giant and the biggest planet in the Solar System. It's the fourth-brightest object in the night sky and was named after the Roman god of the skies",
+        "Venus has a beautiful name and is the second planet from the Sun. It’s terribly hot and its atmosphere is poisonous. It’s the second-brightest natural object in the night sky",
+        "Saturn is a gas giant and has several rings. This planet is composed mostly of hydrogen and helium. It’s the sixth planet from the Sun and was named after a Roman god too",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "stats": {
+        "text_shape_count": 7,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_009.png"
+    },
+    {
+      "slide_index": 9,
+      "slide_number": 10,
+      "layout_name": "CUSTOM_5",
+      "layout_id": "b9017f0de070",
+      "title": "Divide the content into four ideas",
+      "visible_text": [
+        "Despite being red, Mars is actually a cold place. It’s full of iron oxide dust, which gives the planet its reddish cast, and it’s made of basalt",
+        "Venus has a beautiful name and is the second planet from the Sun. It’s terribly hot and its atmosphere is extremely poisonous",
+        "Jupiter is a gas giant and the biggest planet in the Solar System. It’s the fourth-brightest object in the night sky and was named after a god",
+        "Saturn is a gas giant and has several rings. It’s composed mostly of hydrogen and helium. It’s the sixth planet from the Sun",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Divide the content into four ideas"
+      ],
+      "stats": {
+        "text_shape_count": 9,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_010.png"
+    },
+    {
+      "slide_index": 10,
+      "slide_number": 11,
+      "layout_name": "CUSTOM_7",
+      "layout_id": "f8f8fe53229e",
+      "title": "Reviewing concepts is a good idea",
+      "visible_text": [
+        "Reviewing concepts is a good idea",
+        "Despite being red, Mars is actually a cold place. It’s full of iron oxide dust, which gives the planet its reddish cast",
+        "Venus has a beautiful name and is the second planet from the Sun. It’s terribly hot, even hotter than Mercury",
+        "Earth is the third planet from the Sun and the only one in the Solar System that harbors life. We all live on this planet",
+        "Saturn is a gas giant and has rings. It's composed mostly of hydrogen and helium. It’s the sixth planet from the Sun",
+        "Neptune is the farthest planet from the Sun. It’s also the fourth-largest planet by diameter in the Solar System",
+        "Jupiter is a gas giant and the biggest planet in the Solar System. It’s the fourth-brightest object in the night sky",
+        "Mars",
+        "Venus",
+        "Neptune",
+        "Earth",
+        "Saturn"
+      ],
+      "stats": {
+        "text_shape_count": 13,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_011.png"
+    },
+    {
+      "slide_index": 11,
+      "slide_number": 12,
+      "layout_name": "MAIN_POINT",
+      "layout_id": "b70aad3df643",
+      "title": "Awesome words",
+      "visible_text": [
+        "Awesome words"
+      ],
+      "stats": {
+        "text_shape_count": 1,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 1,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_012.png"
+    },
+    {
+      "slide_index": 12,
+      "slide_number": 13,
+      "layout_name": "BLANK_1_1",
+      "layout_id": "38c7a85854d9",
+      "title": "—Someone Famous",
+      "visible_text": [
+        "“This is a quote, words full of wisdom that someone important said and that can inspire the reader”",
+        "—Someone Famous"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_013.png"
+    },
+    {
+      "slide_index": 13,
+      "slide_number": 14,
+      "layout_name": "CAPTION_ONLY",
+      "layout_id": "9ef867d4d127",
+      "title": "A picture is worth a thousand words",
+      "visible_text": [
+        "A picture is worth a thousand words"
+      ],
+      "stats": {
+        "text_shape_count": 1,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 2,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_014.png"
+    },
+    {
+      "slide_index": 14,
+      "slide_number": 15,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "A picture always reinforces the concept",
+      "visible_text": [
+        "A picture always reinforces the concept",
+        "Images reveal large amounts of data, so remember: use an image instead of a long text. Your audience will appreciate it"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_015.png"
+    },
+    {
+      "slide_index": 15,
+      "slide_number": 16,
+      "layout_name": "BIG_NUMBER",
+      "layout_id": "ad80f886d086",
+      "title": "98,300,000",
+      "visible_text": [
+        "98,300,000",
+        "Big numbers catch your audience’s attention"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 2,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_016.png"
+    },
+    {
+      "slide_index": 16,
+      "slide_number": 17,
+      "layout_name": "CUSTOM_8",
+      "layout_id": "698053a23fda",
+      "title": "9h 55m 23s",
+      "visible_text": [
+        "Jupiter’s rotation period",
+        "9h 55m 23s",
+        "333,000",
+        "The Sun’s mass compared to Earth’s",
+        "386,000 km",
+        "The distance between Earth and the Moon"
+      ],
+      "stats": {
+        "text_shape_count": 6,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 2,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_017.png"
+    },
+    {
+      "slide_index": 17,
+      "slide_number": 18,
+      "layout_name": "TITLE_ONLY",
+      "layout_id": "8e81db00e601",
+      "title": "Let’s use some percentages",
+      "visible_text": [
+        "Let’s use some percentages",
+        "Mercury is the closest planet to the Sun and the smallest one of them all",
+        "Mercury",
+        "Venus has a beautiful name and is the second planet from the Sun",
+        "Venus",
+        "Despite being red, Mars is actually a cold place. It’s full of iron oxide dust",
+        "Mars",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "stats": {
+        "text_shape_count": 13,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 3,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_018.png"
+    },
+    {
+      "slide_index": 18,
+      "slide_number": 19,
+      "layout_name": "TITLE_ONLY_1",
+      "layout_id": "8483933bf23e",
+      "title": "This is a map",
+      "visible_text": [
+        "This is a map",
+        "Follow the link in the map to modify its data and then paste the new one here. For more info, click here",
+        "Venus",
+        "Venus is very hot",
+        "Mercury",
+        "Mercury is small",
+        "Mars",
+        "Mars is very cold",
+        "Earth",
+        "Earth has life"
+      ],
+      "stats": {
+        "text_shape_count": 14,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 1,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_019.png"
+    },
+    {
+      "slide_index": 19,
+      "slide_number": 20,
+      "layout_name": "TITLE_ONLY_2",
+      "layout_id": "ba261b190b3c",
+      "title": "A timeline always works well",
+      "visible_text": [
+        "A timeline always works well",
+        "Step 1",
+        "Venus is a hot planet",
+        "Step 2",
+        "Mercury is very small",
+        "Step 3",
+        "Mars is made of basalt",
+        "Step 4",
+        "Jupiter is a gas giant",
+        "Step 5",
+        "Saturn has rings"
+      ],
+      "stats": {
+        "text_shape_count": 16,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_020.png"
+    },
+    {
+      "slide_index": 20,
+      "slide_number": 21,
+      "layout_name": "TITLE_ONLY",
+      "layout_id": "8e81db00e601",
+      "title": "Infographics are useful",
+      "visible_text": [
+        "Infographics are useful",
+        "Solar System",
+        "Saturn",
+        "Jupiter",
+        "A",
+        "B",
+        "Earth",
+        "C",
+        "Venus",
+        "D",
+        "Venus is a hot planet",
+        "Venus is very hot"
+      ],
+      "stats": {
+        "text_shape_count": 18,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_021.png"
+    },
+    {
+      "slide_index": 21,
+      "slide_number": 22,
+      "layout_name": "TITLE_ONLY_1",
+      "layout_id": "8483933bf23e",
+      "title": "Use tables to represent data",
+      "visible_text": [
+        "Use tables to represent data"
+      ],
+      "stats": {
+        "text_shape_count": 1,
+        "chart_count": 0,
+        "table_count": 1,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_022.png"
+    },
+    {
+      "slide_index": 22,
+      "slide_number": 23,
+      "layout_name": "TITLE_ONLY_2",
+      "layout_id": "ba261b190b3c",
+      "title": "You can use this graph",
+      "visible_text": [
+        "You can use this graph",
+        "Follow the link in the graph to modify its data and then paste the new one here. For more info, click here",
+        "Team 3",
+        "Team 2",
+        "Team 1"
+      ],
+      "stats": {
+        "text_shape_count": 8,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 1,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_023.png"
+    },
+    {
+      "slide_index": 23,
+      "slide_number": 24,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_3",
+      "layout_id": "e42ea20258e8",
+      "title": "Our team",
+      "visible_text": [
+        "John Harris",
+        "Sofia Hill",
+        "Our team",
+        "You can speak a bit about this person here",
+        "You can speak a bit about this person here"
+      ],
+      "stats": {
+        "text_shape_count": 5,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 4,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_024.png"
+    },
+    {
+      "slide_index": 24,
+      "slide_number": 25,
+      "layout_name": "SECTION_HEADER_1",
+      "layout_id": "0637a37c7366",
+      "title": "Name of the section",
+      "visible_text": [
+        "Name of the section",
+        "02"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_025.png"
+    },
+    {
+      "slide_index": 25,
+      "slide_number": 26,
+      "layout_name": "TITLE_ONLY",
+      "layout_id": "8e81db00e601",
+      "title": "Our evolution",
+      "visible_text": [
+        "Our evolution",
+        "2XXX",
+        "Venus is a hot planet",
+        "2XXX",
+        "Mars is made of basalt",
+        "2XXX",
+        "Saturn has rings",
+        "2XXX",
+        "Neptune is an ice giant"
+      ],
+      "stats": {
+        "text_shape_count": 13,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_026.png"
+    },
+    {
+      "slide_index": 26,
+      "slide_number": 27,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_2",
+      "layout_id": "fc565b73aab7",
+      "title": "Our specialists",
+      "visible_text": [
+        "Our specialists",
+        "You can speak a bit about this person here",
+        "You can speak a bit about this person here",
+        "Jimmy Doe",
+        "Sofia Hill",
+        "You can speak a bit about this person here",
+        "You can speak a bit about this person here",
+        "Jenna Smith",
+        "Willian Bones"
+      ],
+      "stats": {
+        "text_shape_count": 9,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 4,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_027.png"
+    },
+    {
+      "slide_index": 27,
+      "slide_number": 28,
+      "layout_name": "TITLE_ONLY",
+      "layout_id": "8e81db00e601",
+      "title": "This is a table",
+      "visible_text": [
+        "This is a table"
+      ],
+      "stats": {
+        "text_shape_count": 1,
+        "chart_count": 0,
+        "table_count": 1,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_028.png"
+    },
+    {
+      "slide_index": 28,
+      "slide_number": 29,
+      "layout_name": "TITLE_ONLY_1",
+      "layout_id": "8483933bf23e",
+      "title": "Your infographic",
+      "visible_text": [
+        "Your infographic",
+        "S",
+        "W",
+        "O",
+        "T",
+        "Mercury is the closest planet to the Sun and the smallest one of them all",
+        "Mercury",
+        "Venus has a beautiful name and is the second planet from the Sun",
+        "Venus",
+        "Despite being red, Mars is actually a cold place. It’s full of iron oxide dust",
+        "Mars",
+        "Neptune is the farthest planet from the Sun. It’s also the fourth-largest planet by diameter in the Solar System"
+      ],
+      "stats": {
+        "text_shape_count": 13,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_029.png"
+    },
+    {
+      "slide_index": 29,
+      "slide_number": 30,
+      "layout_name": "TITLE_ONLY_2",
+      "layout_id": "ba261b190b3c",
+      "title": "Let’s use four percentages",
+      "visible_text": [
+        "Let’s use four percentages",
+        "Mercury is the closest planet to the Sun and the smallest one of them all",
+        "Mercury",
+        "Venus has a beautiful name and is the second planet from the Sun",
+        "Venus",
+        "Despite being red, Mars is actually a cold place. It’s full of iron oxide dust",
+        "Mars",
+        "Neptune is the farthest planet from the Sun. It’s also the fourth-largest planet by diameter in the Solar System",
+        "Neptune",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "stats": {
+        "text_shape_count": 17,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 4,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_030.png"
+    },
+    {
+      "slide_index": 30,
+      "slide_number": 31,
+      "layout_name": "TITLE_AND_TWO_COLUMNS_1_1_1",
+      "layout_id": "3d57fe11f26e",
+      "title": "Overview",
+      "visible_text": [
+        "Overview",
+        "Mercury is the closest planet to the Sun and the smallest one in the entire Solar System. This planet's name has nothing to do with the liquid metal, since Mercury was named after the Roman messenger god. Despite being closer to the Sun tha",
+        "Speaking of craters, many of them were named after artists or authors who made significant contributions to their respective fields. Mercury takes a little more than 58 days to complete its rotation, so try to imagine how long days must be "
+      ],
+      "stats": {
+        "text_shape_count": 3,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 1,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_031.png"
+    },
+    {
+      "slide_index": 31,
+      "slide_number": 32,
+      "layout_name": "CUSTOM_3_1",
+      "layout_id": "84827fc93775",
+      "title": "Thanks!",
+      "visible_text": [
+        "Thanks!",
+        "Do you have any questions? youremail@freepik.com +34 654 321 432 yourwebsite.com",
+        "Please keep this slide for attribution"
+      ],
+      "stats": {
+        "text_shape_count": 3,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_032.png"
+    },
+    {
+      "slide_index": 32,
+      "slide_number": 33,
+      "layout_name": "TITLE_ONLY_1",
+      "layout_id": "8483933bf23e",
+      "title": "Alternatives resources",
+      "visible_text": [
+        "Alternatives resources",
+        "Here's an assortment of alternative resources whose style fits that of this template: Illustrations White abstract background"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 4,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_033.png"
+    },
+    {
+      "slide_index": 33,
+      "slide_number": 34,
+      "layout_name": "TITLE_ONLY_2",
+      "layout_id": "ba261b190b3c",
+      "title": "Resources",
+      "visible_text": [
+        "Resources",
+        "Did you like the resources in this template? Get them on these websites: Illustrations Gradient white monochrome background Photos Office desktop with laptop and a calculator Top view of desk with notebook and laptop Office desktop with lap"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_034.png"
+    },
+    {
+      "slide_index": 34,
+      "slide_number": 35,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Instructions for use",
+      "visible_text": [
+        "Instructions for use",
+        "If you have a free account, in order to use this template, you must credit Slidesgo by keeping the Thanks slide. Please refer to the next slide to read the instructions for premium users. As a Free user, you are allowed to: Modify this temp"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_035.png"
+    },
+    {
+      "slide_index": 35,
+      "slide_number": 36,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Instructions for use (premium users)",
+      "visible_text": [
+        "As a Premium user, you can use this template without attributing Slidesgo or keeping the \"Thanks\" slide. You are allowed to: Modify this template. Use it for both personal and commercial purposes. Hide or delete the “Thanks” slide and the m",
+        "Instructions for use (premium users)"
+      ],
+      "stats": {
+        "text_shape_count": 2,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_036.png"
+    },
+    {
+      "slide_index": 36,
+      "slide_number": 37,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Fonts & colors used",
+      "visible_text": [
+        "#a1a8c0",
+        "This presentation has been made using the following fonts: Prata (https://fonts.google.com/specimen/Prata) Roboto (https://fonts.google.com/specimen/Roboto)",
+        "#000000",
+        "#ffffff",
+        "#e1e5ee",
+        "Fonts & colors used"
+      ],
+      "stats": {
+        "text_shape_count": 10,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_037.png"
+    },
+    {
+      "slide_index": 37,
+      "slide_number": 38,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Storyset",
+      "visible_text": [
+        "Create your Story with our illustrated concepts. Choose the style you like the most, edit its colors, pick the background and layers you want to show and bring them to life with the animator panel! It will boost your presentation. Check out",
+        "Storyset",
+        "Pana",
+        "Amico",
+        "Bro",
+        "Rafiki",
+        "Cuate"
+      ],
+      "stats": {
+        "text_shape_count": 7,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 5,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_038.png"
+    },
+    {
+      "slide_index": 38,
+      "slide_number": 39,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Use our editable graphic resources...",
+      "visible_text": [
+        "You can easily resize these resources without losing quality. To change the color, just ungroup the resource and click on the object you want to change. Then, click on the paint bucket and select the color you want. Group the resource again",
+        "Use our editable graphic resources..."
+      ],
+      "stats": {
+        "text_shape_count": 21,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_039.png"
+    },
+    {
+      "slide_index": 39,
+      "slide_number": 40,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 5,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_040.png"
+    },
+    {
+      "slide_index": 40,
+      "slide_number": 41,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 0,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_041.png"
+    },
+    {
+      "slide_index": 41,
+      "slide_number": 42,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 0,
+        "chart_count": 0,
+        "table_count": 4,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_042.png"
+    },
+    {
+      "slide_index": 42,
+      "slide_number": 43,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 3,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_043.png"
+    },
+    {
+      "slide_index": 43,
+      "slide_number": 44,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 0,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_044.png"
+    },
+    {
+      "slide_index": 44,
+      "slide_number": 45,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "...and our sets of editable icons",
+      "visible_text": [
+        "You can resize these icons without losing quality. You can change the stroke and fill color; just select the icon and click on the paint bucket/pen. In Google Slides, you can also use Flaticon’s extension, allowing you to customize and add ",
+        "...and our sets of editable icons"
+      ],
+      "stats": {
+        "text_shape_count": 11,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_045.png"
+    },
+    {
+      "slide_index": 45,
+      "slide_number": 46,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "visible_text": [
+        "Educational Icons",
+        "Medical Icons"
+      ],
+      "stats": {
+        "text_shape_count": 25,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_046.png"
+    },
+    {
+      "slide_index": 46,
+      "slide_number": 47,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "visible_text": [
+        "Business Icons",
+        "Teamwork Icons"
+      ],
+      "stats": {
+        "text_shape_count": 17,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_047.png"
+    },
+    {
+      "slide_index": 47,
+      "slide_number": 48,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "visible_text": [
+        "Help & Support Icons",
+        "Avatar Icons"
+      ],
+      "stats": {
+        "text_shape_count": 9,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_048.png"
+    },
+    {
+      "slide_index": 48,
+      "slide_number": 49,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "visible_text": [
+        "Creative Process Icons",
+        "Performing Arts Icons"
+      ],
+      "stats": {
+        "text_shape_count": 4,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_049.png"
+    },
+    {
+      "slide_index": 49,
+      "slide_number": 50,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "Nature Icons",
+      "visible_text": [
+        "Nature Icons"
+      ],
+      "stats": {
+        "text_shape_count": 5,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_050.png"
+    },
+    {
+      "slide_index": 50,
+      "slide_number": 51,
+      "layout_name": "CUSTOM",
+      "layout_id": "235642ff0121",
+      "title": "SEO & Marketing Icons",
+      "visible_text": [
+        "SEO & Marketing Icons"
+      ],
+      "stats": {
+        "text_shape_count": 3,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 0,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_051.png"
+    },
+    {
+      "slide_index": 51,
+      "slide_number": 52,
+      "layout_name": "BLANK",
+      "layout_id": "ec514472623a",
+      "title": "",
+      "stats": {
+        "text_shape_count": 0,
+        "chart_count": 0,
+        "table_count": 0,
+        "image_count": 1,
+        "bullet_line_count": 0,
+        "columns_hint": 0
+      },
+      "screenshot_path": "slide_screenshots/slide_052.png"
+    }
+  ]
+}

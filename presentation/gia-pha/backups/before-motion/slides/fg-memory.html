@@ -1,0 +1,50 @@
+<section class="slide fg-slide  " id="fg-memory" data-title="Lưu theo số người và số quan hệ: O(|V| + |E|)">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar">
+<div class="xw-tag">
+<span class="dot">
+</span>12 · Chi phí biểu diễn</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md">Lưu theo số người và số quan hệ: <span class="xw-grad">
+<span data-math="O(|V|+|E|)">
+</span>
+</span>
+</h2>
+<div class="fg-content">
+<div class="fg-memory-grid">
+<div class="xw-card soft-purple">
+<div class="xw-label">Một danh sách kề</div>
+<div class="fg-big-number">8 + 8</div>
+<p>8 mục cho đỉnh, kể cả hàng rỗng.<br>8 tham chiếu láng giềng — mỗi cạnh một lần.</p>
+<div id="memory-one" class="fg-memory-slots">
+</div>
+<div class="fg-equation">
+<span data-math="\sum_{v\in V}\deg^+(v)=|E|">
+</span>
+</div>
+</div>
+<div class="xw-card soft-blue">
+<div class="xw-label">Cả chiều xuôi và chiều ngược</div>
+<div class="fg-big-number">2 × (8 + 8)</div>
+<p>Mỗi chỉ mục có 8 hàng và 8 tham chiếu.<br>Hệ số 2 không đổi bậc tăng trưởng.</p>
+<div id="memory-two" class="fg-memory-slots">
+</div>
+<div class="fg-equation">
+<span data-math="O(2|V|+2|E|)=O(|V|+|E|)">
+</span>
+</div>
+</div>
+</div>
+<div class="fg-takeaway fg-wide">Đếm mục và tham chiếu, không phải byte. Bảng người có số thuộc tính cố định cần thêm O(|V|); độ dài chuỗi và chi tiết runtime không được coi là phép đo bộ nhớ ở đây.</div>
+</div>
+<div class="notes">
+<p>Không suy từ tám cộng tám thành mười sáu byte. Đây là phép đếm thành phần trong mô hình danh sách kề. Có V mục cho các danh sách của đỉnh và tổng cộng E tham chiếu láng giềng vì mỗi cạnh có hướng chỉ xuất hiện một lần trong chỉ mục xuôi. Nếu thêm chỉ mục ngược, tổng này tăng theo hệ số hai, vẫn cùng bậc V cộng E. Bảng thuộc tính người cần tuyến tính theo V khi số trường cố định và coi mỗi giá trị hoặc tham chiếu có kích thước hằng. Nếu tính nội dung chuỗi dài tùy ý thì cộng tổng độ dài chuỗi. Không gian trả về của truy vấn hay toàn bộ các đường bằng chứng là phần khác, không được gộp vào kết luận chi phí lưu chỉ mục.</p>
+<p>Nguồn đối chiếu: Sedgewick và Wayne, Algorithms 4e, <a href="https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Digraph.java">Digraph.java</a>, mô hình adjacency lists và chi phí Θ(V + E).</p>
+</div>
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>12 / 13</span>
+</div>
+</section>

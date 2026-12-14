@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "protectedFilesChecked": 200,
+  "changedProtectedFiles": [],
+  "brokenLinks": [],
+  "decision": "OMML then Microsoft PowerPoint required; proof gate before full deck",
+  "status": "BLOCKED_POWERPOINT_UNAVAILABLE",
+  "newPptxCreatedThisTurn": false,
+  "renderPerformedThisTurn": false,
+  "supersededBy": "LaTeX → SVG-first, user instruction dated 2026-10-22",
+  "historicalStatus": "BLOCKED_POWERPOINT_UNAVAILABLE",
+  "currentStatus": "SUPERSEDED; see math-svg-slide15-pilot/qa-report.json"
+}

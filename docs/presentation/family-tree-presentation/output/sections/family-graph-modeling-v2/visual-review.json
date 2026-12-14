@@ -1,0 +1,190 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_LIMITATIONS",
+  "reviewer": "agent under user delegation; awaiting user delivery review",
+  "slides": [
+    {
+      "slide": 1,
+      "slide_id": "FGM-MOT",
+      "result": "PASS",
+      "content_task": "Quan hệ gián tiếp cần được kiểm tra",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 2,
+      "slide_id": "FGM-PROB",
+      "result": "PASS",
+      "content_task": "Một mô hình phục vụ hai yêu cầu",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 3,
+      "slide_id": "FGM-INPUT",
+      "result": "PASS",
+      "content_task": "Input ghi người và quan hệ trực tiếp",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 4,
+      "slide_id": "FGM-OUTPUT",
+      "result": "PASS",
+      "content_task": "Output cần kết luận cùng bằng chứng",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 5,
+      "slide_id": "FGM-LINK",
+      "result": "PASS",
+      "content_task": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 6,
+      "slide_id": "FGM-MAP",
+      "result": "PASS",
+      "content_task": "Cùng dữ liệu được ánh xạ thành graph",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 7,
+      "slide_id": "FGM-MODEL",
+      "result": "PASS",
+      "content_task": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 8,
+      "slide_id": "FGM-VIEW",
+      "result": "PASS",
+      "content_task": "Gia phả chọn đúng người trong phạm vi",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 9,
+      "slide_id": "FGM-CHECK",
+      "result": "PASS",
+      "content_task": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 10,
+      "slide_id": "FGM-DAG",
+      "result": "PASS",
+      "content_task": "Chu trình có hướng gây tự mâu thuẫn",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 11,
+      "slide_id": "FGM-TREE",
+      "result": "PASS",
+      "content_task": "DAG không nhất thiết là cây có gốc",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 12,
+      "slide_id": "FGM-STORAGE",
+      "result": "PASS",
+      "content_task": "Mô hình và chỉ mục có vai trò riêng",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 13,
+      "slide_id": "FGM-CHILDREN",
+      "result": "PASS",
+      "content_task": "Danh sách con nhóm theo cha/mẹ",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 14,
+      "slide_id": "FGM-PARENTS",
+      "result": "PASS",
+      "content_task": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    },
+    {
+      "slide": 15,
+      "slide_id": "FGM-SPACE",
+      "result": "PASS",
+      "content_task": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "checks": [
+        "Vietnamese text and Prata/Roboto hierarchy readable",
+        "Content/reasoning matches G4 task",
+        "Graph/table truth and semantic labels consistent when present",
+        "No observed clipping or unintended text overlap"
+      ]
+    }
+  ],
+  "finalRenderIdentity": "13 final PNGs byte-identical to individually inspected r1; slides6/14 re-inspected from final r3. All15 re-rendered from final PPTX; all15 identical to r2 except nonvisual shape naming changes. See .build/r3/render-comparison.json.",
+  "templateReference": "Compared with contracts/slide_screenshots/slide_018.png (source TITLE_ONLY); white, black, Prata/Roboto hierarchy and inherited corner artwork preserved.",
+  "remainingWarnings": "10 heuristic lint warnings reviewed in lint-review.json; template embedded-font metadata diagnostics retained.",
+  "powerpointVerified": false
+}

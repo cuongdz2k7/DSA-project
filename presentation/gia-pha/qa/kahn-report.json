@@ -1,0 +1,647 @@
+{
+  "checks": [
+    "51 slide; BFS thêm một slide trace bằng chứng",
+    "Giữ ID gốc và SHA256 nguồn ngoài slide lý thuyết DFS được yêu cầu thay",
+    "40 sự kiện: FIFO, mọi indeg, EDGE trước UPDATE, enqueue đúng lúc 0, kết quả P01–P08",
+    "Giữ đủ mọi mức từ tất cả đường tới P08, gồm P01/P02 [2,3] và P05 [1,2]",
+    "Một dock chung kahn-motivation 1920",
+    "Một dock chung topo-definition 1920",
+    "Một dock chung kahn-preparation 1920",
+    "Một dock chung kahn-explainer 1920",
+    "Một dock chung kahn-trace 1920",
+    "Một dock chung kahn-complexity 1920",
+    "Một dock chung kahn-family-tree 1920",
+    "Một dock chung kahn-motivation 1440",
+    "Một dock chung topo-definition 1440",
+    "Một dock chung kahn-preparation 1440",
+    "Một dock chung kahn-explainer 1440",
+    "Một dock chung kahn-trace 1440",
+    "Một dock chung kahn-complexity 1440",
+    "Một dock chung kahn-family-tree 1440",
+    "Một dock chung kahn-motivation 1366",
+    "Một dock chung topo-definition 1366",
+    "Một dock chung kahn-preparation 1366",
+    "Một dock chung kahn-explainer 1366",
+    "Một dock chung kahn-trace 1366",
+    "Một dock chung kahn-complexity 1366",
+    "Một dock chung kahn-family-tree 1366",
+    "40 DOM snapshots đồng bộ graph, indeg, Q, topoOrder; kết quả giữ đúng 8 node/8 cạnh",
+    "Cạnh đồ thị rải tự do tránh toàn bộ node không liên quan: ",
+    "P05 một node, giữ Bố và Ông ở +2",
+    "Reduced motion không tạo hạt hoặc di chuyển",
+    "TAKE: translate nhóm ngoài giữ nguyên, pop chỉ trên visual bên trong",
+    "Giữa pop node không đổi tọa độ",
+    "Điểm sáng tiến theo cạnh thật trước khi cập nhật indeg",
+    "EDGE chưa giảm indeg sớm",
+    "Pause giữ nguyên điểm sáng và snapshot giữa hiệu ứng",
+    "Resume tiếp tục lượt đang chạy",
+    "UPDATE mới giảm indeg 2 → 1",
+    "Chưa COMPLETE không confetti",
+    "COMPLETE phát đúng một confetti",
+    "Previous rồi Next không phát lại confetti",
+    "Hiện đầy đủ dọn mọi hiệu ứng và không confetti",
+    "Khôi phục topo có chuyển động thực giữa hai bố cục",
+    "Morph kết thúc đúng tọa độ topo",
+    "Rời slide hủy autoplay cũ",
+    "Không sót overlay sau rời slide",
+    "Reset giữa morph khôi phục tọa độ, callback cũ không ghi đè",
+    "Thao tác nhanh không sót tween/token hay đổi snapshot muộn",
+    "Chrome offline: không lỗi JS, asset thiếu hoặc request ngoài",
+    "63 trạng thái/render: không tràn nội dung, nhãn node hoặc chồng dock ở ba kích thước"
+  ],
+  "layouts": [
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1440,
+        900
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-motivation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "topo-definition",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-preparation",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-explainer",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-trace",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-complexity",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    },
+    {
+      "id": "kahn-family-tree",
+      "viewport": [
+        1366,
+        768
+      ],
+      "bad": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "screenshots": [
+    "qa/redesign-renders/kahn-motivation-1920-0.png",
+    "qa/redesign-renders/kahn-motivation-1920-1.png",
+    "qa/redesign-renders/kahn-motivation-1920-2.png",
+    "qa/redesign-renders/topo-definition-1920-0.png",
+    "qa/redesign-renders/topo-definition-1920-1.png",
+    "qa/redesign-renders/topo-definition-1920-2.png",
+    "qa/redesign-renders/kahn-preparation-1920-0.png",
+    "qa/redesign-renders/kahn-preparation-1920-1.png",
+    "qa/redesign-renders/kahn-preparation-1920-2.png",
+    "qa/redesign-renders/kahn-explainer-1920-0.png",
+    "qa/redesign-renders/kahn-explainer-1920-2.png",
+    "qa/redesign-renders/kahn-explainer-1920-3.png",
+    "qa/redesign-renders/kahn-trace-1920-0.png",
+    "qa/redesign-renders/kahn-trace-1920-20.png",
+    "qa/redesign-renders/kahn-trace-1920-39.png",
+    "qa/redesign-renders/kahn-complexity-1920-0.png",
+    "qa/redesign-renders/kahn-complexity-1920-2.png",
+    "qa/redesign-renders/kahn-complexity-1920-4.png",
+    "qa/redesign-renders/kahn-family-tree-1920-0.png",
+    "qa/redesign-renders/kahn-family-tree-1920-2.png",
+    "qa/redesign-renders/kahn-family-tree-1920-3.png",
+    "qa/redesign-renders/kahn-motivation-1440-0.png",
+    "qa/redesign-renders/kahn-motivation-1440-1.png",
+    "qa/redesign-renders/kahn-motivation-1440-2.png",
+    "qa/redesign-renders/topo-definition-1440-0.png",
+    "qa/redesign-renders/topo-definition-1440-1.png",
+    "qa/redesign-renders/topo-definition-1440-2.png",
+    "qa/redesign-renders/kahn-preparation-1440-0.png",
+    "qa/redesign-renders/kahn-preparation-1440-1.png",
+    "qa/redesign-renders/kahn-preparation-1440-2.png",
+    "qa/redesign-renders/kahn-explainer-1440-0.png",
+    "qa/redesign-renders/kahn-explainer-1440-2.png",
+    "qa/redesign-renders/kahn-explainer-1440-3.png",
+    "qa/redesign-renders/kahn-trace-1440-0.png",
+    "qa/redesign-renders/kahn-trace-1440-20.png",
+    "qa/redesign-renders/kahn-trace-1440-39.png",
+    "qa/redesign-renders/kahn-complexity-1440-0.png",
+    "qa/redesign-renders/kahn-complexity-1440-2.png",
+    "qa/redesign-renders/kahn-complexity-1440-4.png",
+    "qa/redesign-renders/kahn-family-tree-1440-0.png",
+    "qa/redesign-renders/kahn-family-tree-1440-2.png",
+    "qa/redesign-renders/kahn-family-tree-1440-3.png",
+    "qa/redesign-renders/kahn-motivation-1366-0.png",
+    "qa/redesign-renders/kahn-motivation-1366-1.png",
+    "qa/redesign-renders/kahn-motivation-1366-2.png",
+    "qa/redesign-renders/topo-definition-1366-0.png",
+    "qa/redesign-renders/topo-definition-1366-1.png",
+    "qa/redesign-renders/topo-definition-1366-2.png",
+    "qa/redesign-renders/kahn-preparation-1366-0.png",
+    "qa/redesign-renders/kahn-preparation-1366-1.png",
+    "qa/redesign-renders/kahn-preparation-1366-2.png",
+    "qa/redesign-renders/kahn-explainer-1366-0.png",
+    "qa/redesign-renders/kahn-explainer-1366-2.png",
+    "qa/redesign-renders/kahn-explainer-1366-3.png",
+    "qa/redesign-renders/kahn-trace-1366-0.png",
+    "qa/redesign-renders/kahn-trace-1366-20.png",
+    "qa/redesign-renders/kahn-trace-1366-39.png",
+    "qa/redesign-renders/kahn-complexity-1366-0.png",
+    "qa/redesign-renders/kahn-complexity-1366-2.png",
+    "qa/redesign-renders/kahn-complexity-1366-4.png",
+    "qa/redesign-renders/kahn-family-tree-1366-0.png",
+    "qa/redesign-renders/kahn-family-tree-1366-2.png",
+    "qa/redesign-renders/kahn-family-tree-1366-3.png",
+    "qa/redesign-renders/edge-travel-mid.png",
+    "qa/redesign-renders/indeg-update-mid.png",
+    "qa/redesign-renders/complete-confetti.png",
+    "qa/redesign-renders/restore-topo-mid.png",
+    "qa/redesign-renders/motivation-layout-mid.png"
+  ],
+  "motionSamples": [
+    {
+      "type": "EDGE",
+      "a": [
+        266.23211669921875,
+        128.06028747558594
+      ],
+      "b": [
+        343.3609313964844,
+        174.8235626220703
+      ]
+    }
+  ],
+  "browser": "156.0.8078.48",
+  "layoutIssues": [],
+  "passed": true
+}

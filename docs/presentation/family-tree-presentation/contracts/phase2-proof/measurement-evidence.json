@@ -1,0 +1,1050 @@
+{
+  "method": "skia-canvas actual font metrics after embedded font registration",
+  "availableFonts": [
+    "Consolas",
+    "Prata",
+    "Roboto",
+    "Roboto Medium"
+  ],
+  "nodes": [
+    {
+      "id": "G01",
+      "fullLabel": "An",
+      "displayLabel": "An",
+      "state": "visited",
+      "shapeId": "3",
+      "box": {
+        "left": 195.9883802929607,
+        "top": 167.1883802929607,
+        "width": 49.6232394140786,
+        "height": 49.6232394140786
+      },
+      "center": {
+        "x": 220.79999999999998,
+        "y": 192
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 19.270000457763672,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 49.6232394140786,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "G02",
+      "fullLabel": "Bình",
+      "displayLabel": "Bình",
+      "state": "neutral",
+      "shapeId": "4",
+      "box": {
+        "left": 354.33008374297253,
+        "top": 162.33008374297253,
+        "width": 59.33983251405491,
+        "height": 59.33983251405491
+      },
+      "center": {
+        "x": 384,
+        "y": 192
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 31.579999923706055,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 59.33983251405491,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "G03",
+      "fullLabel": "Chi",
+      "displayLabel": "Chi",
+      "state": "active",
+      "shapeId": "5",
+      "box": {
+        "left": 276.1295901019511,
+        "top": 271.32959010195117,
+        "width": 52.54081979609771,
+        "height": 52.54081979609771
+      },
+      "center": {
+        "x": 302.4,
+        "y": 297.6
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 23.1200008392334,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 52.54081979609771,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "G04",
+      "fullLabel": "Dũng",
+      "displayLabel": "Dũng",
+      "state": "unvisited",
+      "shapeId": "6",
+      "box": {
+        "left": 563.1844412627637,
+        "top": 265.5844412627637,
+        "width": 64.03111747447272,
+        "height": 64.03111747447272
+      },
+      "center": {
+        "x": 595.2,
+        "y": 297.6
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 37.13999938964844,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 3.796875
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 64.03111747447272,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "G05",
+      "fullLabel": "Em",
+      "displayLabel": "Em",
+      "state": "result",
+      "shapeId": "7",
+      "box": {
+        "left": 194.52572041421558,
+        "top": 376.9257204142156,
+        "width": 52.548559171568826,
+        "height": 52.548559171568826
+      },
+      "center": {
+        "x": 220.79999999999998,
+        "y": 403.20000000000005
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 23.1299991607666,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 52.548559171568826,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "G06",
+      "fullLabel": "Nguyễn Thị Minh Châu",
+      "displayLabel": "G06",
+      "state": "error",
+      "shapeId": "8",
+      "box": {
+        "left": 437.04000034166177,
+        "top": 374.64000034166185,
+        "width": 57.11999931667644,
+        "height": 57.11999931667644
+      },
+      "center": {
+        "x": 465.59999999999997,
+        "y": 403.20000000000005
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 28.8799991607666,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 57.11999931667644,
+      "slide": 1,
+      "graph": "family"
+    },
+    {
+      "id": "A",
+      "fullLabel": "A",
+      "displayLabel": "A",
+      "state": "active",
+      "shapeId": "3",
+      "box": {
+        "left": 155.84503928086912,
+        "top": 256.64503928086907,
+        "width": 43.50992143826183,
+        "height": 43.50992143826183
+      },
+      "center": {
+        "x": 177.60000000000002,
+        "y": 278.4
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.4399995803833,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.50992143826183,
+      "slide": 2,
+      "graph": "trace"
+    },
+    {
+      "id": "B",
+      "fullLabel": "B",
+      "displayLabel": "B",
+      "state": "unvisited",
+      "shapeId": "4",
+      "box": {
+        "left": 290.3939273885738,
+        "top": 178.0739273885738,
+        "width": 43.212145222852406,
+        "height": 43.212145222852406
+      },
+      "center": {
+        "x": 312,
+        "y": 199.68
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 9.970000267028809,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.212145222852406,
+      "slide": 2,
+      "graph": "trace"
+    },
+    {
+      "id": "C",
+      "fullLabel": "C",
+      "displayLabel": "C",
+      "state": "unvisited",
+      "shapeId": "5",
+      "box": {
+        "left": 290.2545903153233,
+        "top": 335.3745903153233,
+        "width": 43.49081936935335,
+        "height": 43.49081936935335
+      },
+      "center": {
+        "x": 312,
+        "y": 357.12
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.40999984741211,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.49081936935335,
+      "slide": 2,
+      "graph": "trace"
+    },
+    {
+      "id": "D",
+      "fullLabel": "D",
+      "displayLabel": "D",
+      "state": "unvisited",
+      "shapeId": "6",
+      "box": {
+        "left": 424.6259175894578,
+        "top": 256.62591758945774,
+        "width": 43.548164821084455,
+        "height": 43.548164821084455
+      },
+      "center": {
+        "x": 446.40000000000003,
+        "y": 278.4
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.5,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.548164821084455,
+      "slide": 2,
+      "graph": "trace"
+    },
+    {
+      "id": "A",
+      "fullLabel": "A",
+      "displayLabel": "A",
+      "state": "visited",
+      "shapeId": "3",
+      "box": {
+        "left": 155.84503928086912,
+        "top": 256.64503928086907,
+        "width": 43.50992143826183,
+        "height": 43.50992143826183
+      },
+      "center": {
+        "x": 177.60000000000002,
+        "y": 278.4
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.4399995803833,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.50992143826183,
+      "slide": 3,
+      "graph": "trace"
+    },
+    {
+      "id": "B",
+      "fullLabel": "B",
+      "displayLabel": "B",
+      "state": "active",
+      "shapeId": "4",
+      "box": {
+        "left": 290.3939273885738,
+        "top": 178.0739273885738,
+        "width": 43.212145222852406,
+        "height": 43.212145222852406
+      },
+      "center": {
+        "x": 312,
+        "y": 199.68
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 9.970000267028809,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.212145222852406,
+      "slide": 3,
+      "graph": "trace"
+    },
+    {
+      "id": "C",
+      "fullLabel": "C",
+      "displayLabel": "C",
+      "state": "unvisited",
+      "shapeId": "5",
+      "box": {
+        "left": 290.2545903153233,
+        "top": 335.3745903153233,
+        "width": 43.49081936935335,
+        "height": 43.49081936935335
+      },
+      "center": {
+        "x": 312,
+        "y": 357.12
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.40999984741211,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": 0.796875
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.49081936935335,
+      "slide": 3,
+      "graph": "trace"
+    },
+    {
+      "id": "D",
+      "fullLabel": "D",
+      "displayLabel": "D",
+      "state": "unvisited",
+      "shapeId": "6",
+      "box": {
+        "left": 424.6259175894578,
+        "top": 256.62591758945774,
+        "width": 43.548164821084455,
+        "height": 43.548164821084455
+      },
+      "center": {
+        "x": 446.40000000000003,
+        "y": 278.4
+      },
+      "font": "Roboto",
+      "fontPt": 12,
+      "measured": {
+        "width": 10.5,
+        "height": 16,
+        "ascent": 12.203125,
+        "descent": -0.203125
+      },
+      "paddingPx": 8,
+      "safetyPx": 2,
+      "requiredDiameterPx": 43.548164821084455,
+      "slide": 3,
+      "graph": "trace"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Cây gia phả và trạng thái",
+      "nodes": [
+        {
+          "id": "G01",
+          "fullLabel": "An",
+          "displayLabel": "An",
+          "state": "visited",
+          "shapeId": "3",
+          "box": {
+            "left": 195.9883802929607,
+            "top": 167.1883802929607,
+            "width": 49.6232394140786,
+            "height": 49.6232394140786
+          },
+          "center": {
+            "x": 220.79999999999998,
+            "y": 192
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 19.270000457763672,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 49.6232394140786
+        },
+        {
+          "id": "G02",
+          "fullLabel": "Bình",
+          "displayLabel": "Bình",
+          "state": "neutral",
+          "shapeId": "4",
+          "box": {
+            "left": 354.33008374297253,
+            "top": 162.33008374297253,
+            "width": 59.33983251405491,
+            "height": 59.33983251405491
+          },
+          "center": {
+            "x": 384,
+            "y": 192
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 31.579999923706055,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 59.33983251405491
+        },
+        {
+          "id": "G03",
+          "fullLabel": "Chi",
+          "displayLabel": "Chi",
+          "state": "active",
+          "shapeId": "5",
+          "box": {
+            "left": 276.1295901019511,
+            "top": 271.32959010195117,
+            "width": 52.54081979609771,
+            "height": 52.54081979609771
+          },
+          "center": {
+            "x": 302.4,
+            "y": 297.6
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 23.1200008392334,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 52.54081979609771
+        },
+        {
+          "id": "G04",
+          "fullLabel": "Dũng",
+          "displayLabel": "Dũng",
+          "state": "unvisited",
+          "shapeId": "6",
+          "box": {
+            "left": 563.1844412627637,
+            "top": 265.5844412627637,
+            "width": 64.03111747447272,
+            "height": 64.03111747447272
+          },
+          "center": {
+            "x": 595.2,
+            "y": 297.6
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 37.13999938964844,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 3.796875
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 64.03111747447272
+        },
+        {
+          "id": "G05",
+          "fullLabel": "Em",
+          "displayLabel": "Em",
+          "state": "result",
+          "shapeId": "7",
+          "box": {
+            "left": 194.52572041421558,
+            "top": 376.9257204142156,
+            "width": 52.548559171568826,
+            "height": 52.548559171568826
+          },
+          "center": {
+            "x": 220.79999999999998,
+            "y": 403.20000000000005
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 23.1299991607666,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 52.548559171568826
+        },
+        {
+          "id": "G06",
+          "fullLabel": "Nguyễn Thị Minh Châu",
+          "displayLabel": "G06",
+          "state": "error",
+          "shapeId": "8",
+          "box": {
+            "left": 437.04000034166177,
+            "top": 374.64000034166185,
+            "width": 57.11999931667644,
+            "height": 57.11999931667644
+          },
+          "center": {
+            "x": 465.59999999999997,
+            "y": 403.20000000000005
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 28.8799991607666,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 57.11999931667644
+        }
+      ],
+      "edges": [
+        {
+          "from": "G01",
+          "to": "G03",
+          "name": "graph_family_edge_G01_to_G03",
+          "shapeId": "9"
+        },
+        {
+          "from": "G02",
+          "to": "G03",
+          "name": "graph_family_edge_G02_to_G03",
+          "shapeId": "10"
+        },
+        {
+          "from": "G03",
+          "to": "G05",
+          "name": "graph_family_edge_G03_to_G05",
+          "shapeId": "11"
+        },
+        {
+          "from": "G03",
+          "to": "G06",
+          "name": "graph_family_edge_G03_to_G06",
+          "shapeId": "12"
+        },
+        {
+          "from": "G04",
+          "to": "G06",
+          "name": "graph_family_edge_G04_to_G06",
+          "shapeId": "13"
+        }
+      ],
+      "tables": []
+    },
+    {
+      "slide": 2,
+      "title": "Duyệt đồ thị: bước 1",
+      "nodes": [
+        {
+          "id": "A",
+          "fullLabel": "A",
+          "displayLabel": "A",
+          "state": "active",
+          "shapeId": "3",
+          "box": {
+            "left": 155.84503928086912,
+            "top": 256.64503928086907,
+            "width": 43.50992143826183,
+            "height": 43.50992143826183
+          },
+          "center": {
+            "x": 177.60000000000002,
+            "y": 278.4
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.4399995803833,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.50992143826183
+        },
+        {
+          "id": "B",
+          "fullLabel": "B",
+          "displayLabel": "B",
+          "state": "unvisited",
+          "shapeId": "4",
+          "box": {
+            "left": 290.3939273885738,
+            "top": 178.0739273885738,
+            "width": 43.212145222852406,
+            "height": 43.212145222852406
+          },
+          "center": {
+            "x": 312,
+            "y": 199.68
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 9.970000267028809,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.212145222852406
+        },
+        {
+          "id": "C",
+          "fullLabel": "C",
+          "displayLabel": "C",
+          "state": "unvisited",
+          "shapeId": "5",
+          "box": {
+            "left": 290.2545903153233,
+            "top": 335.3745903153233,
+            "width": 43.49081936935335,
+            "height": 43.49081936935335
+          },
+          "center": {
+            "x": 312,
+            "y": 357.12
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.40999984741211,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.49081936935335
+        },
+        {
+          "id": "D",
+          "fullLabel": "D",
+          "displayLabel": "D",
+          "state": "unvisited",
+          "shapeId": "6",
+          "box": {
+            "left": 424.6259175894578,
+            "top": 256.62591758945774,
+            "width": 43.548164821084455,
+            "height": 43.548164821084455
+          },
+          "center": {
+            "x": 446.40000000000003,
+            "y": 278.4
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.5,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.548164821084455
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "name": "graph_trace_edge_A_to_B",
+          "shapeId": "7"
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_trace_edge_A_to_C",
+          "shapeId": "8"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_trace_edge_B_to_D",
+          "shapeId": "9"
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "name": "graph_trace_edge_C_to_D",
+          "shapeId": "10"
+        }
+      ],
+      "tables": [
+        {
+          "key": "trace_step1",
+          "values": [
+            [
+              "Node",
+              "Trạng thái",
+              "Cha"
+            ],
+            [
+              "A",
+              "Đang xét",
+              "—"
+            ],
+            [
+              "B",
+              "Chưa thăm",
+              "—"
+            ],
+            [
+              "C",
+              "Chưa thăm",
+              "—"
+            ],
+            [
+              "D",
+              "Chưa thăm",
+              "—"
+            ]
+          ],
+          "x": 5.7,
+          "y": 1.95,
+          "w": 3.45,
+          "rowH": 0.34,
+          "colW": [
+            0.55,
+            2.2,
+            0.7
+          ],
+          "activeRow": 1
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Duyệt đồ thị: bước 2",
+      "nodes": [
+        {
+          "id": "A",
+          "fullLabel": "A",
+          "displayLabel": "A",
+          "state": "visited",
+          "shapeId": "3",
+          "box": {
+            "left": 155.84503928086912,
+            "top": 256.64503928086907,
+            "width": 43.50992143826183,
+            "height": 43.50992143826183
+          },
+          "center": {
+            "x": 177.60000000000002,
+            "y": 278.4
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.4399995803833,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.50992143826183
+        },
+        {
+          "id": "B",
+          "fullLabel": "B",
+          "displayLabel": "B",
+          "state": "active",
+          "shapeId": "4",
+          "box": {
+            "left": 290.3939273885738,
+            "top": 178.0739273885738,
+            "width": 43.212145222852406,
+            "height": 43.212145222852406
+          },
+          "center": {
+            "x": 312,
+            "y": 199.68
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 9.970000267028809,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.212145222852406
+        },
+        {
+          "id": "C",
+          "fullLabel": "C",
+          "displayLabel": "C",
+          "state": "unvisited",
+          "shapeId": "5",
+          "box": {
+            "left": 290.2545903153233,
+            "top": 335.3745903153233,
+            "width": 43.49081936935335,
+            "height": 43.49081936935335
+          },
+          "center": {
+            "x": 312,
+            "y": 357.12
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.40999984741211,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": 0.796875
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.49081936935335
+        },
+        {
+          "id": "D",
+          "fullLabel": "D",
+          "displayLabel": "D",
+          "state": "unvisited",
+          "shapeId": "6",
+          "box": {
+            "left": 424.6259175894578,
+            "top": 256.62591758945774,
+            "width": 43.548164821084455,
+            "height": 43.548164821084455
+          },
+          "center": {
+            "x": 446.40000000000003,
+            "y": 278.4
+          },
+          "font": "Roboto",
+          "fontPt": 12,
+          "measured": {
+            "width": 10.5,
+            "height": 16,
+            "ascent": 12.203125,
+            "descent": -0.203125
+          },
+          "paddingPx": 8,
+          "safetyPx": 2,
+          "requiredDiameterPx": 43.548164821084455
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "name": "graph_trace_edge_A_to_B",
+          "shapeId": "7"
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "name": "graph_trace_edge_A_to_C",
+          "shapeId": "8"
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "name": "graph_trace_edge_B_to_D",
+          "shapeId": "9"
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "name": "graph_trace_edge_C_to_D",
+          "shapeId": "10"
+        }
+      ],
+      "tables": [
+        {
+          "key": "trace_step2",
+          "values": [
+            [
+              "Node",
+              "Trạng thái",
+              "Cha"
+            ],
+            [
+              "A",
+              "Đã thăm",
+              "—"
+            ],
+            [
+              "B",
+              "Đang xét",
+              "A"
+            ],
+            [
+              "C",
+              "Chưa thăm",
+              "A"
+            ],
+            [
+              "D",
+              "Chưa thăm",
+              "—"
+            ]
+          ],
+          "x": 5.7,
+          "y": 1.95,
+          "w": 3.45,
+          "rowH": 0.34,
+          "colW": [
+            0.55,
+            2.2,
+            0.7
+          ],
+          "activeRow": 2
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Bảng gọn và biểu đồ so sánh",
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "key": "comparison",
+          "values": [
+            [
+              "Phương án",
+              "Lượt"
+            ],
+            [
+              "A",
+              "8"
+            ],
+            [
+              "B",
+              "5"
+            ],
+            [
+              "C",
+              "7"
+            ]
+          ],
+          "x": 0.89,
+          "y": 2.02,
+          "w": 3.25,
+          "rowH": 0.38,
+          "colW": [
+            2.25,
+            1
+          ],
+          "activeRow": -1
+        }
+      ]
+    }
+  ]
+}

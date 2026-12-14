@@ -1,0 +1,28 @@
+{
+  "reviewMethod": "Human visual inspection of all eight final exported/reimported slide renders at 1920×1080; reference screenshot slide_022.png inspected. No Microsoft PowerPoint application test.",
+  "reviewedSlides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "passed": [
+    "Vietnamese Prata/Roboto glyphs visually legible",
+    "No observed text overflow; source typography retained",
+    "Two-line IDs/genders centered and inside circles",
+    "Five parent→child arrows visible on final graph, no extra relationship",
+    "Records are visible before graph formalization",
+    "Table coordinates stable on frames1–5; node geometry stable on frames6–8",
+    "N2 uses records and explanatory evidence, not algorithm execution",
+    "Source inherited decorations retained; graph and tables native"
+  ],
+  "reviewPoints": [
+    "Final graph has one crossing between A→D and B→C; there is no junction node at the crossing.",
+    "Eight static frames are a prototype grouping, not an approved section slide count.",
+    "Source embedded-font metadata mismatch warnings retained; no visible glyph defect observed."
+  ]
+}

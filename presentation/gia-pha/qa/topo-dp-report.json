@@ -1,0 +1,255 @@
+{
+  "checks": [
+    "Four query modes match independent bounded-path enumeration; every VISIT receives a complete directional level set",
+    "96 target/depth/direction combinations preserve all levels and selected edges",
+    "Alternative valid topo order and diamond merge: one vertex visit, both contributing edges retained",
+    "All unrelated slide sources preserved; stable IDs and original DFS trace 22 retained",
+    "All four browser traces keep node positions, directional order strip and level table synchronized",
+    "Edge transfer follows correct full direction",
+    "Edge transfer follows correct desc direction",
+    "Pause freezes both directional transfer animations",
+    "Changing mode and leaving clears old particles and playback"
+  ],
+  "errors": [],
+  "layouts": [
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1920,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1920,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1920,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1440,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1440,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1440,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "2"
+    },
+    {
+      "id": "family-builder-method",
+      "width": 1366,
+      "bad": [],
+      "state": "3"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-dp-order",
+      "width": 1366,
+      "bad": [],
+      "state": "1"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "0"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "17"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "34"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "full"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "near"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "both"
+    },
+    {
+      "id": "family-builder-trace",
+      "width": 1366,
+      "bad": [],
+      "state": "desc"
+    }
+  ],
+  "external": [],
+  "screenshots": [
+    "qa\\topo-dp-renders\\family-builder-method-1920-0.png",
+    "qa\\topo-dp-renders\\family-builder-method-1920-2.png",
+    "qa\\topo-dp-renders\\family-builder-method-1920-3.png",
+    "qa\\topo-dp-renders\\family-dp-order-1920-0.png",
+    "qa\\topo-dp-renders\\family-dp-order-1920-1.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1920-0.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1920-17.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1920-34.png",
+    "qa\\topo-dp-renders\\family-builder-method-1440-0.png",
+    "qa\\topo-dp-renders\\family-builder-method-1440-2.png",
+    "qa\\topo-dp-renders\\family-builder-method-1440-3.png",
+    "qa\\topo-dp-renders\\family-dp-order-1440-0.png",
+    "qa\\topo-dp-renders\\family-dp-order-1440-1.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1440-0.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1440-17.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1440-34.png",
+    "qa\\topo-dp-renders\\family-builder-method-1366-0.png",
+    "qa\\topo-dp-renders\\family-builder-method-1366-2.png",
+    "qa\\topo-dp-renders\\family-builder-method-1366-3.png",
+    "qa\\topo-dp-renders\\family-dp-order-1366-0.png",
+    "qa\\topo-dp-renders\\family-dp-order-1366-1.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-0.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-17.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-34.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-full.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-near.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-both.png",
+    "qa\\topo-dp-renders\\family-builder-trace-1366-desc.png"
+  ],
+  "preserved": [
+    "fg-motivation",
+    "fg-multihop",
+    "fg-input",
+    "fg-family-query",
+    "fg-common-query",
+    "chapter-graph-model",
+    "fg-model",
+    "fg-direction",
+    "fg-dag",
+    "fg-not-tree",
+    "fg-adjacency",
+    "fg-reverse-adjacency",
+    "fg-memory",
+    "fg-ready",
+    "chapter-input-validation",
+    "input-pipeline-overview",
+    "input-parse-structure",
+    "input-parent-gender-validation",
+    "input-normalize-model",
+    "chapter-cycle-detection",
+    "dfs-three-states",
+    "dfs-trace-cycle",
+    "dfs-visited-proof",
+    "dfs-cycle-witness",
+    "dfs-complexity",
+    "chapter-kahn",
+    "kahn-motivation",
+    "topo-definition",
+    "kahn-preparation",
+    "kahn-explainer",
+    "kahn-trace",
+    "kahn-complexity",
+    "chapter-family-tree",
+    "family-label-rules",
+    "family-label-trace",
+    "kahn-family-tree"
+  ],
+  "layoutIssues": [],
+  "passed": true
+}

@@ -1,0 +1,835 @@
+{
+  "status": "PASS",
+  "scope": "pre-build planned content only; not final PPTX verification",
+  "approval": {
+    "G1_G4": "approved by user in latest message",
+    "G5": "Specs creation and implementation explicitly delegated without intermediate stop",
+    "scope": "Family Graph Modeling only",
+    "businessCriterion": "Common ancestors within project three-generation window",
+    "audience": "Graph basics known",
+    "duration": "not fixed",
+    "noExtraStructuralSlides": true,
+    "C10": "User explicitly requested writing/applying if missing",
+    "technicalDefaultsOverridden": "User template fonts/colors, C09/C10, no extra cover/disclaimer/end, no arbitrary cards, no fixed role quotas"
+  },
+  "knowledge": {
+    "K01": {
+      "description": "Motivation: nhu cầu nghiệp vụ và quan hệ gián tiếp trước ID/graph",
+      "slides": [
+        "FGM-MOT"
+      ]
+    },
+    "K02": {
+      "description": "Problem Statement: gia phả và kiểm tra hôn nhân cận huyết",
+      "slides": [
+        "FGM-PROB"
+      ]
+    },
+    "K03": {
+      "description": "Input: ID duy nhất, thuộc tính, quan hệ trực tiếp",
+      "slides": [
+        "FGM-INPUT"
+      ]
+    },
+    "K04": {
+      "description": "Gia phả: tham số, phạm vi và dạng kết quả",
+      "slides": [
+        "FGM-OUTPUT",
+        "FGM-VIEW"
+      ]
+    },
+    "K05": {
+      "description": "Kiểm tra: tiêu chí ba đời, kết luận có bằng chứng và giới hạn",
+      "slides": [
+        "FGM-OUTPUT",
+        "FGM-CHECK"
+      ]
+    },
+    "K06": {
+      "description": "Kết hợp records qua cùng ID để suy luận quan hệ gián tiếp",
+      "slides": [
+        "FGM-LINK"
+      ]
+    },
+    "K07": {
+      "description": "Ánh xạ và định nghĩa G=(V,E)",
+      "slides": [
+        "FGM-MAP",
+        "FGM-MODEL"
+      ]
+    },
+    "K08": {
+      "description": "Hướng cạnh và chuỗi quan hệ",
+      "slides": [
+        "FGM-MODEL"
+      ]
+    },
+    "K09": {
+      "description": "Ví dụ gia phả E và lý do chọn/loại",
+      "slides": [
+        "FGM-VIEW"
+      ]
+    },
+    "K10": {
+      "description": "Ví dụ kiểm tra E/D: tiêu chí, A/B, bốn đường và kết luận nghiệp vụ",
+      "slides": [
+        "FGM-CHECK"
+      ]
+    },
+    "K11": {
+      "description": "Directed cycle, lập luận tổng quát, DAG là điều kiện cần",
+      "slides": [
+        "FGM-DAG"
+      ]
+    },
+    "K12": {
+      "description": "DAG/rooted tree, vòng bỏ hướng và không liên thông",
+      "slides": [
+        "FGM-TREE"
+      ]
+    },
+    "K13": {
+      "description": "Model khác storage; đối chiếu implementation tĩnh",
+      "slides": [
+        "FGM-STORAGE"
+      ]
+    },
+    "K14": {
+      "description": "Định nghĩa và quy tắc children",
+      "slides": [
+        "FGM-CHILDREN"
+      ]
+    },
+    "K15": {
+      "description": "Định nghĩa parents, lookup ngược và giới hạn trực tiếp",
+      "slides": [
+        "FGM-PARENTS"
+      ]
+    },
+    "K16": {
+      "description": "Suy ra bộ nhớ O(n+m), hai chỉ mục và giả định",
+      "slides": [
+        "FGM-SPACE"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "slide_id": "FGM-MOT",
+      "field": "message",
+      "text": "Quan hệ gián tiếp cần được kiểm tra",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "knowledge",
+      "text": "Một người muốn xem nhánh tổ tiên. Một cặp người cần kiểm tra hôn nhân cận huyết.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "reasoning",
+      "text": "Ghi chép xác nhận từng quan hệ trực tiếp. Câu trả lời lại phụ thuộc nhiều quan hệ nối tiếp.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "conclusion",
+      "text": "Cần kết hợp đúng quan hệ, giới hạn phạm vi và giữ căn cứ cho kết luận.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "message",
+      "text": "Một mô hình phục vụ hai yêu cầu",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "knowledge",
+      "text": "Kiểm tra hôn nhân cận huyết",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "reasoning",
+      "text": "Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "conclusion",
+      "text": "Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "message",
+      "text": "Input ghi người và quan hệ trực tiếp",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "knowledge",
+      "text": "ID duy nhất nhận diện một người.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "reasoning",
+      "text": "Cùng ID nối đúng người giữa\nbảng người và bảng quan hệ.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "conclusion",
+      "text": "C là cha/mẹ của E; chưa phải\ndanh sách toàn bộ tổ tiên E.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "message",
+      "text": "Output cần kết luận cùng bằng chứng",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "knowledge",
+      "text": "Có tổ tiên chung trong ba đời ⇒ thỏa tiêu chí cận huyết của project.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "reasoning",
+      "text": "Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "conclusion",
+      "text": "Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "message",
+      "text": "Nối bản ghi để suy ra quan hệ gián tiếp",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "knowledge",
+      "text": "C là cha/mẹ của E.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "reasoning",
+      "text": "A và B là cha/mẹ của C.\nKết hợp qua cùng ID C để nối hai thế hệ.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "conclusion",
+      "text": "Suy ra: A và B là ông/bà của E.\nKhông cần tạo quan hệ trực tiếp mới A→E.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "message",
+      "text": "Cùng dữ liệu được ánh xạ thành graph",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "knowledge",
+      "text": "ID người: A, B, C, D, E, F",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "message",
+      "text": "Hướng cạnh giữ ý nghĩa cha/mẹ–con",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "knowledge",
+      "text": "V gồm các đỉnh nhận diện bằng ID người. E gồm các cặp có thứ tự (p, c).",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "reasoning",
+      "text": "p→c nghĩa p là cha/mẹ của c. Đảo chiều sẽ đổi nghĩa quan hệ.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "conclusion",
+      "text": "Chuỗi A→C→E diễn đạt A là tổ tiên của E qua C.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "message",
+      "text": "Gia phả chọn đúng người trong phạm vi",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "knowledge",
+      "text": "Kết quả: E, C, A, B.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "reasoning",
+      "text": "Đi lên tối đa 2 cạnh nên tới C, A, B.\nD là con của A/B, không là tổ tiên E.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "conclusion",
+      "text": "View giữ người, cạnh và nhãn\nđúng phạm vi yêu cầu.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "message",
+      "text": "Bằng chứng dẫn tới kết luận kiểm tra",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "knowledge",
+      "text": "Tổ tiên chung: A và B.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "reasoning",
+      "text": "Cả hai cùng tới A/B trong 2 cạnh.\nBằng chứng thỏa tiêu chí đã đặt.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "conclusion",
+      "text": "Phát hiện theo tiêu chí cận huyết\ntrong phạm vi project.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "message",
+      "text": "Chu trình có hướng gây tự mâu thuẫn",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "knowledge",
+      "text": "DAG: graph có hướng không có\nchu trình có hướng.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "reasoning",
+      "text": "Một chuỗi con cháu khép kín\nđưa người xuất phát về chính mình:\nngười đó là tổ tiên của chính mình.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "conclusion",
+      "text": "DAG là điều kiện cần, chưa thay\nmọi quy tắc kiểm tra hợp lệ khác.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "message",
+      "text": "DAG không nhất thiết là cây có gốc",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "knowledge",
+      "text": "Tree: mỗi đỉnh khác gốc có\nmột cạnh vào, toàn cây liên thông.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "reasoning",
+      "text": "C/D có hai cạnh vào; F tách biệt.\nGraph này không thỏa cấu trúc tree.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "conclusion",
+      "text": "Nhiều nhánh riêng nó vẫn có thể là tree.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "message",
+      "text": "Mô hình và chỉ mục có vai trò riêng",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "knowledge",
+      "text": "Graph mô tả người, quan hệ và đường đi.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "reasoning",
+      "text": "Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "conclusion",
+      "text": "Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "message",
+      "text": "Danh sách con nhóm theo cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "knowledge",
+      "text": "p→c: đưa c vào children[p].",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "reasoning",
+      "text": "A→C và A→D cùng vào hàng A.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "conclusion",
+      "text": "Danh sách con nhóm theo cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "message",
+      "text": "Chỉ mục ngược hỗ trợ tra cha/mẹ",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "knowledge",
+      "text": "p→c: đưa p vào parents[c].",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "reasoning",
+      "text": "Với C→E: children[C]=[E], parents[E]=[C]. Cạnh dữ liệu giữ nguyên hướng.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "conclusion",
+      "text": "Tra nhiều thế hệ vẫn phải nối tiếp.",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "message",
+      "text": "Bộ nhớ tăng theo số đỉnh và cạnh",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "knowledge",
+      "text": "n = |V|, m = |E|",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "reasoning",
+      "text": "Mỗi cạnh vào một danh sách theo cha/mẹ nên tổng mục kề bằng m: O(m).",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "conclusion",
+      "text": "Hai chỉ mục có 2n phần quản lý và 2m mục kề, vẫn cùng bậc O(n + m).",
+      "passed": true
+    },
+    {
+      "knowledge": "K01",
+      "passed": true
+    },
+    {
+      "knowledge": "K02",
+      "passed": true
+    },
+    {
+      "knowledge": "K03",
+      "passed": true
+    },
+    {
+      "knowledge": "K04",
+      "passed": true
+    },
+    {
+      "knowledge": "K05",
+      "passed": true
+    },
+    {
+      "knowledge": "K06",
+      "passed": true
+    },
+    {
+      "knowledge": "K07",
+      "passed": true
+    },
+    {
+      "knowledge": "K08",
+      "passed": true
+    },
+    {
+      "knowledge": "K09",
+      "passed": true
+    },
+    {
+      "knowledge": "K10",
+      "passed": true
+    },
+    {
+      "knowledge": "K11",
+      "passed": true
+    },
+    {
+      "knowledge": "K12",
+      "passed": true
+    },
+    {
+      "knowledge": "K13",
+      "passed": true
+    },
+    {
+      "knowledge": "K14",
+      "passed": true
+    },
+    {
+      "knowledge": "K15",
+      "passed": true
+    },
+    {
+      "knowledge": "K16",
+      "passed": true
+    }
+  ],
+  "qualitativeReview": "Every CONTENT/HYBRID has visible premises, rule/reason and conclusion. Theory methods differ by cognitive task; no four-box template. Counterexample supplemented by general cycle argument; space bound derived from edge contribution, not fixture alone.",
+  "specsSha256": "4a8e3a743b03bdd7d7c8773ef008cfa27ae74b37493aea413f82c3ac9be2adb9",
+  "finalTechnicalRevalidation": [
+    {
+      "slide_id": "FGM-MOT",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MOT",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PROB",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-INPUT",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-OUTPUT",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-LINK",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MAP",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-MODEL",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-VIEW",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHECK",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-DAG",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-TREE",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-STORAGE",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-CHILDREN",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-PARENTS",
+      "field": "conclusion",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "message",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "knowledge",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "reasoning",
+      "passed": true
+    },
+    {
+      "slide_id": "FGM-SPACE",
+      "field": "conclusion",
+      "passed": true
+    }
+  ],
+  "originalPreBuildResult": "PASS before first authoring; geometry-only corrections retained text/knowledge and were revalidated"
+}

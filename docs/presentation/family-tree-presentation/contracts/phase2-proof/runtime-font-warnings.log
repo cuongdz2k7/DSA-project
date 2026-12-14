@@ -1,0 +1,5 @@
+[artifact-tool] embedded_font_name_mismatch: EOT family "Roboto Medium" does not match decoded SFNT name "Roboto".
+[artifact-tool] embedded_font_name_mismatch: EOT subfamily "Italic" does not match decoded SFNT name "Medium Italic".
+[artifact-tool] embedded_font_face_mismatch: Decoded font reports weight 600 and italic=false, which does not match the authored regular face (expected weight 300-500 and italic=false).
+[artifact-tool] embedded_font_name_mismatch: EOT family "Open Sans Light" does not match decoded SFNT name "Open Sans".
+[artifact-tool] embedded_font_name_mismatch: EOT subfamily "Italic" does not match decoded SFNT name "Light Italic".

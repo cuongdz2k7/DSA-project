@@ -1,0 +1,39 @@
+<section class="slide fg-slide  " id="fg-dag" data-title="Chu trình có hướng sẽ làm một người thành tổ tiên của chính mình">
+<div class="xw-topline">
+</div>
+<div class="xw-topbar" data-anim="fade-down">
+<div class="xw-tag">
+<span class="dot">
+</span>08 · Tính chất hợp lệ</div>
+<div class="xw-page">FAMILYGRAPH / MÔ HÌNH HÓA</div>
+</div>
+<h2 class="xw-title-md" data-anim="fade-up">Chu trình có hướng sẽ làm một người <span class="xw-grad">thành tổ tiên của chính mình</span>
+</h2>
+<div class="fg-content"><div class="explain-band"><div class="explain-block"><h3>Vì sao từ chối?</h3><ul><li>Một đường có hướng quay về chính người ban đầu khiến người đó thành tổ tiên của chính mình.</li></ul></div><div class="explain-block"><h3>Phản ví dụ</h3><ul><li>Cạnh thử P08 → P01 khép vòng P01 → P03 → P06 → P08 → P01; không được chấp nhận vào fixture.</li></ul></div><div class="explain-block"><h3>Điều kiện cần</h3><ul><li>Không chu trình là một ràng buộc. Một DAG vẫn có thể vi phạm những quy tắc dữ liệu khác.</li></ul></div></div><!-- /explain-band -->
+<div class="fg-split">
+<div class="fg-graph-panel">
+<div data-graph="dag">
+</div>
+</div>
+<div class="fg-side">
+<div class="xw-card">
+<div class="xw-label">Graph gốc</div>
+<h3>Directed Acyclic Graph</h3>
+<p>Có hướng và không có chu trình có hướng — DAG.</p>
+</div>
+<div class="fg-controls">
+<button data-action="cycle-on">Thử thêm P08 → P01</button>
+<button data-action="cycle-off">Bỏ cạnh thử</button>
+</div>
+<div id="cycle-result" class="fg-note" aria-live="polite">
+</div>
+<div class="fg-takeaway">Không chu trình là điều kiện cấu trúc cần thiết; input vẫn cần các kiểm tra ID, cạnh và quy tắc khác.</div>
+</div>
+</div>
+</div>
+
+<div class="xw-footer">
+<span>Bài toán & mô hình hóa đồ thị gia phả</span>
+<span>08 / 28</span>
+</div>
+</section>

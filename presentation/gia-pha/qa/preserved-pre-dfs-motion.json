@@ -1,0 +1,146 @@
+[
+  {
+    "id": "fg-motivation",
+    "sha256": "cd26500a310fdebc66ff54f897a4418ec62af7290e4f8bb43ed90469be200cc2"
+  },
+  {
+    "id": "fg-multihop",
+    "sha256": "34892779ad19a05186c68f8f5450711eaa6ce8f2036b4023401913c21ef01422"
+  },
+  {
+    "id": "fg-input",
+    "sha256": "f3db3159da3d052bd2c84b596327f1bb055958257df26d5ab373d36912bf3c55"
+  },
+  {
+    "id": "fg-family-query",
+    "sha256": "e06d251cd7b618f821ab047c26639f1ce5d1afb4ea1ee0711e5f1b9f175aa8da"
+  },
+  {
+    "id": "fg-common-query",
+    "sha256": "ce52cc5e539a8289986ca0e30a6adf1b289a1740d5369ab9932df09d722313d0"
+  },
+  {
+    "id": "chapter-graph-model",
+    "sha256": "b6b38f72f72dc859995550074c8ba9369110946ce61733dd820d9a4adfa9f602"
+  },
+  {
+    "id": "fg-model",
+    "sha256": "434d898854ed1c375b8c16570b5a3566f8830f63f3f588533deea8f4b8bb1f6f"
+  },
+  {
+    "id": "fg-direction",
+    "sha256": "ea5f83c24c3e78ad25cbf1ff6ef83ad2681514d61da965e6361b7d0c7775b7e1"
+  },
+  {
+    "id": "fg-dag",
+    "sha256": "0fffc56c11e740e6d092f4ad4ed3452bf385babcc88c8c95ae067bd546c38176"
+  },
+  {
+    "id": "fg-not-tree",
+    "sha256": "9c93d8bcaa9ac6714484db2655e47c5e2d6b7a8f6d4091f3346591c8c1129ae9"
+  },
+  {
+    "id": "fg-adjacency",
+    "sha256": "c29b380d9524bd7367cf1d29dbdc09c3aa24145f98bbfffd028ad5991703f690"
+  },
+  {
+    "id": "fg-reverse-adjacency",
+    "sha256": "db1b31129d7f38658765e834236abcf3b959e1f526ad3f70075e39f2600f8abf"
+  },
+  {
+    "id": "fg-memory",
+    "sha256": "c3efcf261b2e1d7072df5b35ffb24b79c6679af0b6cd292ed4584c28e5dbcd57"
+  },
+  {
+    "id": "fg-ready",
+    "sha256": "934a2194e29a5ad4ddb0bdd1305b8f010fd40768d4aac80876d9b6af9dd75db6"
+  },
+  {
+    "id": "chapter-input-validation",
+    "sha256": "e06ea301313dbdd2799d927deb52d55d96ff17e437409bd66bdae8be779c8b36"
+  },
+  {
+    "id": "input-pipeline-overview",
+    "sha256": "15ab2a9e8f12b9258d4a968b634971df324aa74a6cf46eca0b2188d91d378858"
+  },
+  {
+    "id": "input-parse-structure",
+    "sha256": "295afe025c9c620d6d667d93de45db36c763ee39e686cf227f2f849c6e2ef0a5"
+  },
+  {
+    "id": "input-parent-gender-validation",
+    "sha256": "6e95cefa1c050bd6aa7c5e6566c9a84b1e9ef25133416b64518b0d4d0fec0ea2"
+  },
+  {
+    "id": "input-normalize-model",
+    "sha256": "2895e25b702c363d879b43db8de9e8b46e16b2e536fa4f42d93be4634abd8b98"
+  },
+  {
+    "id": "chapter-cycle-detection",
+    "sha256": "d8c4f3d81614655465de67884f94965b1ce19e59b96006d161d3125965c99890"
+  },
+  {
+    "id": "dfs-three-states",
+    "sha256": "db39fb1f98a7aef3800aa865965095189dea4486a066e0eb31f6e19074a51d90"
+  },
+  {
+    "id": "dfs-trace-cycle",
+    "sha256": "6e1890a83f741806d78d8ecf75b982775717a1d37f52a4af3cd9257b1b5d3348"
+  },
+  {
+    "id": "chapter-kahn",
+    "sha256": "6b83dd742b7f0a4583d4859d0ff029decb47a6bf14106d0700d1099f99548546"
+  },
+  {
+    "id": "kahn-motivation",
+    "sha256": "017fc303f139cac84d76e095bccc34c5380294077e458f171436dd5f5d599f57"
+  },
+  {
+    "id": "topo-definition",
+    "sha256": "2ded4c3da40bd4f5d1b41fdce9c9656daecf26c0ce1e5db68db7595803d5c6a0"
+  },
+  {
+    "id": "kahn-preparation",
+    "sha256": "2544df6e4b64d187db490f92f85d7d89d7ce935f4906ac9ee5d3f60bd3b3d0ea"
+  },
+  {
+    "id": "kahn-explainer",
+    "sha256": "ff50bb27a80f9f24df72d7bc253c5f6ba3d92c147377173f212d92c03169b559"
+  },
+  {
+    "id": "kahn-trace",
+    "sha256": "a037099ee82b1e9879d8bb5964a12815aea60b2d0005399f25a3093ac10ec958"
+  },
+  {
+    "id": "kahn-complexity",
+    "sha256": "f0e26f7271b793c32eceb60fc0e13651f447abcc1194177690a29091f05547a9"
+  },
+  {
+    "id": "chapter-family-tree",
+    "sha256": "31930665f0fe19b2f6e87ee91df9444a02d1a12c7d0f9a892ab6217e1c518ef4"
+  },
+  {
+    "id": "family-pipeline-overview",
+    "sha256": "79f58fc461a68b0e311d4d1f407532697d774e2ddfdb306c24f533b4a37deb20"
+  },
+  {
+    "id": "family-builder-method",
+    "sha256": "254b36b8d4459bc0d8da80db328a77d5e41c5728ef3ec5fa69b66a31bf72cd57"
+  },
+  {
+    "id": "family-builder-trace",
+    "sha256": "87d3b9e22d707697d44d1016f2e1e7b5ce0e5f7ff48e4e5dc54869266dab5b57"
+  },
+  {
+    "id": "family-label-rules",
+    "sha256": "8294a7b7bd4cd9d12c7600f7e627b23f9c6850a04a5fc4c2966ae42f4c83c8e4"
+  },
+  {
+    "id": "family-label-trace",
+    "sha256": "633d8746ac88fd14cf9c42b6ee4f6e4b349c9c53f02163c5f628e0f66157f4c0"
+  },
+  {
+    "id": "kahn-family-tree",
+    "sha256": "64607e7ad02ab52f7438aa5979d7a9ae6b8206868f6359a0cbb7b854e5f2ecdb"
+  }
+]

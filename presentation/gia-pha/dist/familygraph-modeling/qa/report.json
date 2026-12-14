@@ -1,0 +1,236 @@
+{
+  "date": "2026-10-22",
+  "browser": "155.0.8059.85",
+  "offline": true,
+  "baselineSlides": 13,
+  "interactionStates": 55,
+  "assertions": [
+    "Fixture: 8 người, 8 cạnh hợp lệ, không trùng ID/cạnh, không chu trình",
+    "Mỗi cạnh xuất hiện đúng một lần trong từng chỉ mục",
+    "Tổ tiên chung và 4 đường bằng chứng đúng giới hạn",
+    "9 công thức KaTeX có HTML và MathML",
+    "ID duy nhất cả slide gốc và overview",
+    "Khung/notes: fg-motivation",
+    "Khung/notes: fg-multihop",
+    "Khung/notes: fg-input",
+    "Khung/notes: fg-family-query",
+    "Khung/notes: fg-common-query",
+    "Khung/notes: fg-model",
+    "Khung/notes: fg-direction",
+    "Khung/notes: fg-dag",
+    "Khung/notes: fg-not-tree",
+    "Khung/notes: fg-adjacency",
+    "Khung/notes: fg-reverse-adjacency",
+    "Khung/notes: fg-memory",
+    "Khung/notes: fg-ready",
+    "Cạnh không bị ẩn khi giảm chuyển động",
+    "Các thẻ kết luận không bị ẩn khi giảm chuyển động",
+    "Mắt xích 0",
+    "Mắt xích 1",
+    "Mắt xích 2",
+    "Mắt xích 3",
+    "Đặt lại mắt xích",
+    "9 phạm vi gia phả đúng; tọa độ node ổn định",
+    "Phím mũi tên của range không đổi slide",
+    "Phần giao nhấn mạnh đúng 2 node",
+    "Bản ghi người → node P01",
+    "Bản ghi người → node P02",
+    "Bản ghi người → node P03",
+    "Bản ghi người → node P04",
+    "Bản ghi người → node P05",
+    "Bản ghi người → node P06",
+    "Bản ghi người → node P07",
+    "Bản ghi người → node P08",
+    "Node SVG hỗ trợ Enter",
+    "Bản ghi quan hệ → cạnh 0",
+    "Bản ghi quan hệ → cạnh 1",
+    "Bản ghi quan hệ → cạnh 2",
+    "Bản ghi quan hệ → cạnh 3",
+    "Bản ghi quan hệ → cạnh 4",
+    "Bản ghi quan hệ → cạnh 5",
+    "Bản ghi quan hệ → cạnh 6",
+    "Bản ghi quan hệ → cạnh 7",
+    "Đi xuôi và truy cập ngược có tập láng giềng đúng",
+    "Cạnh phản ví dụ hiển thị riêng",
+    "Bỏ cạnh phản ví dụ",
+    "Phản ví dụ không sửa fixture gốc",
+    "Không nhân bản người ở trạng thái parents",
+    "Không nhân bản người ở trạng thái shared",
+    "Chỉ mục children[P01] khớp SVG",
+    "Chỉ mục children[P02] khớp SVG",
+    "Chỉ mục children[P03] khớp SVG",
+    "Chỉ mục children[P04] khớp SVG",
+    "Chỉ mục children[P05] khớp SVG",
+    "Chỉ mục children[P06] khớp SVG",
+    "Chỉ mục children[P07] khớp SVG",
+    "Chỉ mục children[P08] khớp SVG",
+    "Chỉ mục parents[P01] khớp SVG",
+    "Chỉ mục parents[P02] khớp SVG",
+    "Chỉ mục parents[P03] khớp SVG",
+    "Chỉ mục parents[P04] khớp SVG",
+    "Chỉ mục parents[P05] khớp SVG",
+    "Chỉ mục parents[P06] khớp SVG",
+    "Chỉ mục parents[P07] khớp SVG",
+    "Chỉ mục parents[P08] khớp SVG",
+    "Giữ cả đường ngắn và dài tới cùng tổ tiên trong giới hạn",
+    "Level xa nhất, đường 0 cạnh, ranh giới và phản ví dụ có kết quả đúng",
+    "Home, End và phím chuyển slide",
+    "Overview mở",
+    "Notes mở và có nội dung",
+    "Presenter mở đủ preview hiện tại, tiếp theo, notes, timer",
+    "Presenter preview đồng bộ khi chuyển slide",
+    "Presenter đồng bộ trạng thái hoàn chỉnh bên trong slide",
+    "Presenter đồng bộ thao tác bắt đầu lại",
+    "Mở trực tiếp bằng ID ổn định",
+    "Canvas fit viewport 1366×768",
+    "Canvas fit viewport 1440×900",
+    "Không lỗi JavaScript, request ngoài hay thiếu asset khi offline"
+  ],
+  "layouts": [
+    {
+      "id": "fg-motivation",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-multihop",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-input",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-family-query",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-common-query",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-model",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-direction",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-dag",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-not-tree",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-adjacency",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-reverse-adjacency",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-memory",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    },
+    {
+      "id": "fg-ready",
+      "overflow": [],
+      "scroll": [
+        1920,
+        1080
+      ],
+      "notes": true
+    }
+  ],
+  "screenshots": [
+    "renders/01-fg-motivation.png",
+    "renders/02-fg-multihop.png",
+    "renders/03-fg-input.png",
+    "renders/04-fg-family-query.png",
+    "renders/05-fg-common-query.png",
+    "renders/06-fg-model.png",
+    "renders/07-fg-direction.png",
+    "renders/08-fg-dag.png",
+    "renders/09-fg-not-tree.png",
+    "renders/10-fg-adjacency.png",
+    "renders/11-fg-reverse-adjacency.png",
+    "renders/12-fg-memory.png",
+    "renders/13-fg-ready.png",
+    "renders/state-family-both-2.png",
+    "renders/state-model-people.png",
+    "renders/state-model-edge.png",
+    "renders/state-invalid-cycle.png",
+    "renders/state-shared-ancestors.png",
+    "renders/state-children-empty-or-final.png",
+    "renders/state-parents-empty-or-final.png",
+    "renders/viewport-1366x768.png",
+    "renders/viewport-1440x900.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "passed": true
+}

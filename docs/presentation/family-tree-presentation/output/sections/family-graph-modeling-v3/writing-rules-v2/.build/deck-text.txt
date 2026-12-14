@@ -1,0 +1,237 @@
+## Slide 01
+- s01_title: Một dòng chưa đủ để hiểu gia phả
+- s01_body_prompt: Mỗi dòng trong hồ sơ chỉ ghi một quan hệ cha/mẹ–con trực tiếp.
+- s01_body_source: Source: Brief project đã thống nhất
+- s01_body_page: 01
+- s01_body_situation_head: Ta muốn biết gì từ các ghi chép ấy?
+- s01_body_situation: Dựng nhánh gia phả — truy xuất các quan hệ cần xem qua nhiều thế hệ. / Kiểm tra hôn nhân cận huyết — theo tiêu chí project: có tổ tiên chung trong phạm vi ba đời hay không.
+- s01_body_need_head: Vì sao phải nối nhiều bản ghi?
+- s01_body_reason: Quan hệ qua nhiều thế hệ nằm trong chuỗi nhiều dòng. Muốn trả lời, ta phải nối đúng các quan hệ trực tiếp và dừng trong phạm vi đã định.
+- s01_body_conclusion: Vì vậy, dữ liệu cần được tổ chức để truy xuất chuỗi quan hệ và giải thích căn cứ cho kết luận.
+## Slide 02
+- s02_title: Một mô hình phục vụ hai yêu cầu
+- s02_body_prompt: Bài toán: từ records, xây dựng mô hình quan hệ có thể truy xuất theo phạm vi của project.
+- s02_body_source: Source: Brief project đã thống nhất
+- s02_body_page: 02
+- s02_body_family_head: Xây dựng gia phả
+- s02_body_family: Xác định những người và quan hệ / thuộc nhánh, hướng và số đời yêu cầu. / Kết quả dùng để trình bày gia phả.
+- s02_body_marriage_head: Kiểm tra hôn nhân / cận huyết
+- s02_body_marriage: Xét cặp người theo tiêu chí tổ tiên chung / trong ba đời của project. Kết luận cần / các đường quan hệ làm bằng chứng.
+- s02_body_reason: Hai yêu cầu dùng cùng quan hệ, nhưng cần hai dạng kết quả khác nhau.
+- s02_body_conclusion: Trước khi chọn mô hình, cần xác định dữ liệu nhận vào và kết quả phải trả.
+## Slide 03
+- s03_title: Input ghi người và quan hệ trực tiếp
+- s03_body_prompt: Dữ liệu giả định A–F được giữ nguyên xuyên suốt phần này.
+- s03_body_source: Source: Fixture giả định A–F
+- s03_body_page: 03
+- s03_body_persons_head: Người
+- s03_body_relations_head: Quan hệ
+- s03_body_identity_head: ID nối dữ liệu
+- s03_body_identity: ID duy nhất nhận diện một người.
+- s03_body_reason: Cùng ID nối đúng người giữa / bảng người và bảng quan hệ.
+- s03_body_conclusion: C là cha/mẹ của E; chưa phải / danh sách toàn bộ tổ tiên E.
+- s03_body_isolated: F có mặt, chưa có quan hệ ghi nhận.
+## Slide 04
+- s04_title: Output cần kết luận cùng bằng chứng
+- s04_body_prompt: Yêu cầu truy vấn quyết định phạm vi, dạng kết quả và cách giải thích kết luận.
+- s04_body_source: Source: Model contract và tiêu chí project
+- s04_body_page: 04
+- s04_body_view_head: Gia phả theo yêu cầu
+- s04_body_view_in: Nhận: đối tượng, hướng truy xuất và số đời.
+- s04_body_view_out: Trả: người, cạnh và nhãn thuộc phạm vi. Số đời tính cả đối tượng xuất phát.
+- s04_body_check_head: Kiểm tra cặp người
+- s04_body_reason: Đường quan hệ giải thích vì sao kết luận kiểm tra được đưa ra.
+- s04_body_negative: Không tìm thấy: chỉ kết luận không phát hiện trong dữ liệu và phạm vi đã xét.
+- s04_body_criterion__prose_01: Có tổ tiên chung trong ba đời 
+- s04_body_criterion__prose_03:  thỏa tiêu chí cận huyết của project.
+## Slide 05
+- s05_title: Nối bản ghi để suy ra quan hệ gián tiếp
+- s05_body_prompt: Muốn tìm đến ông/bà của E phải dùng những quan hệ nào?
+- s05_body_source: Source: Fixture giả định A–F
+- s05_body_page: 05
+- s05_body_records_head: Các quan hệ đã có
+- s05_body_reason_head: Qua một người trung gian
+- s05_body_premise1: C là cha/mẹ của E.
+- s05_body_premise2: A và B là cha/mẹ của C. / Kết hợp qua cùng ID C để nối hai thế hệ.
+- s05_body_bridge: Cần một mô hình diễn đạt người và chuỗi quan hệ.
+- s05_body_conclusion__prose_01: Suy ra: 
+- s05_body_conclusion__data_label_02: A
+- s05_body_conclusion__prose_03:  và 
+- s05_body_conclusion__data_label_04: B
+- s05_body_conclusion__prose_05:  là ông/bà của 
+- s05_body_conclusion__data_label_06: E
+- s05_body_conclusion__prose_07: .
+- s05_body_conclusion__prose_08: Không cần tạo quan hệ trực tiếp mới 
+- s05_body_conclusion__prose_10: .
+## Slide 06
+- s06_title: Cùng dữ liệu được ánh xạ thành graph
+- s06_body_prompt: Mỗi người là một đỉnh; mỗi quan hệ trực tiếp là một cạnh cha/mẹ
+- s06_body_prompt_prose_suffix: con.
+- s06_body_source: Source: Fixture giả định A–F
+- s06_body_page: 06
+- s06_body_records_head: Nguồn quan hệ
+- s06_body_ids: ID người: A, B, C, D, E, F
+- graph_model_node_A_state_neutral: A / MALE
+- graph_model_node_B_state_neutral: B / FEMALE
+- graph_model_node_C_state_neutral: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_neutral: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s06_body_gender_key: UNK = UNKNOWN
+- s06_body_mapping: Graph giữ nguyên dữ liệu ban đầu.
+## Slide 07
+- s07_title: Hướng cạnh giữ ý nghĩa cha/mẹ–con
+- s07_body_prompt: Mỗi người là một đỉnh; quan hệ trực tiếp được lưu theo chiều từ cha/mẹ đến con.
+- s07_body_source: Source: Model contract / Princeton
+- s07_body_page: 07
+- s07_body_model_head: Mô hình đồ thị
+- s07_body_vertex_definition: Tập đỉnh: mỗi người là một đỉnh, / nhận diện bằng ID duy nhất.
+- s07_body_edge_definition: Tập cạnh ghi những cặp có thứ tự.
+- s07_body_edge_pair_meaning: cha/mẹ trước, con sau
+- s07_body_gender_attribute: Gender là thuộc tính của người.
+- s07_body_direction_head: Ý nghĩa hướng cạnh
+- s07_body_direction_reason: Cha/mẹ ở đầu cạnh; con ở cuối. / Đảo chiều sẽ đổi nghĩa quan hệ.
+- s07_body_path_conclusion: A là tổ tiên của E qua C.
+- s07_body_upward_conclusion: Đi lên đọc ngược chiều cạnh lưu; / không đảo dữ liệu.
+## Slide 08
+- s08_title: Gia phả chọn đúng người trong phạm vi
+- s08_body_prompt: Query minh họa: tổ tiên E, hướng ANCESTORS, ba đời tính cả E.
+- s08_body_source: Source: Fixture và model contract
+- s08_body_page: 08
+- s08_body_result_head: Gia phả của E
+- s08_body_result: Kết quả: E, C, A, B.
+- s08_body_reason: Đi lên tối đa 2 cạnh nên tới C, A, B. / D là con của A/B, không là tổ tiên E.
+- s08_body_outside: F chưa có quan hệ liên quan.
+- s08_body_conclusion: View giữ người, cạnh và nhãn / đúng phạm vi yêu cầu.
+- graph_model_node_A_state_result: A / MALE
+- graph_model_node_B_state_result: B / FEMALE
+- graph_model_node_C_state_result: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_result: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s08_body_gender_key: UNK = UNKNOWN
+- s08_body_edges__prose_01: Cạnh: 
+- s08_body_edges__prose_03: , 
+- s08_body_edges__prose_05: , 
+- s08_body_edges__prose_07: .
+## Slide 09
+- s09_title: Bằng chứng dẫn tới kết luận kiểm tra
+- s09_body_prompt: Cặp E/D: kiểm tra hôn nhân cận huyết trong phạm vi ba đời của project.
+- s09_body_source: Source: Fixture và tiêu chí project
+- s09_body_page: 09
+- s09_body_evidence_head: Đọc đường đi lên
+- s09_body_direction: Đọc ngược chiều cạnh lưu.
+- s09_body_common: Tổ tiên chung: A và B.
+- s09_body_reason: Cả hai cùng tới A/B trong 2 cạnh. / Bằng chứng thỏa tiêu chí đã đặt.
+- s09_body_conclusion: Phát hiện theo tiêu chí cận huyết / trong phạm vi project.
+- graph_model_node_A_state_result: A / MALE
+- graph_model_node_B_state_result: B / FEMALE
+- graph_model_node_C_state_active: C / MALE
+- graph_model_node_D_state_active: D / FEMALE
+- graph_model_node_E_state_active: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s09_body_gender_key: UNK = UNKNOWN
+## Slide 10
+- s10_title: Chu trình có hướng gây tự mâu thuẫn
+- s10_body_source: Source: Model contract / Princeton
+- s10_body_page: 10
+- s10_body_reason: Một chuỗi con cháu khép kín / đưa người xuất phát về chính mình: / người đó là tổ tiên của chính mình.
+- s10_body_general: Lập luận đúng với mọi chu trình / có hướng, không chỉ ví dụ này.
+- s10_body_definition: DAG: graph có hướng không có / chu trình có hướng.
+- s10_body_conclusion: DAG là điều kiện cần, chưa thay / mọi quy tắc kiểm tra hợp lệ khác.
+- graph_model_node_A_state_active: A / MALE
+- graph_model_node_B_state_neutral: B / FEMALE
+- graph_model_node_C_state_active: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_active: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s10_body_gender_key: UNK = UNKNOWN
+- s10_body_prompt__prose_01: Phản ví dụ giả định: thêm 
+- s10_body_prompt__prose_03: . Cạnh này không thuộc dữ liệu gốc.
+## Slide 11
+- s11_title: DAG không nhất thiết là cây có gốc
+- s11_body_source: Source: Fixture và lý thuyết graph
+- s11_body_page: 11
+- s11_body_compare_head: Đối chiếu cấu trúc
+- s11_body_tree: Tree: mỗi đỉnh khác gốc có / một cạnh vào, toàn cây liên thông.
+- s11_body_reason: C/D có hai cạnh vào; F tách biệt. / Graph này không thỏa cấu trúc tree.
+- s11_body_branches: Nhiều nhánh riêng nó vẫn có thể là tree.
+- graph_model_node_A_state_neutral: A / MALE
+- graph_model_node_B_state_neutral: B / FEMALE
+- graph_model_node_C_state_active: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_neutral: E / UNK
+- graph_model_node_F_state_active: F / UNK
+- s11_body_gender_key: UNK = UNKNOWN
+- s11_body_prompt__prose_01: Đã bỏ 
+- s11_body_prompt__prose_03: , trở lại đúng năm cạnh gốc. So sánh với cây có gốc hướng ra.
+- s11_body_undirected__prose_02:  chỉ là vòng
+- s11_body_undirected__prose_03: khi bỏ hướng, không là directed cycle.
+## Slide 12
+- s12_title: Mô hình và chỉ mục có vai trò riêng
+- s12_body_prompt: Cùng dữ liệu quan hệ có thể được tổ chức theo các khóa truy cập khác nhau.
+- s12_body_source: Source: FamilyGraph / FamilyTreeBuilder
+- s12_body_page: 12
+- s12_body_records: Records
+- s12_body_records_body: Ghi người và từng / quan hệ trực tiếp.
+- s12_body_graph: Graph
+- s12_body_graph_body: Graph mô tả người, / quan hệ và đường đi.
+- s12_body_index: Chỉ mục
+- s12_body_index_body: Nhóm cùng tập cạnh để / phục vụ hướng truy cập.
+- s12_body_reason: Đổi cách nhóm cạnh không thay đổi những quan hệ đã ghi nhận.
+- s12_body_implementation: FamilyGraph lưu persons/edges; builder dựng map chứa edge objects.
+- s12_body_conclusion: Chọn khóa nhóm theo nhu cầu: lấy con hay lấy cha/mẹ trực tiếp.
+- s12_body_pseudocode_caption: Giả mã minh họa trên ID; code thật lưu edge objects.
+- s12_body_pseudocode: for id in personIds: /     children[id] = []; parents[id] = [] / for (p, c) in edges: /     children[p].add(c); parents[c].add(p)
+## Slide 13
+- s13_title: Danh sách con nhóm theo cha/mẹ
+- s13_body_source: Source: Fixture giả định A–F
+- s13_body_page: 13
+- s13_body_children_head: Danh sách con
+- graph_model_node_A_state_neutral: A / MALE
+- graph_model_node_B_state_neutral: B / FEMALE
+- graph_model_node_C_state_neutral: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_neutral: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s13_body_gender_key: UNK = UNKNOWN
+- s13_body_prompt__prose_02: : đưa c vào 
+- s13_body_prompt__code_03: children[p]
+- s13_body_prompt__prose_04: .
+- s13_body_reason__prose_02:  và 
+- s13_body_reason__prose_04:  cùng vào hàng 
+- s13_body_reason__data_label_05: A
+- s13_body_reason__prose_06: .
+## Slide 14
+- s14_title: Chỉ mục ngược hỗ trợ tra cha/mẹ
+- s14_body_source: Source: Fixture giả định A–F
+- s14_body_page: 14
+- s14_body_parents_head: Danh sách cha/mẹ
+- graph_model_node_A_state_neutral: A / MALE
+- graph_model_node_B_state_neutral: B / FEMALE
+- graph_model_node_C_state_neutral: C / MALE
+- graph_model_node_D_state_neutral: D / FEMALE
+- graph_model_node_E_state_neutral: E / UNK
+- graph_model_node_F_state_neutral: F / UNK
+- s14_body_gender_key: UNK = UNKNOWN
+- s14_body_prompt__prose_01: Với 
+- s14_body_prompt__prose_03: : 
+- s14_body_prompt__code_04: children[C]=[E]
+- s14_body_prompt__prose_05: , 
+- s14_body_prompt__code_06: parents[E]=[C]
+- s14_body_prompt__prose_07: . Cạnh dữ liệu giữ nguyên hướng.
+- s14_body_rule__prose_02: : đưa p vào 
+- s14_body_rule__code_03: parents[c]
+- s14_body_rule__prose_04: .
+- s14_body_rule__prose_05: Tra nhiều thế hệ vẫn phải nối tiếp.
+## Slide 15
+- s15_title: Bộ nhớ tăng theo số đỉnh và cạnh
+- s15_body_prompt: Chỉ tính cấu trúc graph/chỉ mục; không đếm mọi path của query.
+- s15_body_source: Source: Phép đếm fixture / Princeton
+- s15_body_page: 15
+- s15_body_assumptions: Ví dụ: 6 đỉnh, 5 cạnh. / ID/tham chiếu có kích thước / hằng số.
+- s15_body_rows_heading: Quản lý danh sách
+- s15_body_rows_explanation: Mỗi đỉnh có một / phần quản lý danh sách.
+- s15_body_entries_heading: Lưu các mục kề
+- s15_body_entries_explanation: Mỗi cạnh góp đúng một / mục; tổng mục kề bằng số cạnh.
+- s15_body_constant_explanation: Hai chỉ mục chỉ làm tăng hằng số:

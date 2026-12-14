@@ -1,0 +1,157 @@
+{
+  "warningRecords": 14,
+  "pairs": [
+    {
+      "slide": 8,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 9,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 10,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 11,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 13,
+      "shapes": [
+        "graph_model_edge_E_to_A",
+        "graph_model_node_E_state_active"
+      ],
+      "boundingBoxOverlapRatio": 0.2091,
+      "classification": "counterexample connector bounding box intersects its attached source-node box; line follows left boundary port and does not cross label",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 13,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 14,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 15,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 16,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 17,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 18,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 19,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 20,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 21,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    },
+    {
+      "slide": 22,
+      "shapes": [
+        "graph_model_edge_A_to_D",
+        "graph_model_edge_B_to_C"
+      ],
+      "boundingBoxOverlapRatio": 0.912,
+      "classification": "intended crossing of A→D and B→C; not a junction",
+      "review": "visually inspected final PNG and exact connector endpoints; retained"
+    }
+  ],
+  "profileUnchanged": true,
+  "warningSuppression": false
+}
